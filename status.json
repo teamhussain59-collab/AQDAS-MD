@@ -66,11 +66,6 @@
       "autostatus": "view+react"
     },
     {
-      "number": "********7128",
-      "state": "pairing",
-      "autostatus": "off"
-    },
-    {
       "number": "********5891",
       "state": "connected",
       "autostatus": "off"
@@ -99,21 +94,16 @@
     "23:31:08 ********7128: expired / closed (code 428)"
   ],
   "guest_frames": {
-    "number": "********7128",
-    "state": "expired",
+    "number": "********5891",
+    "state": "connected",
     "frames": [
-      "23:27:38 iq:set <pair-device>",
-      "23:27:38 iq:result <link_code_companion_reg[companion_hello]>",
-      "23:28:08 iq:result",
-      "23:28:38 iq:get",
-      "23:28:38 iq:result",
-      "23:29:08 iq:get",
-      "23:29:08 iq:result",
-      "23:29:38 iq:result",
-      "23:30:08 iq:get",
-      "23:30:08 iq:result",
-      "23:30:38 iq:result",
-      "23:31:08 xmlstreamend:"
+      "23:28:43 iq:set <pair-device>",
+      "23:28:43 iq:result <link_code_companion_reg[companion_hello]>",
+      "23:29:04 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "23:29:04 iq:result",
+      "23:29:07 iq:set <pair-success>",
+      "23:29:08 stream:error: code=515",
+      "23:29:08 xmlstreamend:"
     ]
   },
   "mem": {
@@ -134,6 +124,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:4"
   },
-  "updated_at": "2026-11-29T23:31:08.301Z",
-  "uptime_s": 10216
+  "updated_at": "2026-11-29T23:31:12.302Z",
+  "uptime_s": 10220
 }
