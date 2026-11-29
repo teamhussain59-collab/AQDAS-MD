@@ -67,12 +67,11 @@
     },
     {
       "number": "*********6518",
-      "state": "linking",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "01:33:39 ********2563: connection close 403 Connection Failure",
     "01:34:12 ********2563: connection close 403 Connection Failure",
     "01:34:47 ********2563: connection close 403 Connection Failure",
     "01:35:21 ********2563: connection close 403 Connection Failure",
@@ -91,11 +90,12 @@
     "01:41:12 *********6518: code bana",
     "01:41:20 ********2563: connection close 403 Connection Failure",
     "01:41:37 *********6518: LINKING (phone ne code accept kiya)",
-    "01:41:41 *********6518: connection close 515 Stream Errored (restart required)"
+    "01:41:41 *********6518: connection close 515 Stream Errored (restart required)",
+    "01:41:46 *********6518: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "*********6518",
-    "state": "linking",
+    "state": "connected",
     "frames": [
       "01:41:07 iq:set <pair-device>",
       "01:41:07 iq:result <link_code_companion_reg[companion_hello]>",
@@ -125,6 +125,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:10"
   },
-  "updated_at": "2026-11-29T01:41:45.909Z",
-  "uptime_s": 9077
+  "updated_at": "2026-11-29T01:41:50.143Z",
+  "uptime_s": 9081
 }
