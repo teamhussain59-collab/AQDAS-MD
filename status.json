@@ -64,6 +64,11 @@
       "number": "********4254",
       "state": "connected",
       "autostatus": "view+react"
+    },
+    {
+      "number": "*********6518",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -88,7 +93,14 @@
     "01:40:50 ********2634: connection close 500 Stream Errored (ack)",
     "01:40:53 ********2634: CONNECTED ✅"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "*********6518",
+    "state": "pairing",
+    "frames": [
+      "01:41:07 iq:set <pair-device>",
+      "01:41:07 iq:result <link_code_companion_reg[companion_hello]>"
+    ]
+  },
   "mem": {
     "sessions": 11,
     "free_mb": 14760,
@@ -107,6 +119,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:10"
   },
-  "updated_at": "2026-11-29T01:40:57.904Z",
-  "uptime_s": 9029
+  "updated_at": "2026-11-29T01:41:11.768Z",
+  "uptime_s": 9042
 }
