@@ -72,7 +72,6 @@
     }
   ],
   "guest_log": [
-    "23:24:37 ********2563: connection close 403 Connection Failure",
     "23:25:11 ********2563: connection close 403 Connection Failure",
     "23:25:42 ********2563: connection close 403 Connection Failure",
     "23:26:17 ********2563: connection close 403 Connection Failure",
@@ -91,7 +90,8 @@
     "23:30:43 ********2563: connection close 403 Connection Failure",
     "23:31:08 ********7128: connection close 428 Connection Terminated by Server",
     "23:31:08 ********7128: expired / closed (code 428)",
-    "23:31:18 ********2563: connection close 403 Connection Failure"
+    "23:31:18 ********2563: connection close 403 Connection Failure",
+    "23:31:53 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": {
     "number": "********5891",
@@ -124,6 +124,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:4"
   },
-  "updated_at": "2026-11-29T23:31:22.775Z",
-  "uptime_s": 10231
+  "updated_at": "2026-11-29T23:31:57.453Z",
+  "uptime_s": 10265
 }
