@@ -9,6 +9,91 @@
   "panel_url": "https://periods-sells-liked-exploration.trycloudflare.com",
   "panel_at": "2026-11-30T23:46:07.074Z",
   "commands": 594,
-  "updated_at": "2026-11-30T23:46:08.323Z",
-  "uptime_s": 13
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7387",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********0206",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********0439",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********3254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "23:46:08 *********1795: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********6325: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********7387: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********2634: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********7170: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********1254: LINKING (phone ne code accept kiya)",
+    "23:46:08 ********0206: CONNECTED ✅",
+    "23:46:08 ********9425: CONNECTED ✅",
+    "23:46:08 ********3254: CONNECTED ✅",
+    "23:46:08 *********1795: CONNECTED ✅",
+    "23:46:08 ********7387: CONNECTED ✅",
+    "23:46:08 ********7170: CONNECTED ✅",
+    "23:46:08 ********1254: CONNECTED ✅",
+    "23:46:09 ********6325: CONNECTED ✅",
+    "23:46:09 ********2634: CONNECTED ✅",
+    "23:46:09 ********0439: connection close 405 Connection Failure",
+    "23:46:10 ********2563: connection close 403 Connection Failure",
+    "23:46:12 ********0439: LINKING (phone ne code accept kiya)",
+    "23:46:13 ********0439: CONNECTED ✅",
+    "23:46:16 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-11-30T23:46:20.824Z",
+  "uptime_s": 25
 }
