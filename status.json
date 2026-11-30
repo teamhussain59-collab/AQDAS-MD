@@ -67,7 +67,6 @@
     }
   ],
   "guest_log": [
-    "11:44:25 ********2563: connection close 403 Connection Failure",
     "11:44:28 ********4254: status ***********1420: seen ✅, react 💙 ✅",
     "11:44:30 ********4254: status ***********1420: seen ✅, react 💚 ✅",
     "11:45:02 ********2563: connection close 403 Connection Failure",
@@ -86,7 +85,8 @@
     "11:49:38 ********4254: status ***********0368: seen ✅, react 🤍 ✅",
     "11:49:39 ********4254: status ***********0368: seen ✅, react 💕 ✅",
     "11:49:40 ********4254: status **********1354: seen ✅, react 💝 ✅",
-    "11:49:58 ********2563: connection close 408 WebSocket Error ()"
+    "11:49:58 ********2563: connection close 408 WebSocket Error ()",
+    "11:50:35 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -107,6 +107,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-11-30T11:50:21.801Z",
-  "uptime_s": 2108
+  "updated_at": "2026-11-30T11:50:39.697Z",
+  "uptime_s": 2125
 }
