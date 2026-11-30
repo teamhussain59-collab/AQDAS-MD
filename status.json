@@ -8,6 +8,86 @@
   "slots_max": "unlimited",
   "panel_url": null,
   "commands": 594,
-  "updated_at": "2026-11-30T05:24:55.085Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********0206",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********0439",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********3254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "05:24:54 ********3254: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********0206: LINKING (phone ne code accept kiya)",
+    "05:24:55 *********1795: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********0439: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********7170: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********9425: CONNECTED ✅",
+    "05:24:55 ********6325: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********1254: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********4254: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********0206: CONNECTED ✅",
+    "05:24:55 ********2634: LINKING (phone ne code accept kiya)",
+    "05:24:55 ********7170: CONNECTED ✅",
+    "05:24:55 ********3254: CONNECTED ✅",
+    "05:24:55 ********0439: CONNECTED ✅",
+    "05:24:55 *********1795: CONNECTED ✅",
+    "05:24:55 ********1254: CONNECTED ✅",
+    "05:24:55 ********2634: CONNECTED ✅",
+    "05:24:55 ********6325: CONNECTED ✅",
+    "05:24:55 ********4254: CONNECTED ✅",
+    "05:24:59 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-11-30T05:25:03.193Z",
+  "uptime_s": 18
 }
