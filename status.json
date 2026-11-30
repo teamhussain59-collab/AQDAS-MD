@@ -72,7 +72,6 @@
     }
   ],
   "guest_log": [
-    "15:01:15 ********2563: connection close 403 Connection Failure",
     "15:01:46 ********2563: connection close 403 Connection Failure",
     "15:02:21 ********2563: connection close 403 Connection Failure",
     "15:02:44 ********4254: status **********3456: seen ✅, react ❣ ✅",
@@ -91,14 +90,16 @@
     "15:08:53 ********2563: connection close 403 Connection Failure",
     "15:09:26 ********2563: connection close 403 Connection Failure",
     "15:09:36 ********7387: code bana",
-    "15:09:40 ********4254: status ***********2091: seen ✅, react 💟 ✅"
+    "15:09:40 ********4254: status ***********2091: seen ✅, react 💟 ✅",
+    "15:09:59 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": {
     "number": "********7387",
     "state": "pairing",
     "frames": [
       "15:09:31 iq:set <pair-device>",
-      "15:09:32 iq:result <link_code_companion_reg[companion_hello]>"
+      "15:09:32 iq:result <link_code_companion_reg[companion_hello]>",
+      "15:10:01 iq:result"
     ]
   },
   "mem": {
@@ -119,6 +120,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-11-30T15:09:44.482Z",
-  "uptime_s": 14070
+  "updated_at": "2026-11-30T15:10:05.517Z",
+  "uptime_s": 14091
 }
