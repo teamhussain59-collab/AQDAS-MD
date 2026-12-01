@@ -57,14 +57,6 @@
     }
   ],
   "guest_log": [
-    "10:12:01 ********2563: connection close 405 Connection Failure",
-    "10:12:01 *********1795: connection close 405 Connection Failure",
-    "10:12:04 ********7170: connection close 405 Connection Failure",
-    "10:12:05 ********0439: connection close 405 Connection Failure",
-    "10:12:06 ********2634: connection close 405 Connection Failure",
-    "10:12:11 ********9425: connection close 405 Connection Failure",
-    "10:12:17 ********6325: connection close 405 Connection Failure",
-    "10:12:25 ********3254: code error: WhatsApp server se connection nahi bana (timeout)",
     "10:12:28 ********1254: connection close 405 Connection Failure",
     "10:12:30 ********7387: connection close 405 Connection Failure",
     "10:12:35 ********2563: connection close 405 Connection Failure",
@@ -76,7 +68,15 @@
     "10:12:43 ********3254: expired / closed (code 405)",
     "10:12:46 ********9425: connection close 405 Connection Failure",
     "10:12:49 ********6325: connection close 405 Connection Failure",
-    "10:12:59 ********1254: connection close 405 Connection Failure"
+    "10:12:59 ********1254: connection close 405 Connection Failure",
+    "10:13:05 ********7387: connection close 405 Connection Failure",
+    "10:13:06 ********2563: connection close 405 Connection Failure",
+    "10:13:10 *********1795: connection close 405 Connection Failure",
+    "10:13:10 ********0439: connection close 405 Connection Failure",
+    "10:13:11 ********3254: code error: WhatsApp server se connection nahi bana (timeout)",
+    "10:13:12 ********7170: connection close 405 Connection Failure",
+    "10:13:15 ********2634: connection close 405 Connection Failure",
+    "10:13:17 ********9425: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -93,6 +93,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T10:13:03.284Z",
-  "uptime_s": 7129
+  "updated_at": "2026-12-01T10:13:21.174Z",
+  "uptime_s": 7146
 }
