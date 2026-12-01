@@ -72,15 +72,6 @@
     }
   ],
   "guest_log": [
-    "03:41:20 ********7170: connection close 405 Connection Failure",
-    "03:41:21 ********2563: connection close 405 Connection Failure",
-    "03:41:22 ********3254: connection close 405 Connection Failure",
-    "03:41:24 ********0206: connection close 405 Connection Failure",
-    "03:41:24 ********1254: connection close 405 Connection Failure",
-    "03:41:27 ********0439: connection close 405 Connection Failure",
-    "03:41:28 ********7387: connection close 405 Connection Failure",
-    "03:41:28 ********4254: connection close 405 Connection Failure",
-    "03:41:41 ********6325: connection close 405 Connection Failure",
     "03:41:44 ********2634: connection close 405 Connection Failure",
     "03:41:46 *********1795: connection close 405 Connection Failure",
     "03:41:49 ********9425: connection close 405 Connection Failure",
@@ -91,7 +82,16 @@
     "03:41:57 ********1254: connection close 405 Connection Failure",
     "03:42:00 ********4254: connection close 405 Connection Failure",
     "03:42:00 ********0439: connection close 405 Connection Failure",
-    "03:42:02 ********7387: connection close 405 Connection Failure"
+    "03:42:02 ********7387: connection close 405 Connection Failure",
+    "03:42:14 ********6325: connection close 405 Connection Failure",
+    "03:42:16 ********2634: connection close 405 Connection Failure",
+    "03:42:19 *********1795: connection close 405 Connection Failure",
+    "03:42:20 ********9425: connection close 405 Connection Failure",
+    "03:42:24 ********7170: connection close 405 Connection Failure",
+    "03:42:26 ********0206: connection close 405 Connection Failure",
+    "03:42:26 ********3254: connection close 405 Connection Failure",
+    "03:42:29 ********1254: connection close 405 Connection Failure",
+    "03:42:30 ********2563: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -108,6 +108,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T03:42:06.464Z",
-  "uptime_s": 14171
+  "updated_at": "2026-12-01T03:42:34.157Z",
+  "uptime_s": 14198
 }
