@@ -1,12 +1,15 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "46584137527",
   "slots_max": "unlimited",
-  "panel_url": "https://techno-gel-manhattan-label.trycloudflare.com",
+  "panel_url": null,
   "commands": 594,
   "panel_at": "2026-12-01T05:36:50.578Z",
   "mem": {
@@ -98,6 +101,6 @@
     "08:13:48 ********2563: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
-  "updated_at": "2026-12-01T08:13:52.405Z",
-  "uptime_s": 9449
+  "updated_at": "2026-12-01T08:13:53.714Z",
+  "uptime_s": 9450
 }
