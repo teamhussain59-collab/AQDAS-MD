@@ -49,16 +49,14 @@
       "number": "********7170",
       "state": "restoring",
       "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "10:29:53 ********6325: connection close 405 Connection Failure",
-    "10:30:01 ********1254: connection close 405 Connection Failure",
-    "10:30:10 ********2563: connection close 405 Connection Failure",
-    "10:30:13 ********7387: connection close 405 Connection Failure",
-    "10:30:16 ********7170: connection close 405 Connection Failure",
-    "10:30:19 ********0439: connection close 405 Connection Failure",
-    "10:30:19 *********1795: connection close 405 Connection Failure",
     "10:30:19 ********9425: connection close 405 Connection Failure",
     "10:30:25 ********6325: connection close 405 Connection Failure",
     "10:30:33 ********1254: connection close 405 Connection Failure",
@@ -71,7 +69,14 @@
     "10:30:54 ********2634: connection close 405 Connection Failure",
     "10:30:54 ********2634: expired / closed (code 405)",
     "10:30:58 ********6325: connection close 405 Connection Failure",
-    "10:31:04 ********1254: connection close 405 Connection Failure"
+    "10:31:04 ********1254: connection close 405 Connection Failure",
+    "10:31:15 ********2563: connection close 405 Connection Failure",
+    "10:31:17 ********7387: connection close 405 Connection Failure",
+    "10:31:19 ********2634: code error: WhatsApp server se connection nahi bana (timeout)",
+    "10:31:22 ********7170: connection close 405 Connection Failure",
+    "10:31:24 ********0439: connection close 405 Connection Failure",
+    "10:31:25 ********9425: connection close 405 Connection Failure",
+    "10:31:26 *********1795: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -88,6 +93,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T10:31:08.088Z",
-  "uptime_s": 8213
+  "updated_at": "2026-12-01T10:31:30.289Z",
+  "uptime_s": 8236
 }
