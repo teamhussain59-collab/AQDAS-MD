@@ -9,6 +9,66 @@
   "commands": 594,
   "panel_url": "https://genius-fcc-occur-voices.trycloudflare.com",
   "panel_at": "2026-12-01T14:04:51.174Z",
-  "updated_at": "2026-12-01T14:04:52.789Z",
-  "uptime_s": 11
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7387",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********0439",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "14:04:51 ********6325: LINKING (phone ne code accept kiya)",
+    "14:04:51 ********0439: LINKING (phone ne code accept kiya)",
+    "14:04:51 ********7170: LINKING (phone ne code accept kiya)",
+    "14:04:51 ********9425: LINKING (phone ne code accept kiya)",
+    "14:04:51 ********7387: LINKING (phone ne code accept kiya)",
+    "14:04:51 *********1795: LINKING (phone ne code accept kiya)",
+    "14:04:52 ********6325: CONNECTED ✅",
+    "14:04:52 ********0439: CONNECTED ✅",
+    "14:04:52 ********7170: CONNECTED ✅",
+    "14:04:52 ********1254: LINKING (phone ne code accept kiya)",
+    "14:04:52 ********7387: CONNECTED ✅",
+    "14:04:52 ********9425: CONNECTED ✅",
+    "14:04:52 ********1254: CONNECTED ✅",
+    "14:04:53 *********1795: CONNECTED ✅",
+    "14:04:54 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-01T14:04:58.352Z",
+  "uptime_s": 17
 }
