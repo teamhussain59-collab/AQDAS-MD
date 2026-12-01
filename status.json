@@ -49,18 +49,9 @@
       "number": "********7170",
       "state": "restoring",
       "autostatus": "off"
-    },
-    {
-      "number": "*********5974",
-      "state": "pairing",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "13:16:37 ********1254: connection close 405 Connection Failure",
-    "13:16:37 *********1795: connection close 405 Connection Failure",
-    "13:16:38 ********2563: connection close 405 Connection Failure",
-    "13:16:42 ********6325: connection close 405 Connection Failure",
     "13:16:45 ********7170: connection close 405 Connection Failure",
     "13:17:02 ********9425: connection close 405 Connection Failure",
     "13:17:03 ********7387: connection close 405 Connection Failure",
@@ -76,15 +67,13 @@
     "13:17:33 ********7387: connection close 405 Connection Failure",
     "13:17:36 ********9425: connection close 405 Connection Failure",
     "13:17:40 *********5974: connection close 405 Connection Failure",
-    "13:17:40 *********5974: expired / closed (code 405)"
+    "13:17:40 *********5974: expired / closed (code 405)",
+    "13:17:41 ********0439: connection close 405 Connection Failure",
+    "13:17:42 ********2563: connection close 405 Connection Failure",
+    "13:17:43 *********1795: connection close 405 Connection Failure",
+    "13:17:43 ********1254: connection close 405 Connection Failure"
   ],
-  "guest_frames": {
-    "number": "*********5974",
-    "state": "expired",
-    "frames": [
-      "13:17:40 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 8,
     "free_mb": 14784,
@@ -99,6 +88,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T13:17:41.630Z",
-  "uptime_s": 18207
+  "updated_at": "2026-12-01T13:17:47.732Z",
+  "uptime_s": 18213
 }
