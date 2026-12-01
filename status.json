@@ -72,9 +72,6 @@
     }
   ],
   "guest_log": [
-    "00:14:51 ********3254: connection close 405 Connection Failure",
-    "00:14:59 ********0206: connection close 405 Connection Failure",
-    "00:14:59 ********3254: connection close 405 Connection Failure",
     "00:15:08 ********2563: connection close 405 Connection Failure",
     "00:15:09 ********3254: connection close 405 Connection Failure",
     "00:15:16 ********0206: connection close 405 Connection Failure",
@@ -91,7 +88,10 @@
     "00:16:00 ********4254: connection close 405 Connection Failure",
     "00:16:02 ********9425: connection close 405 Connection Failure",
     "00:16:06 ********4254: connection close 405 Connection Failure",
-    "00:16:06 *********1795: connection close 405 Connection Failure"
+    "00:16:06 *********1795: connection close 405 Connection Failure",
+    "00:16:11 ********3254: connection close 405 Connection Failure",
+    "00:16:11 ********9425: connection close 405 Connection Failure",
+    "00:16:13 ********4254: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -112,6 +112,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages err Connection Closed"
   },
-  "updated_at": "2026-12-01T00:16:10.121Z",
-  "uptime_s": 1814
+  "updated_at": "2026-12-01T00:16:17.561Z",
+  "uptime_s": 1822
 }
