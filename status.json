@@ -54,21 +54,9 @@
       "number": "********7170",
       "state": "restoring",
       "autostatus": "off"
-    },
-    {
-      "number": "********3254",
-      "state": "pairing",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "08:48:41 ********2563: connection close 405 Connection Failure",
-    "08:48:42 ********7170: connection close 405 Connection Failure",
-    "08:48:45 ********7387: connection close 405 Connection Failure",
-    "08:48:47 ********2634: connection close 405 Connection Failure",
-    "08:48:48 *********1795: connection close 405 Connection Failure",
-    "08:48:49 ********6325: connection close 405 Connection Failure",
-    "08:48:50 ********9425: connection close 405 Connection Failure",
     "08:49:05 ********1254: connection close 405 Connection Failure",
     "08:49:05 ********0439: connection close 405 Connection Failure",
     "08:49:13 ********2563: connection close 405 Connection Failure",
@@ -81,15 +69,16 @@
     "08:49:36 ********0439: connection close 405 Connection Failure",
     "08:49:39 ********1254: connection close 405 Connection Failure",
     "08:49:46 ********3254: connection close 405 Connection Failure",
-    "08:49:46 ********3254: expired / closed (code 405)"
+    "08:49:46 ********3254: expired / closed (code 405)",
+    "08:49:47 ********2563: connection close 405 Connection Failure",
+    "08:49:49 ********7170: connection close 405 Connection Failure",
+    "08:49:49 ********7387: connection close 405 Connection Failure",
+    "08:49:52 ********2634: connection close 405 Connection Failure",
+    "08:49:54 ********9425: connection close 405 Connection Failure",
+    "08:49:55 *********1795: connection close 405 Connection Failure",
+    "08:49:55 ********6325: connection close 405 Connection Failure"
   ],
-  "guest_frames": {
-    "number": "********3254",
-    "state": "expired",
-    "frames": [
-      "08:49:46 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 9,
     "free_mb": 14844,
@@ -104,6 +93,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T08:49:46.642Z",
-  "uptime_s": 2132
+  "updated_at": "2026-12-01T08:49:59.278Z",
+  "uptime_s": 2145
 }
