@@ -52,14 +52,6 @@
     }
   ],
   "guest_log": [
-    "10:29:12 ********7170: connection close 405 Connection Failure",
-    "10:29:13 *********1795: connection close 405 Connection Failure",
-    "10:29:21 ********6325: connection close 405 Connection Failure",
-    "10:29:27 ********1254: connection close 405 Connection Failure",
-    "10:29:37 ********2563: connection close 405 Connection Failure",
-    "10:29:38 ********7387: connection close 405 Connection Failure",
-    "10:29:43 ********7170: connection close 405 Connection Failure",
-    "10:29:44 ********0439: connection close 405 Connection Failure",
     "10:29:44 *********1795: connection close 405 Connection Failure",
     "10:29:47 ********9425: connection close 405 Connection Failure",
     "10:29:53 ********6325: connection close 405 Connection Failure",
@@ -71,9 +63,23 @@
     "10:30:19 *********1795: connection close 405 Connection Failure",
     "10:30:19 ********9425: connection close 405 Connection Failure",
     "10:30:25 ********6325: connection close 405 Connection Failure",
-    "10:30:33 ********1254: connection close 405 Connection Failure"
+    "10:30:33 ********1254: connection close 405 Connection Failure",
+    "10:30:43 ********2563: connection close 405 Connection Failure",
+    "10:30:46 ********7387: connection close 405 Connection Failure",
+    "10:30:47 ********7170: connection close 405 Connection Failure",
+    "10:30:50 *********1795: connection close 405 Connection Failure",
+    "10:30:52 ********0439: connection close 405 Connection Failure",
+    "10:30:53 ********9425: connection close 405 Connection Failure",
+    "10:30:54 ********2634: connection close 405 Connection Failure",
+    "10:30:54 ********2634: expired / closed (code 405)"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "********2634",
+    "state": "expired",
+    "frames": [
+      "10:30:54 failure:"
+    ]
+  },
   "mem": {
     "sessions": 8,
     "free_mb": 14817,
@@ -88,6 +94,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T10:30:37.393Z",
-  "uptime_s": 8183
+  "updated_at": "2026-12-01T10:30:54.451Z",
+  "uptime_s": 8200
 }
