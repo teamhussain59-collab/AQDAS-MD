@@ -72,8 +72,6 @@
     }
   ],
   "guest_log": [
-    "00:16:19 *********1795: connection close 405 Connection Failure",
-    "00:16:19 ********2563: connection close 405 Connection Failure",
     "00:16:20 ********9425: connection close 405 Connection Failure",
     "00:16:22 ********4254: connection close 405 Connection Failure",
     "00:16:29 ********9425: connection close 405 Connection Failure",
@@ -91,7 +89,9 @@
     "00:16:59 ********6325: connection close 503 Stream Errored (unknown)",
     "00:17:01 *********1795: connection close 405 Connection Failure",
     "00:17:02 ********6325: connection close 405 Connection Failure",
-    "00:17:03 ********4254: connection close 405 Connection Failure"
+    "00:17:03 ********4254: connection close 405 Connection Failure",
+    "00:17:08 ********6325: connection close 405 Connection Failure",
+    "00:17:11 ********9425: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -112,6 +112,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-01T00:17:07.003Z",
-  "uptime_s": 1871
+  "updated_at": "2026-12-01T00:17:15.725Z",
+  "uptime_s": 1880
 }
