@@ -72,18 +72,6 @@
     }
   ],
   "guest_log": [
-    "03:56:07 *********1795: connection close 405 Connection Failure",
-    "03:56:09 ********0206: connection close 405 Connection Failure",
-    "03:56:11 ********2563: connection close 405 Connection Failure",
-    "03:56:13 ********0439: connection close 405 Connection Failure",
-    "03:56:15 ********7387: connection close 405 Connection Failure",
-    "03:56:18 ********3254: connection close 405 Connection Failure",
-    "03:56:21 ********6325: connection close 405 Connection Failure",
-    "03:56:24 ********4254: connection close 405 Connection Failure",
-    "03:56:33 ********9425: connection close 405 Connection Failure",
-    "03:56:35 ********2634: connection close 405 Connection Failure",
-    "03:56:37 ********7170: connection close 405 Connection Failure",
-    "03:56:38 ********1254: connection close 405 Connection Failure",
     "03:56:38 *********1795: connection close 405 Connection Failure",
     "03:56:41 ********0206: connection close 405 Connection Failure",
     "03:56:42 ********2563: connection close 405 Connection Failure",
@@ -91,7 +79,19 @@
     "03:56:48 ********7387: connection close 405 Connection Failure",
     "03:56:51 ********3254: connection close 405 Connection Failure",
     "03:56:53 ********6325: connection close 405 Connection Failure",
-    "03:56:55 ********4254: connection close 405 Connection Failure"
+    "03:56:55 ********4254: connection close 405 Connection Failure",
+    "03:57:08 ********9425: connection close 405 Connection Failure",
+    "03:57:10 ********2634: connection close 405 Connection Failure",
+    "03:57:10 ********7170: connection close 405 Connection Failure",
+    "03:57:12 ********1254: connection close 405 Connection Failure",
+    "03:57:13 ********0206: connection close 405 Connection Failure",
+    "03:57:13 *********1795: connection close 405 Connection Failure",
+    "03:57:15 ********2563: connection close 405 Connection Failure",
+    "03:57:19 ********0439: connection close 405 Connection Failure",
+    "03:57:20 ********7387: connection close 405 Connection Failure",
+    "03:57:23 ********3254: connection close 405 Connection Failure",
+    "03:57:25 ********6325: connection close 405 Connection Failure",
+    "03:57:29 ********4254: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -108,6 +108,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T03:56:59.908Z",
-  "uptime_s": 15064
+  "updated_at": "2026-12-01T03:57:33.036Z",
+  "uptime_s": 15097
 }
