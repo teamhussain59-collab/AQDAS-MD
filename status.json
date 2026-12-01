@@ -1,106 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "46584137527",
+  "run_id": "46605044562",
   "slots_max": "unlimited",
-  "panel_url": null,
-  "commands": 594,
-  "panel_at": "2026-12-01T05:36:50.578Z",
-  "mem": {
-    "sessions": 10,
-    "free_mb": 14881,
-    "total_mb": 15983,
-    "rss_mb": 177,
-    "heap_mb": 57,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 346
-  },
-  "channel": {
-    "ok": false,
-    "error": "koi connected number nahi"
-  },
-  "linked": [
-    {
-      "number": "********9425",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********2634",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********7387",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "*********1795",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********0439",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********6325",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********2563",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********1254",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********3254",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********7170",
-      "state": "restoring",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "08:12:51 ********3254: connection close 405 Connection Failure",
-    "08:12:53 ********7170: connection close 405 Connection Failure",
-    "08:12:53 ********1254: connection close 405 Connection Failure",
-    "08:12:57 ********0439: connection close 405 Connection Failure",
-    "08:12:59 ********7387: connection close 405 Connection Failure",
-    "08:13:02 *********1795: connection close 405 Connection Failure",
-    "08:13:06 ********6325: connection close 405 Connection Failure",
-    "08:13:11 ********2634: connection close 405 Connection Failure",
-    "08:13:15 ********9425: connection close 405 Connection Failure",
-    "08:13:17 ********2563: connection close 405 Connection Failure",
-    "08:13:23 ********3254: connection close 405 Connection Failure",
-    "08:13:27 ********7170: connection close 405 Connection Failure",
-    "08:13:28 ********1254: connection close 405 Connection Failure",
-    "08:13:30 ********7387: connection close 405 Connection Failure",
-    "08:13:30 ********0439: connection close 405 Connection Failure",
-    "08:13:34 *********1795: connection close 405 Connection Failure",
-    "08:13:40 ********6325: connection close 405 Connection Failure",
-    "08:13:46 ********9425: connection close 405 Connection Failure",
-    "08:13:46 ********2634: connection close 405 Connection Failure",
-    "08:13:48 ********2563: connection close 405 Connection Failure"
-  ],
-  "guest_frames": null,
-  "updated_at": "2026-12-01T08:13:53.714Z",
-  "uptime_s": 9450
+  "updated_at": "2026-12-01T08:14:21.812Z",
+  "uptime_s": 7
 }
