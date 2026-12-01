@@ -62,17 +62,6 @@
     }
   ],
   "guest_log": [
-    "05:11:29 ********7387: connection close 405 Connection Failure",
-    "05:11:33 ********1254: connection close 405 Connection Failure",
-    "05:11:33 ********7170: connection close 405 Connection Failure",
-    "05:11:34 ********0439: connection close 405 Connection Failure",
-    "05:11:35 ********6325: connection close 405 Connection Failure",
-    "05:11:41 ********2563: connection close 405 Connection Failure",
-    "05:11:43 ********0206: code error: WhatsApp server se connection nahi bana (timeout)",
-    "05:11:44 ********9425: connection close 405 Connection Failure",
-    "05:11:59 ********2634: connection close 405 Connection Failure",
-    "05:11:59 ********3254: connection close 405 Connection Failure",
-    "05:12:01 *********1795: connection close 405 Connection Failure",
     "05:12:03 ********7387: connection close 405 Connection Failure",
     "05:12:05 ********7170: connection close 405 Connection Failure",
     "05:12:07 ********1254: connection close 405 Connection Failure",
@@ -81,7 +70,18 @@
     "05:12:12 ********0206: connection close 405 Connection Failure",
     "05:12:12 ********0206: expired / closed (code 405)",
     "05:12:14 ********2563: connection close 405 Connection Failure",
-    "05:12:16 ********9425: connection close 405 Connection Failure"
+    "05:12:16 ********9425: connection close 405 Connection Failure",
+    "05:12:31 ********2634: connection close 405 Connection Failure",
+    "05:12:33 ********3254: connection close 405 Connection Failure",
+    "05:12:35 *********1795: connection close 405 Connection Failure",
+    "05:12:36 ********7387: connection close 405 Connection Failure",
+    "05:12:38 ********1254: connection close 405 Connection Failure",
+    "05:12:38 ********7170: connection close 405 Connection Failure",
+    "05:12:39 ********6325: connection close 405 Connection Failure",
+    "05:12:40 ********0206: code error: WhatsApp server se connection nahi bana (timeout)",
+    "05:12:43 ********0439: connection close 405 Connection Failure",
+    "05:12:47 ********2563: connection close 405 Connection Failure",
+    "05:12:47 ********9425: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -98,6 +98,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T05:12:20.193Z",
-  "uptime_s": 19585
+  "updated_at": "2026-12-01T05:12:51.800Z",
+  "uptime_s": 19616
 }
