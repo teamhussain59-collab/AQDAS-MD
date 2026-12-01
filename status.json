@@ -78,13 +78,7 @@
     "08:45:36 ********3254: connection close 405 Connection Failure",
     "08:45:36 ********3254: expired / closed (code 405)"
   ],
-  "guest_frames": {
-    "number": "********3254",
-    "state": "expired",
-    "frames": [
-      "08:45:36 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 10,
     "free_mb": 14837,
@@ -99,6 +93,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T08:45:36.903Z",
-  "uptime_s": 1882
+  "updated_at": "2026-12-01T08:45:40.905Z",
+  "uptime_s": 1886
 }
