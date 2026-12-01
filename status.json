@@ -72,16 +72,6 @@
     }
   ],
   "guest_log": [
-    "03:32:32 ********3254: connection close 405 Connection Failure",
-    "03:32:35 ********2563: connection close 405 Connection Failure",
-    "03:32:37 ********0206: connection close 405 Connection Failure",
-    "03:32:38 ********4254: connection close 405 Connection Failure",
-    "03:32:39 ********7387: connection close 405 Connection Failure",
-    "03:32:41 ********0439: connection close 405 Connection Failure",
-    "03:32:48 ********2634: connection close 405 Connection Failure",
-    "03:32:52 ********6325: connection close 405 Connection Failure",
-    "03:32:58 ********7170: connection close 405 Connection Failure",
-    "03:33:00 ********9425: connection close 405 Connection Failure",
     "03:33:01 *********1795: connection close 405 Connection Failure",
     "03:33:05 ********1254: connection close 405 Connection Failure",
     "03:33:06 ********3254: connection close 405 Connection Failure",
@@ -91,7 +81,17 @@
     "03:33:12 ********0206: connection close 405 Connection Failure",
     "03:33:15 ********0439: connection close 405 Connection Failure",
     "03:33:22 ********2634: connection close 405 Connection Failure",
-    "03:33:27 ********6325: connection close 405 Connection Failure"
+    "03:33:27 ********6325: connection close 405 Connection Failure",
+    "03:33:33 ********7170: connection close 405 Connection Failure",
+    "03:33:34 *********1795: connection close 405 Connection Failure",
+    "03:33:35 ********9425: connection close 405 Connection Failure",
+    "03:33:38 ********1254: connection close 405 Connection Failure",
+    "03:33:39 ********2563: connection close 405 Connection Failure",
+    "03:33:41 ********3254: connection close 405 Connection Failure",
+    "03:33:43 ********0206: connection close 405 Connection Failure",
+    "03:33:44 ********7387: connection close 405 Connection Failure",
+    "03:33:45 ********4254: connection close 405 Connection Failure",
+    "03:33:48 ********0439: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -108,6 +108,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-01T03:33:31.283Z",
-  "uptime_s": 13656
+  "updated_at": "2026-12-01T03:33:52.639Z",
+  "uptime_s": 13677
 }
