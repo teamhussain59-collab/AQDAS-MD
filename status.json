@@ -71,13 +71,13 @@
   "guest_frames": null,
   "mem": {
     "sessions": 7,
-    "free_mb": 14595,
+    "free_mb": 14732,
     "total_mb": 15983,
-    "rss_mb": 363,
-    "heap_mb": 89,
+    "rss_mb": 291,
+    "heap_mb": 46,
     "heap_limit_mb": 4144,
-    "per_session_mb": 19,
-    "room_for": 301
+    "per_session_mb": 15,
+    "room_for": 347
   },
   "channel": {
     "ok": true,
@@ -87,6 +87,6 @@
     "opted_in": 2,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-02T21:02:22.046Z",
-  "uptime_s": 19187
+  "updated_at": "2026-12-02T21:02:41.727Z",
+  "uptime_s": 19206
 }
