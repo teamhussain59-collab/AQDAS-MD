@@ -54,11 +54,6 @@
       "number": "********2634",
       "state": "connected",
       "autostatus": "off"
-    },
-    {
-      "number": "********7157",
-      "state": "connected",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -84,16 +79,17 @@
     "09:42:58 ********7157: logged out"
   ],
   "guest_frames": {
-    "number": "********7157",
+    "number": "********2634",
     "state": "connected",
     "frames": [
-      "09:41:53 iq:set <pair-device>",
-      "09:41:54 iq:result <link_code_companion_reg[companion_hello]>",
-      "09:42:10 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "09:42:10 iq:result",
-      "09:42:12 iq:set <pair-success>",
-      "09:42:13 stream:error: code=515",
-      "09:42:13 xmlstreamend:"
+      "09:02:14 iq:set <pair-device>",
+      "09:02:14 iq:result <link_code_companion_reg[companion_hello]>",
+      "09:02:44 iq:result",
+      "09:02:45 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "09:02:45 iq:result",
+      "09:02:47 iq:set <pair-success>",
+      "09:02:48 stream:error: code=515",
+      "09:02:48 xmlstreamend:"
     ]
   },
   "mem": {
@@ -114,6 +110,6 @@
     "opted_in": 3,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-02T09:42:58.592Z",
-  "uptime_s": 7611
+  "updated_at": "2026-12-02T09:43:02.592Z",
+  "uptime_s": 7615
 }
