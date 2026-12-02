@@ -9,6 +9,52 @@
   "commands": 594,
   "panel_url": "https://convenience-tags-trained-representing.trycloudflare.com",
   "panel_at": "2026-12-02T21:33:13.322Z",
-  "updated_at": "2026-12-02T21:33:14.019Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "21:33:12 ********9425: LINKING (phone ne code accept kiya)",
+    "21:33:12 ********1254: LINKING (phone ne code accept kiya)",
+    "21:33:12 ********9425: CONNECTED ✅",
+    "21:33:12 ********7170: LINKING (phone ne code accept kiya)",
+    "21:33:12 ********1254: CONNECTED ✅",
+    "21:33:12 *********1795: LINKING (phone ne code accept kiya)",
+    "21:33:13 ********6325: LINKING (phone ne code accept kiya)",
+    "21:33:13 ********7170: CONNECTED ✅",
+    "21:33:13 ********2563: connection close 403 Connection Failure",
+    "21:33:13 *********1795: CONNECTED ✅",
+    "21:33:14 ********6325: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-02T21:33:18.322Z",
+  "uptime_s": 12
 }
