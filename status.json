@@ -75,7 +75,9 @@
       "11:24:50 iq:set <pair-device>",
       "11:24:50 iq:result <link_code_companion_reg[companion_hello]>",
       "11:25:20 iq:result",
-      "11:25:50 iq:result"
+      "11:25:50 iq:result",
+      "11:26:20 iq:get",
+      "11:26:20 iq:result"
     ]
   },
   "mem": {
@@ -96,6 +98,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-03T11:26:13.265Z",
-  "uptime_s": 7924
+  "updated_at": "2026-12-03T11:26:24.644Z",
+  "uptime_s": 7936
 }
