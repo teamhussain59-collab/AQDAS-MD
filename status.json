@@ -48,6 +48,11 @@
       "number": "********6254",
       "state": "linking",
       "autostatus": "off"
+    },
+    {
+      "number": "qr",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -73,15 +78,10 @@
     "15:40:48 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": {
-    "number": "********6254",
-    "state": "linking",
+    "number": "",
+    "state": "pairing",
     "frames": [
-      "15:39:37 iq:set <pair-device>",
-      "15:39:38 iq:result <link_code_companion_reg[companion_hello]>",
-      "15:40:07 iq:result",
-      "15:40:19 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "15:40:19 iq:result",
-      "15:40:37 iq:result"
+      "15:40:54 iq:set <pair-device>"
     ]
   },
   "panel_at": "2026-12-03T14:14:48.893Z",
@@ -103,6 +103,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-03T15:40:52.946Z",
-  "uptime_s": 5188
+  "updated_at": "2026-12-03T15:40:58.717Z",
+  "uptime_s": 5194
 }
