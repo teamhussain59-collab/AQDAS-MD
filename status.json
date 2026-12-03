@@ -4,84 +4,8 @@
   "code_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "47027245915",
+  "run_id": "47073954702",
   "slots_max": "unlimited",
-  "commands": 594,
-  "panel_url": "https://volvo-variance-oem-carrying.trycloudflare.com",
-  "linked": [
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********1795",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********6325",
-      "state": "connected",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********2563",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********1254",
-      "state": "connected",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********7170",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "09:04:18 ********2563: connection close 403 Connection Failure",
-    "09:04:50 ********2563: connection close 403 Connection Failure",
-    "09:05:23 ********2563: connection close 403 Connection Failure",
-    "09:05:54 ********2563: connection close 403 Connection Failure",
-    "09:06:26 ********2563: connection close 403 Connection Failure",
-    "09:06:57 ********2563: connection close 403 Connection Failure",
-    "09:07:30 ********2563: connection close 403 Connection Failure",
-    "09:08:01 ********2563: connection close 403 Connection Failure",
-    "09:08:03 ********6325: connection close 500 Stream Errored (ack)",
-    "09:08:05 ********6325: CONNECTED ✅",
-    "09:08:37 ********2563: connection close 403 Connection Failure",
-    "09:09:08 ********2563: connection close 403 Connection Failure",
-    "09:09:40 ********2563: connection close 403 Connection Failure",
-    "09:10:11 ********2563: connection close 403 Connection Failure",
-    "09:10:43 ********2563: connection close 403 Connection Failure",
-    "09:11:15 ********2563: connection close 403 Connection Failure",
-    "09:11:50 ********2563: connection close 403 Connection Failure",
-    "09:12:22 ********2563: connection close 403 Connection Failure",
-    "09:12:56 ********2563: connection close 403 Connection Failure",
-    "09:13:31 ********2563: connection close 403 Connection Failure"
-  ],
-  "guest_frames": null,
-  "panel_at": "2026-12-03T03:24:04.367Z",
-  "mem": {
-    "sessions": 6,
-    "free_mb": 14319,
-    "total_mb": 15701,
-    "rss_mb": 406,
-    "heap_mb": 166,
-    "heap_limit_mb": 2096,
-    "per_session_mb": 32,
-    "room_for": 84
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 1,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-03T09:13:47.014Z",
-  "uptime_s": 21006
+  "updated_at": "2026-12-03T09:14:13.203Z",
+  "uptime_s": 4
 }
