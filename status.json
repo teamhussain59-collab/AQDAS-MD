@@ -9,6 +9,52 @@
   "commands": 594,
   "panel_url": "https://optimization-physics-casa-mainly.trycloudflare.com",
   "panel_at": "2026-12-03T09:14:17.366Z",
-  "updated_at": "2026-12-03T09:14:17.366Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "09:14:15 ********7170: LINKING (phone ne code accept kiya)",
+    "09:14:15 ********7170: CONNECTED ✅",
+    "09:14:15 *********1795: LINKING (phone ne code accept kiya)",
+    "09:14:15 ********6325: LINKING (phone ne code accept kiya)",
+    "09:14:15 ********1254: LINKING (phone ne code accept kiya)",
+    "09:14:15 ********9425: LINKING (phone ne code accept kiya)",
+    "09:14:16 ********6325: CONNECTED ✅",
+    "09:14:16 ********1254: CONNECTED ✅",
+    "09:14:16 ********9425: CONNECTED ✅",
+    "09:14:16 *********1795: CONNECTED ✅",
+    "09:14:18 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-03T09:14:22.916Z",
+  "uptime_s": 14
 }
