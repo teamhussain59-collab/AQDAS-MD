@@ -9,6 +9,60 @@
   "commands": 594,
   "panel_url": "https://submitting-lamp-direction-gbp.trycloudflare.com",
   "panel_at": "2026-12-03T20:05:13.245Z",
-  "updated_at": "2026-12-03T20:05:13.245Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "20:05:10 ********7170: LINKING (phone ne code accept kiya)",
+    "20:05:10 ********7170: CONNECTED ✅",
+    "20:05:10 ********4254: LINKING (phone ne code accept kiya)",
+    "20:05:10 *********1795: LINKING (phone ne code accept kiya)",
+    "20:05:11 ********4254: CONNECTED ✅",
+    "20:05:11 ********1254: LINKING (phone ne code accept kiya)",
+    "20:05:11 ********9425: LINKING (phone ne code accept kiya)",
+    "20:05:11 ********6325: LINKING (phone ne code accept kiya)",
+    "20:05:11 ********2563: connection close 403 Connection Failure",
+    "20:05:11 *********1795: CONNECTED ✅",
+    "20:05:11 ********1254: CONNECTED ✅",
+    "20:05:11 ********9425: CONNECTED ✅",
+    "20:05:12 ********6325: CONNECTED ✅",
+    "20:05:14 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-03T20:05:18.701Z",
+  "uptime_s": 15
 }
