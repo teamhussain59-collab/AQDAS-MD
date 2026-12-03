@@ -43,11 +43,14 @@
       "number": "********4254",
       "state": "connected",
       "autostatus": "off"
+    },
+    {
+      "number": "********6254",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "15:30:45 ********2563: connection close 403 Connection Failure",
-    "15:31:16 ********4254: code bana",
     "15:31:17 ********2563: connection close 403 Connection Failure",
     "15:31:49 ********2563: connection close 403 Connection Failure",
     "15:32:24 ********2563: connection close 403 Connection Failure",
@@ -65,21 +68,16 @@
     "15:37:27 ********2563: connection close 403 Connection Failure",
     "15:38:01 ********2563: connection close 403 Connection Failure",
     "15:38:35 ********2563: connection close 403 Connection Failure",
-    "15:39:10 ********2563: connection close 403 Connection Failure"
+    "15:39:10 ********2563: connection close 403 Connection Failure",
+    "15:39:41 ********2563: connection close 403 Connection Failure",
+    "15:39:42 ********6254: code bana"
   ],
   "guest_frames": {
-    "number": "********4254",
-    "state": "connected",
+    "number": "********6254",
+    "state": "pairing",
     "frames": [
-      "15:31:11 iq:set <pair-device>",
-      "15:31:11 iq:result <link_code_companion_reg[companion_hello]>",
-      "15:31:41 iq:result",
-      "15:32:11 iq:result",
-      "15:32:29 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "15:32:29 iq:result",
-      "15:32:32 iq:set <pair-success>",
-      "15:32:33 stream:error: code=515",
-      "15:32:33 xmlstreamend:"
+      "15:39:37 iq:set <pair-device>",
+      "15:39:38 iq:result <link_code_companion_reg[companion_hello]>"
     ]
   },
   "panel_at": "2026-12-03T14:14:48.893Z",
@@ -101,6 +99,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-03T15:39:29.288Z",
-  "uptime_s": 5105
+  "updated_at": "2026-12-03T15:39:46.793Z",
+  "uptime_s": 5122
 }
