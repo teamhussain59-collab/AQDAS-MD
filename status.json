@@ -8,6 +8,67 @@
   "slots_max": "unlimited",
   "panel_url": null,
   "commands": 594,
-  "updated_at": "2026-12-04T15:16:31.812Z",
-  "uptime_s": 10
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "15:16:30 ********1254: LINKING (phone ne code accept kiya)",
+    "15:16:31 *********1795: LINKING (phone ne code accept kiya)",
+    "15:16:31 ********4254: LINKING (phone ne code accept kiya)",
+    "15:16:31 ********1254: CONNECTED ✅",
+    "15:16:31 *********5974: LINKING (phone ne code accept kiya)",
+    "15:16:31 ********7170: LINKING (phone ne code accept kiya)",
+    "15:16:31 ********2634: LINKING (phone ne code accept kiya)",
+    "15:16:31 ********6325: LINKING (phone ne code accept kiya)",
+    "15:16:31 *********1795: CONNECTED ✅",
+    "15:16:31 ********4254: CONNECTED ✅",
+    "15:16:31 ********2563: connection close 403 Connection Failure",
+    "15:16:31 ********2634: CONNECTED ✅",
+    "15:16:31 ********7170: CONNECTED ✅",
+    "15:16:32 *********5974: CONNECTED ✅",
+    "15:16:32 ********6325: CONNECTED ✅",
+    "15:16:36 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-04T15:16:40.454Z",
+  "uptime_s": 18
 }
