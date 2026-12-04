@@ -8,6 +8,66 @@
   "slots_max": "unlimited",
   "panel_url": null,
   "commands": 594,
-  "updated_at": "2026-12-04T09:26:03.320Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "09:26:02 ********1254: LINKING (phone ne code accept kiya)",
+    "09:26:02 ********7170: LINKING (phone ne code accept kiya)",
+    "09:26:02 ********1254: CONNECTED ✅",
+    "09:26:02 ********7170: CONNECTED ✅",
+    "09:26:02 *********5974: LINKING (phone ne code accept kiya)",
+    "09:26:02 ********4254: LINKING (phone ne code accept kiya)",
+    "09:26:02 ********6325: LINKING (phone ne code accept kiya)",
+    "09:26:02 *********1795: LINKING (phone ne code accept kiya)",
+    "09:26:02 *********5974: CONNECTED ✅",
+    "09:26:03 ********4254: CONNECTED ✅",
+    "09:26:03 ********2634: LINKING (phone ne code accept kiya)",
+    "09:26:03 *********1795: CONNECTED ✅",
+    "09:26:03 ********6325: CONNECTED ✅",
+    "09:26:03 ********2634: CONNECTED ✅",
+    "09:26:04 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-04T09:26:08.152Z",
+  "uptime_s": 14
 }
