@@ -52,7 +52,6 @@
     }
   ],
   "guest_log": [
-    "07:13:23 ********2563: connection close 403 Connection Failure",
     "07:13:24 ********1254: connection close 500 Stream Errored (ack)",
     "07:13:28 ********1254: CONNECTED ✅",
     "07:13:55 ********2563: connection close 403 Connection Failure",
@@ -71,7 +70,8 @@
     "07:18:19 ********2563: connection close 403 Connection Failure",
     "07:18:33 *********5974: LINKING (phone ne code accept kiya)",
     "07:18:39 *********5974: connection close 515 Stream Errored (restart required)",
-    "07:18:42 *********5974: CONNECTED ✅"
+    "07:18:42 *********5974: CONNECTED ✅",
+    "07:18:54 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": {
     "number": "*********5974",
@@ -104,6 +104,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-04T07:18:46.678Z",
-  "uptime_s": 19395
+  "updated_at": "2026-12-04T07:18:58.323Z",
+  "uptime_s": 19406
 }
