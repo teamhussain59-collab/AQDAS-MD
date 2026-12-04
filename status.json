@@ -52,26 +52,26 @@
     }
   ],
   "guest_log": [
-    "21:39:11 ********2563: connection close 403 Connection Failure",
-    "21:39:43 ********2563: connection close 403 Connection Failure",
-    "21:39:46 *********1795: connection close 428 Connection Terminated",
-    "21:39:49 *********1795: CONNECTED ✅",
-    "21:40:18 ********2563: connection close 403 Connection Failure",
-    "21:40:49 ********2563: connection close 403 Connection Failure",
-    "21:41:23 ********2563: connection close 403 Connection Failure",
-    "21:41:58 ********2563: connection close 403 Connection Failure",
-    "21:42:33 ********2563: connection close 403 Connection Failure",
-    "21:43:07 ********2563: connection close 403 Connection Failure",
-    "21:43:38 ********2563: connection close 403 Connection Failure",
-    "21:44:10 ********2563: connection close 403 Connection Failure",
-    "21:44:43 ********2563: connection close 403 Connection Failure",
     "21:45:18 ********2563: connection close 403 Connection Failure",
     "21:45:50 ********2563: connection close 403 Connection Failure",
     "21:46:25 ********2563: connection close 403 Connection Failure",
     "21:46:57 ********2563: connection close 403 Connection Failure",
     "21:47:32 ********2563: connection close 403 Connection Failure",
     "21:48:04 ********2563: connection close 403 Connection Failure",
-    "21:48:38 ********2563: connection close 403 Connection Failure"
+    "21:48:38 ********2563: connection close 403 Connection Failure",
+    "21:49:05 ********6325: connection close 500 Stream Errored (ack)",
+    "21:49:06 ********7170: connection close 500 Stream Errored (ack)",
+    "21:49:06 ********2634: connection close 500 Stream Errored (ack)",
+    "21:49:06 ********1254: connection close 500 Stream Errored (ack)",
+    "21:49:08 ********6325: CONNECTED ✅",
+    "21:49:08 *********5974: connection close 500 Stream Errored (ack)",
+    "21:49:09 ********2634: CONNECTED ✅",
+    "21:49:09 ********7170: CONNECTED ✅",
+    "21:49:09 ********1254: CONNECTED ✅",
+    "21:49:10 ********4254: connection close 500 Stream Errored (ack)",
+    "21:49:11 *********5974: CONNECTED ✅",
+    "21:49:12 ********2563: connection close 403 Connection Failure",
+    "21:49:12 ********4254: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -92,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-04T21:49:00.632Z",
-  "uptime_s": 6006
+  "updated_at": "2026-12-04T21:49:16.860Z",
+  "uptime_s": 6022
 }
