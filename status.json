@@ -46,15 +46,11 @@
     },
     {
       "number": "*********5974",
-      "state": "pairing",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "17:56:26 ********2563: connection close 403 Connection Failure",
-    "17:57:00 ********2563: connection close 403 Connection Failure",
-    "17:57:36 ********2563: connection close 403 Connection Failure",
-    "17:58:07 ********2563: connection close 403 Connection Failure",
     "17:58:40 ********2563: connection close 403 Connection Failure",
     "17:59:13 ********2563: connection close 403 Connection Failure",
     "17:59:48 ********2563: connection close 403 Connection Failure",
@@ -70,14 +66,24 @@
     "18:05:04 *********5974: connection close 401 Stream Errored (conflict)",
     "18:05:04 *********5974: logged out",
     "18:05:22 ********2563: connection close 403 Connection Failure",
-    "18:05:28 *********5974: code bana"
+    "18:05:28 *********5974: code bana",
+    "18:05:52 *********5974: LINKING (phone ne code accept kiya)",
+    "18:05:55 ********2563: connection close 403 Connection Failure",
+    "18:05:56 *********5974: connection close 515 Stream Errored (restart required)",
+    "18:06:00 *********5974: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "*********5974",
-    "state": "pairing",
+    "state": "connected",
     "frames": [
       "18:05:23 iq:set <pair-device>",
-      "18:05:23 iq:result <link_code_companion_reg[companion_hello]>"
+      "18:05:23 iq:result <link_code_companion_reg[companion_hello]>",
+      "18:05:52 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "18:05:52 iq:result",
+      "18:05:52 iq:result",
+      "18:05:56 iq:set <pair-success>",
+      "18:05:56 stream:error: code=515",
+      "18:05:56 xmlstreamend:"
     ]
   },
   "panel_at": "2026-12-04T15:17:05.984Z",
@@ -99,6 +105,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-04T18:05:32.106Z",
-  "uptime_s": 10150
+  "updated_at": "2026-12-04T18:06:04.670Z",
+  "uptime_s": 10183
 }
