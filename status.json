@@ -47,15 +47,11 @@
     },
     {
       "number": "********4254",
-      "state": "pairing",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "01:12:24 ********2563: connection close 403 Connection Failure",
-    "01:12:57 ********2563: connection close 403 Connection Failure",
-    "01:13:29 ********2563: connection close 403 Connection Failure",
-    "01:14:03 ********2563: connection close 403 Connection Failure",
     "01:14:36 ********2563: connection close 403 Connection Failure",
     "01:15:10 ********2563: connection close 403 Connection Failure",
     "01:15:42 ********2563: connection close 403 Connection Failure",
@@ -71,14 +67,24 @@
     "01:21:06 ********4254: code bana",
     "01:21:10 ********2563: connection close 403 Connection Failure",
     "01:21:12 ********7170: connection close 500 Stream Errored (ack)",
-    "01:21:15 ********7170: CONNECTED ✅"
+    "01:21:15 ********7170: CONNECTED ✅",
+    "01:21:35 ********4254: LINKING (phone ne code accept kiya)",
+    "01:21:39 ********4254: connection close 515 Stream Errored (restart required)",
+    "01:21:41 ********2563: connection close 403 Connection Failure",
+    "01:21:43 ********4254: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "********4254",
-    "state": "pairing",
+    "state": "connected",
     "frames": [
       "01:21:01 iq:set <pair-device>",
-      "01:21:02 iq:result <link_code_companion_reg[companion_hello]>"
+      "01:21:02 iq:result <link_code_companion_reg[companion_hello]>",
+      "01:21:31 iq:result",
+      "01:21:34 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "01:21:35 iq:result",
+      "01:21:37 iq:set <pair-success>",
+      "01:21:39 stream:error: code=515",
+      "01:21:39 xmlstreamend:"
     ]
   },
   "mem": {
@@ -99,6 +105,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-04T01:21:19.043Z",
-  "uptime_s": 18975
+  "updated_at": "2026-12-04T01:21:47.215Z",
+  "uptime_s": 19003
 }
