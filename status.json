@@ -51,15 +51,6 @@
     }
   ],
   "guest_log": [
-    "10:55:13 ********2563: connection close 403 Connection Failure",
-    "10:55:44 ********2563: connection close 403 Connection Failure",
-    "10:56:19 ********2563: connection close 403 Connection Failure",
-    "10:56:52 ********2563: connection close 403 Connection Failure",
-    "10:57:26 ********2563: connection close 403 Connection Failure",
-    "10:57:58 ********2563: connection close 403 Connection Failure",
-    "10:58:33 ********2563: connection close 403 Connection Failure",
-    "10:59:05 ********2563: connection close 403 Connection Failure",
-    "10:59:38 ********2563: connection close 403 Connection Failure",
     "11:00:12 ********2563: connection close 403 Connection Failure",
     "11:00:45 ********2563: connection close 403 Connection Failure",
     "11:01:18 ********2563: connection close 403 Connection Failure",
@@ -70,7 +61,16 @@
     "11:03:58 ********2563: connection close 403 Connection Failure",
     "11:04:32 ********2563: connection close 403 Connection Failure",
     "11:05:06 ********2563: connection close 403 Connection Failure",
-    "11:05:38 ********2563: connection close 403 Connection Failure"
+    "11:05:38 ********2563: connection close 403 Connection Failure",
+    "11:06:05 ********4254: connection close 500 Stream Errored (ack)",
+    "11:06:06 ********7170: connection close 500 Stream Errored (ack)",
+    "11:06:06 ********2634: connection close 500 Stream Errored (ack)",
+    "11:06:06 ********1254: connection close 500 Stream Errored (ack)",
+    "11:06:08 ********4254: CONNECTED ✅",
+    "11:06:08 ********2634: CONNECTED ✅",
+    "11:06:09 ********1254: CONNECTED ✅",
+    "11:06:09 ********7170: CONNECTED ✅",
+    "11:06:10 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": {
     "number": "*********5974",
@@ -104,6 +104,6 @@
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
   "panel_at": "2026-12-04T09:27:23.451Z",
-  "updated_at": "2026-12-04T11:06:00.240Z",
-  "uptime_s": 6006
+  "updated_at": "2026-12-04T11:06:14.116Z",
+  "uptime_s": 6020
 }
