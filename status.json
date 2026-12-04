@@ -87,13 +87,13 @@
   },
   "mem": {
     "sessions": 8,
-    "free_mb": 14439,
+    "free_mb": 14746,
     "total_mb": 15983,
-    "rss_mb": 607,
-    "heap_mb": 190,
+    "rss_mb": 314,
+    "heap_mb": 72,
     "heap_limit_mb": 4144,
-    "per_session_mb": 46,
-    "room_for": 120
+    "per_session_mb": 15,
+    "room_for": 345
   },
   "channel": {
     "ok": true,
@@ -104,6 +104,6 @@
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
   "panel_at": "2026-12-04T09:27:23.451Z",
-  "updated_at": "2026-12-04T10:25:39.718Z",
-  "uptime_s": 3586
+  "updated_at": "2026-12-04T10:25:59.157Z",
+  "uptime_s": 3605
 }
