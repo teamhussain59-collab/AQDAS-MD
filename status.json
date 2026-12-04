@@ -9,6 +9,66 @@
   "commands": 594,
   "panel_url": "https://enhancement-assume-cord-banana.trycloudflare.com",
   "panel_at": "2026-12-04T01:55:39.269Z",
-  "updated_at": "2026-12-04T01:55:39.607Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "01:55:39 ********1254: LINKING (phone ne code accept kiya)",
+    "01:55:39 ********4254: LINKING (phone ne code accept kiya)",
+    "01:55:39 *********1795: LINKING (phone ne code accept kiya)",
+    "01:55:39 ********1254: CONNECTED ✅",
+    "01:55:39 ********9425: LINKING (phone ne code accept kiya)",
+    "01:55:39 *********5974: LINKING (phone ne code accept kiya)",
+    "01:55:39 ********4254: CONNECTED ✅",
+    "01:55:39 ********6325: LINKING (phone ne code accept kiya)",
+    "01:55:39 ********7170: LINKING (phone ne code accept kiya)",
+    "01:55:39 ********2563: connection close 403 Connection Failure",
+    "01:55:39 *********1795: CONNECTED ✅",
+    "01:55:39 ********9425: CONNECTED ✅",
+    "01:55:40 *********5974: CONNECTED ✅",
+    "01:55:40 ********6325: CONNECTED ✅",
+    "01:55:40 ********7170: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-04T01:55:44.325Z",
+  "uptime_s": 12
 }
