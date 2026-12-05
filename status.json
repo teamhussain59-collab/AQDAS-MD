@@ -43,11 +43,14 @@
       "number": "********4254",
       "state": "connected",
       "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "09:54:37 ********1254: connection close 500 Stream Errored (ack)",
-    "09:54:39 ********1254: CONNECTED ✅",
     "09:55:04 ********2563: connection close 403 Connection Failure",
     "09:55:37 ********2563: connection close 403 Connection Failure",
     "09:56:12 ********2563: connection close 403 Connection Failure",
@@ -65,9 +68,18 @@
     "10:02:54 ********2563: connection close 403 Connection Failure",
     "10:03:27 ********2563: connection close 403 Connection Failure",
     "10:04:02 ********2563: connection close 403 Connection Failure",
-    "10:04:35 ********2563: connection close 403 Connection Failure"
+    "10:04:35 ********2563: connection close 403 Connection Failure",
+    "10:05:06 ********2563: connection close 403 Connection Failure",
+    "10:05:09 ********7157: code bana"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "********7157",
+    "state": "pairing",
+    "frames": [
+      "10:05:04 iq:set <pair-device>",
+      "10:05:04 iq:result <link_code_companion_reg[companion_hello]>"
+    ]
+  },
   "panel_at": "2026-12-05T05:27:05.043Z",
   "mem": {
     "sessions": 7,
@@ -87,6 +99,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-05T10:04:44.351Z",
-  "uptime_s": 16685
+  "updated_at": "2026-12-05T10:05:13.285Z",
+  "uptime_s": 16714
 }
