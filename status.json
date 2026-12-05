@@ -46,14 +46,11 @@
     },
     {
       "number": "********7157",
-      "state": "pairing",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "09:55:04 ********2563: connection close 403 Connection Failure",
-    "09:55:37 ********2563: connection close 403 Connection Failure",
-    "09:56:12 ********2563: connection close 403 Connection Failure",
     "09:56:45 ********2563: connection close 403 Connection Failure",
     "09:57:19 ********2563: connection close 403 Connection Failure",
     "09:57:51 ********2563: connection close 403 Connection Failure",
@@ -70,14 +67,22 @@
     "10:04:02 ********2563: connection close 403 Connection Failure",
     "10:04:35 ********2563: connection close 403 Connection Failure",
     "10:05:06 ********2563: connection close 403 Connection Failure",
-    "10:05:09 ********7157: code bana"
+    "10:05:09 ********7157: code bana",
+    "10:05:19 ********7157: LINKING (phone ne code accept kiya)",
+    "10:05:22 ********7157: connection close 515 Stream Errored (restart required)",
+    "10:05:25 ********7157: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "********7157",
-    "state": "pairing",
+    "state": "connected",
     "frames": [
       "10:05:04 iq:set <pair-device>",
-      "10:05:04 iq:result <link_code_companion_reg[companion_hello]>"
+      "10:05:04 iq:result <link_code_companion_reg[companion_hello]>",
+      "10:05:19 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "10:05:19 iq:result",
+      "10:05:21 iq:set <pair-success>",
+      "10:05:22 stream:error: code=515",
+      "10:05:22 xmlstreamend:"
     ]
   },
   "panel_at": "2026-12-05T05:27:05.043Z",
@@ -99,6 +104,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-05T10:05:13.285Z",
-  "uptime_s": 16714
+  "updated_at": "2026-12-05T10:05:29.656Z",
+  "uptime_s": 16731
 }
