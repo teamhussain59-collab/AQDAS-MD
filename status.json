@@ -9,6 +9,71 @@
   "commands": 594,
   "panel_url": "https://former-order-beautiful-banana.trycloudflare.com",
   "panel_at": "2026-12-05T23:39:56.555Z",
-  "updated_at": "2026-12-05T23:39:57.581Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "restoring",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "restoring",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "restoring",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "23:40:00 ********4254: connection close 405 Connection Failure",
+    "23:40:00 ********2634: connection close 405 Connection Failure",
+    "23:40:00 ********1254: connection close 405 Connection Failure",
+    "23:40:01 *********1795: connection close 405 Connection Failure",
+    "23:40:03 ********7170: connection close 405 Connection Failure",
+    "23:40:03 ********2634: connection close 405 Connection Failure",
+    "23:40:03 ********2563: connection close 405 Connection Failure",
+    "23:40:03 ********6325: connection close 405 Connection Failure",
+    "23:40:04 ********7157: connection close 405 Connection Failure",
+    "23:40:05 *********1795: connection close 405 Connection Failure",
+    "23:40:06 ********4254: connection close 405 Connection Failure",
+    "23:40:07 ********1254: connection close 405 Connection Failure",
+    "23:40:08 ********7170: connection close 405 Connection Failure",
+    "23:40:08 ********2563: connection close 405 Connection Failure",
+    "23:40:09 ********2634: connection close 405 Connection Failure",
+    "23:40:12 ********6325: connection close 405 Connection Failure",
+    "23:40:12 ********4254: connection close 405 Connection Failure",
+    "23:40:12 ********1254: connection close 405 Connection Failure",
+    "23:40:12 ********7157: connection close 405 Connection Failure",
+    "23:40:12 *********1795: connection close 405 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-05T23:40:16.769Z",
+  "uptime_s": 29
 }
