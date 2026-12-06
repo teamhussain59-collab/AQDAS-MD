@@ -57,16 +57,6 @@
     }
   ],
   "guest_log": [
-    "07:00:14 ********2563: connection close 405 Connection Failure",
-    "07:00:15 ********7170: connection close 405 Connection Failure",
-    "07:00:22 ********6325: connection close 405 Connection Failure",
-    "07:00:28 *********1795: connection close 405 Connection Failure",
-    "07:00:28 ********2634: connection close 405 Connection Failure",
-    "07:00:31 ********7157: connection close 405 Connection Failure",
-    "07:00:32 ********1254: connection close 405 Connection Failure",
-    "07:00:42 ********4254: connection close 405 Connection Failure",
-    "07:00:48 ********7170: connection close 405 Connection Failure",
-    "07:00:48 ********2563: connection close 405 Connection Failure",
     "07:00:56 ********6325: connection close 405 Connection Failure",
     "07:01:02 ********2634: connection close 405 Connection Failure",
     "07:01:03 ********0890: connection close 405 Connection Failure",
@@ -76,13 +66,23 @@
     "07:01:07 ********1254: connection close 405 Connection Failure",
     "07:01:14 ********4254: connection close 405 Connection Failure",
     "07:01:19 qr: connection close 405 Connection Failure",
-    "07:01:19 qr: expired / closed (code 405)"
+    "07:01:19 qr: expired / closed (code 405)",
+    "07:01:22 ********2563: connection close 405 Connection Failure",
+    "07:01:23 ********7170: connection close 405 Connection Failure",
+    "07:01:27 ********6325: connection close 405 Connection Failure",
+    "07:01:31 ********0890: code error: WhatsApp server se connection nahi bana (timeout)",
+    "07:01:33 ********2634: connection close 405 Connection Failure",
+    "07:01:36 *********1795: connection close 405 Connection Failure",
+    "07:01:37 ********7157: connection close 405 Connection Failure",
+    "07:01:39 ********1254: connection close 405 Connection Failure",
+    "07:01:39 ********0890: connection close 405 Connection Failure",
+    "07:01:39 ********0890: expired / closed (code 405)"
   ],
   "guest_frames": {
-    "number": "",
+    "number": "********0890",
     "state": "expired",
     "frames": [
-      "07:01:19 failure:"
+      "07:01:39 failure:"
     ]
   },
   "mem": {
@@ -99,6 +99,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T07:01:19.676Z",
-  "uptime_s": 7165
+  "updated_at": "2026-12-06T07:01:39.901Z",
+  "uptime_s": 7186
 }
