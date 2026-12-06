@@ -74,6 +74,16 @@
     "05:02:31 ********6325: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
-  "updated_at": "2026-12-06T05:02:35.379Z",
-  "uptime_s": 41
+  "mem": {
+    "sessions": 8,
+    "free_mb": 14875,
+    "total_mb": 15982,
+    "rss_mb": 175,
+    "heap_mb": 41,
+    "heap_limit_mb": 4144,
+    "per_session_mb": 15,
+    "room_for": 348
+  },
+  "updated_at": "2026-12-06T05:03:01.242Z",
+  "uptime_s": 67
 }
