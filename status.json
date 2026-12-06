@@ -47,7 +47,6 @@
     }
   ],
   "guest_log": [
-    "14:40:07 ********7170: connection close 405 Connection Failure",
     "14:40:25 ********6325: connection close 405 Connection Failure",
     "14:40:25 *********1795: connection close 405 Connection Failure",
     "14:40:26 ********4197: code error: WhatsApp server se connection nahi bana (timeout)",
@@ -66,7 +65,8 @@
     "14:41:19 ********4197: connection close 405 Connection Failure",
     "14:41:19 ********4197: expired / closed (code 405)",
     "14:41:28 ********6325: connection close 405 Connection Failure",
-    "14:41:30 *********1795: connection close 405 Connection Failure"
+    "14:41:30 *********1795: connection close 405 Connection Failure",
+    "14:41:34 ********1254: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -83,6 +83,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T14:41:34.327Z",
-  "uptime_s": 2409
+  "updated_at": "2026-12-06T14:41:38.629Z",
+  "uptime_s": 2413
 }
