@@ -44,15 +44,9 @@
       "number": "********4254",
       "state": "restoring",
       "autostatus": "view+react"
-    },
-    {
-      "number": "********4197",
-      "state": "pairing",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "14:36:19 ********7170: connection close 405 Connection Failure",
     "14:36:19 ********4254: connection close 405 Connection Failure",
     "14:36:30 ********4197: connection close 405 Connection Failure",
     "14:36:30 ********4197: expired / closed (code 405)",
@@ -71,15 +65,10 @@
     "14:37:13 ********2563: connection close 405 Connection Failure",
     "14:37:13 ********2634: connection close 405 Connection Failure",
     "14:37:13 ********4197: connection close 405 Connection Failure",
-    "14:37:13 ********4197: expired / closed (code 405)"
+    "14:37:13 ********4197: expired / closed (code 405)",
+    "14:37:15 ********1254: connection close 405 Connection Failure"
   ],
-  "guest_frames": {
-    "number": "********4197",
-    "state": "expired",
-    "frames": [
-      "14:37:13 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 8,
     "free_mb": 14862,
@@ -94,6 +83,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T14:37:13.939Z",
-  "uptime_s": 2149
+  "updated_at": "2026-12-06T14:37:19.832Z",
+  "uptime_s": 2155
 }
