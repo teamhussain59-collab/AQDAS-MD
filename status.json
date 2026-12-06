@@ -9,6 +9,60 @@
   "commands": 592,
   "panel_url": "https://patient-substance-organisations-luke.trycloudflare.com",
   "panel_at": "2026-12-06T23:46:53.722Z",
-  "updated_at": "2026-12-06T23:46:54.125Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "23:46:53 ********7170: LINKING (phone ne code accept kiya)",
+    "23:46:53 *********1795: LINKING (phone ne code accept kiya)",
+    "23:46:53 ********2634: LINKING (phone ne code accept kiya)",
+    "23:46:53 ********4254: LINKING (phone ne code accept kiya)",
+    "23:46:53 ********6325: LINKING (phone ne code accept kiya)",
+    "23:46:53 ********1254: LINKING (phone ne code accept kiya)",
+    "23:46:53 ********2634: CONNECTED ✅",
+    "23:46:53 ********6325: CONNECTED ✅",
+    "23:46:53 *********1795: CONNECTED ✅",
+    "23:46:53 ********7170: CONNECTED ✅",
+    "23:46:54 ********4254: CONNECTED ✅",
+    "23:46:54 ********1254: CONNECTED ✅",
+    "23:46:58 ********2563: connection close 403 Connection Failure",
+    "23:47:02 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-06T23:47:06.277Z",
+  "uptime_s": 20
 }
