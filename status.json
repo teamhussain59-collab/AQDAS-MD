@@ -52,10 +52,6 @@
     }
   ],
   "guest_log": [
-    "11:57:31 ********2563: connection close 405 Connection Failure",
-    "11:57:35 ********1254: connection close 405 Connection Failure",
-    "11:57:37 ********7157: connection close 405 Connection Failure",
-    "11:57:40 *********1795: connection close 405 Connection Failure",
     "11:57:53 ********4254: connection close 405 Connection Failure",
     "11:57:54 ********2634: connection close 405 Connection Failure",
     "11:57:55 ********6325: connection close 405 Connection Failure",
@@ -71,7 +67,11 @@
     "11:58:40 ********1254: connection close 405 Connection Failure",
     "11:58:40 ********2563: connection close 405 Connection Failure",
     "11:58:41 ********7157: connection close 405 Connection Failure",
-    "11:58:43 *********1795: connection close 405 Connection Failure"
+    "11:58:43 *********1795: connection close 405 Connection Failure",
+    "11:59:02 ********4254: connection close 405 Connection Failure",
+    "11:59:03 ********2634: connection close 405 Connection Failure",
+    "11:59:04 ********6325: connection close 405 Connection Failure",
+    "11:59:06 ********7170: connection close 405 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -88,6 +88,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T11:58:47.025Z",
-  "uptime_s": 3986
+  "updated_at": "2026-12-06T11:59:10.904Z",
+  "uptime_s": 4010
 }
