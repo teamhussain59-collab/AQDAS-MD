@@ -44,11 +44,6 @@
       "number": "********4254",
       "state": "restoring",
       "autostatus": "view+react"
-    },
-    {
-      "number": "********5417",
-      "state": "pairing",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -73,13 +68,7 @@
     "14:13:02 ********5417: connection close 405 Connection Failure",
     "14:13:02 ********5417: expired / closed (code 405)"
   ],
-  "guest_frames": {
-    "number": "********5417",
-    "state": "expired",
-    "frames": [
-      "14:13:02 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 8,
     "free_mb": 14889,
@@ -94,6 +83,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T14:13:02.522Z",
-  "uptime_s": 697
+  "updated_at": "2026-12-06T14:13:06.524Z",
+  "uptime_s": 701
 }
