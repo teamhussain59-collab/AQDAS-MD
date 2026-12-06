@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "47640714416",
   "slots_max": "unlimited",
   "commands": 594,
-  "panel_url": "https://trim-response-decide-licensing.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-06T10:52:28.983Z",
   "linked": [
     {
@@ -88,6 +91,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T13:52:02.426Z",
-  "uptime_s": 10782
+  "updated_at": "2026-12-06T13:52:04.520Z",
+  "uptime_s": 10784
 }
