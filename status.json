@@ -1,91 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "47658312560",
+  "run_id": "47663824027",
   "slots_max": "unlimited",
-  "commands": 592,
-  "panel_url": null,
-  "panel_at": "2026-12-06T14:01:35.319Z",
-  "linked": [
-    {
-      "number": "********2634",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********1795",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********6325",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********2563",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********1254",
-      "state": "restoring",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********7170",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********4254",
-      "state": "restoring",
-      "autostatus": "view+react"
-    }
-  ],
-  "guest_log": [
-    "14:54:45 ********7170: connection close 405 Connection Failure",
-    "14:54:45 ********4254: connection close 405 Connection Failure",
-    "14:54:50 ********1254: connection close 405 Connection Failure",
-    "14:55:09 ********6325: connection close 405 Connection Failure",
-    "14:55:11 ********2563: connection close 405 Connection Failure",
-    "14:55:14 *********1795: connection close 405 Connection Failure",
-    "14:55:18 ********4254: connection close 405 Connection Failure",
-    "14:55:18 ********7170: connection close 405 Connection Failure",
-    "14:55:19 ********2634: connection close 405 Connection Failure",
-    "14:55:21 ********1254: connection close 405 Connection Failure",
-    "14:55:42 ********2563: connection close 405 Connection Failure",
-    "14:55:42 ********6325: connection close 405 Connection Failure",
-    "14:55:47 *********1795: connection close 405 Connection Failure",
-    "14:55:50 ********4254: connection close 405 Connection Failure",
-    "14:55:50 ********7170: connection close 405 Connection Failure",
-    "14:55:52 ********2634: connection close 405 Connection Failure",
-    "14:55:53 ********1254: connection close 405 Connection Failure",
-    "14:56:15 ********2563: connection close 405 Connection Failure",
-    "14:56:16 ********6325: connection close 405 Connection Failure",
-    "14:56:18 *********1795: connection close 405 Connection Failure"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 7,
-    "free_mb": 14842,
-    "total_mb": 15982,
-    "rss_mb": 160,
-    "heap_mb": 41,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": false,
-    "error": "koi connected number nahi"
-  },
-  "updated_at": "2026-12-06T14:56:25.614Z",
-  "uptime_s": 3300
+  "updated_at": "2026-12-06T14:56:50.095Z",
+  "uptime_s": 4
 }
