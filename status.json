@@ -68,13 +68,7 @@
     "14:10:22 ********7157: connection close 405 Connection Failure",
     "14:10:22 ********7157: expired / closed (code 405)"
   ],
-  "guest_frames": {
-    "number": "********7157",
-    "state": "expired",
-    "frames": [
-      "14:10:22 failure:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 8,
     "free_mb": 14898,
@@ -89,6 +83,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T14:10:22.012Z",
-  "uptime_s": 537
+  "updated_at": "2026-12-06T14:10:26.014Z",
+  "uptime_s": 541
 }
