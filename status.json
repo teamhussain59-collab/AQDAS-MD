@@ -52,13 +52,6 @@
     }
   ],
   "guest_log": [
-    "06:53:59 ********1254: connection close 405 Connection Failure",
-    "06:54:01 ********4254: connection close 405 Connection Failure",
-    "06:54:07 ********2563: connection close 405 Connection Failure",
-    "06:54:08 ********7170: connection close 405 Connection Failure",
-    "06:54:21 ********6325: connection close 405 Connection Failure",
-    "06:54:25 ********7157: connection close 405 Connection Failure",
-    "06:54:28 *********1795: connection close 405 Connection Failure",
     "06:54:28 ********2634: connection close 405 Connection Failure",
     "06:54:29 ********1254: connection close 405 Connection Failure",
     "06:54:34 ********4254: connection close 405 Connection Failure",
@@ -71,9 +64,22 @@
     "06:55:01 ********1254: connection close 405 Connection Failure",
     "06:55:07 ********4254: connection close 405 Connection Failure",
     "06:55:11 ********7170: connection close 405 Connection Failure",
-    "06:55:16 ********2563: connection close 405 Connection Failure"
+    "06:55:16 ********2563: connection close 405 Connection Failure",
+    "06:55:28 ********6325: connection close 405 Connection Failure",
+    "06:55:30 ********2634: connection close 405 Connection Failure",
+    "06:55:32 ********7157: connection close 405 Connection Failure",
+    "06:55:34 ********1254: connection close 405 Connection Failure",
+    "06:55:36 *********1795: connection close 405 Connection Failure",
+    "06:55:37 ********9425: connection close 405 Connection Failure",
+    "06:55:37 ********9425: expired / closed (code 405)"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "********9425",
+    "state": "expired",
+    "frames": [
+      "06:55:37 failure:"
+    ]
+  },
   "mem": {
     "sessions": 8,
     "free_mb": 14810,
@@ -88,6 +94,6 @@
     "ok": false,
     "error": "koi connected number nahi"
   },
-  "updated_at": "2026-12-06T06:55:20.070Z",
-  "uptime_s": 6806
+  "updated_at": "2026-12-06T06:55:37.249Z",
+  "uptime_s": 6823
 }
