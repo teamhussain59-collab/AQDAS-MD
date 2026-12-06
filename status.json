@@ -9,6 +9,60 @@
   "commands": 592,
   "panel_url": "https://organizational-proportion-relay-accessed.trycloudflare.com",
   "panel_at": "2026-12-06T20:47:10.728Z",
-  "updated_at": "2026-12-06T20:47:11.763Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "20:47:11 *********1795: LINKING (phone ne code accept kiya)",
+    "20:47:11 ********6325: LINKING (phone ne code accept kiya)",
+    "20:47:11 *********1795: CONNECTED ✅",
+    "20:47:11 ********2634: LINKING (phone ne code accept kiya)",
+    "20:47:11 ********7170: LINKING (phone ne code accept kiya)",
+    "20:47:11 ********4254: LINKING (phone ne code accept kiya)",
+    "20:47:11 ********6325: CONNECTED ✅",
+    "20:47:11 ********1254: LINKING (phone ne code accept kiya)",
+    "20:47:11 ********7170: CONNECTED ✅",
+    "20:47:11 ********4254: CONNECTED ✅",
+    "20:47:12 ********2634: CONNECTED ✅",
+    "20:47:12 ********1254: CONNECTED ✅",
+    "20:47:15 ********2563: connection close 403 Connection Failure",
+    "20:47:19 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-06T20:47:23.502Z",
+  "uptime_s": 21
 }
