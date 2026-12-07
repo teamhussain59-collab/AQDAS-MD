@@ -1,84 +1,84 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — View Once Bypass (.vv2) - Bulletproof Version
-//  Command: .vv2 (Reply to any Image/Video/Audio)
+//  AQDAS MD — View Once (.vv2) — fixed unwrap, waLogger, cache fallback
+//  Command: .vv2 (Reply to any View Once Image/Video/Audio)
 // ═══════════════════════════════════════════════════════════════════
 
-import { downloadMediaMessage } from '@whiskeysockets/baileys';
+import { downloadMediaMessage, getContentType } from '@whiskeysockets/baileys'
+import { waLogger } from '../lib/logger.js'
+import { recallViewOnce, unwrapMedia, hasViewOnce } from '../lib/handler.js'
 
 export default {
   name: 'vv2',
-  alias: ['viewonce', 'readviewonce'],
+  alias: ['vvo'],
   category: 'tools',
+  usage: '(view-once pe reply)',
+  desc: 'View-once photo/video/audio isi chat mein kholo',
 
-  async run(ctx) {
+  async run (ctx) {
     if (!ctx.quoted) {
-      return ctx.reply('⚠️ *Kaise use karein?*\n\nKisi bhi *View Once* (One-time) photo, video ya audio ko reply karein aur `.vv2` likh kar bhejein.');
+      return ctx.reply(`⚠️ *Kaise use karein?*\n\nKisi bhi *View Once* (One-time) photo, video ya audio ko reply karein aur *${ctx.prefix}vv2* likh kar bhejein.`)
     }
 
-    let quoted = ctx.quoted;
-    let innerMsg = quoted.message;
+    const cached = recallViewOnce(ctx.bot?.id || 'main', ctx.quoted.key?.id)
+    const candidates = [
+      { key: ctx.quoted.key, raw: ctx.quoted.message },
+      ...(cached?.message ? [{ key: cached.key || ctx.quoted.key, raw: cached.message }] : [])
+    ]
 
-    // 1. Har tarah ke View Once wrapper ko kholain (Unwrap)
-    if (innerMsg.viewOnceMessageV2) {
-        innerMsg = innerMsg.viewOnceMessageV2.message;
-    } else if (innerMsg.viewOnceMessageV2Extension) {
-        innerMsg = innerMsg.viewOnceMessageV2Extension.message;
-    } else if (innerMsg.viewOnceMessage) {
-        innerMsg = innerMsg.viewOnceMessage.message;
+    let chosen = null
+    let buffer = null
+    let lastErr = null
+    const isVO = candidates.some(c => hasViewOnce(c.raw))
+
+    await ctx.react('⏳')
+
+    for (const c of candidates) {
+      const inner = unwrapMedia(c.raw)
+      const type = getContentType(inner)
+      if (!['imageMessage', 'videoMessage', 'audioMessage'].includes(type)) continue
+      const m = inner?.[type]
+      const cleanMsg = { [type]: { ...m, viewOnce: false } }
+      chosen = { type, m }
+      try {
+        buffer = await downloadMediaMessage(
+          { key: c.key, message: cleanMsg },
+          'buffer',
+          {},
+          { logger: waLogger, reuploadRequest: ctx.sock.updateMediaMessage }
+        )
+        if (buffer && buffer.length > 0) break
+      } catch (e) {
+        lastErr = e
+      }
     }
 
-    let type = Object.keys(innerMsg)[0];
-
-    // 2. Check karein ke valid media hai ya nahi
-    if (type !== 'imageMessage' && type !== 'videoMessage' && type !== 'audioMessage') {
-        return ctx.reply('❌ Ye koi Photo, Video ya Audio nahi hai. Sahi message ko reply karein.');
+    if (!chosen) {
+      await ctx.react('❌')
+      return ctx.reply(isVO
+        ? '❌ View-once media is device pe nahi aaya (WhatsApp aksar linked devices ko view-once nahi bhejta).'
+        : '❌ Ye koi Photo, Video ya Audio nahi hai. Sahi message ko reply karein.')
     }
 
-    try {
-        await ctx.react('⏳');
-
-        // 3. Exact object banayein jo Baileys ko chahiye
-        const msgToDownload = {
-            key: quoted.key,
-            message: innerMsg
-        };
-
-        // 4. Media Download karein (Bina kisi waLogger error ke)
-        const buffer = await downloadMediaMessage(
-            msgToDownload, 
-            'buffer', 
-            {}, 
-            { 
-                logger: console, // Logger error fix
-                reuploadRequest: ctx.sock.updateMediaMessage 
-            }
-        );
-
-        if (!buffer || buffer.length === 0) throw new Error("File download fail ho gayi.");
-
-        // 5. Media wapas bhejein
-        let payload = {};
-        if (type === 'imageMessage') {
-            payload = { image: buffer, caption: '👁️ *View Once Photo Saved!*\n\n_Powered by AQDAS MD_' };
-        } else if (type === 'videoMessage') {
-            payload = { video: buffer, caption: '👁️ *View Once Video Saved!*\n\n_Powered by AQDAS MD_' };
-        } else if (type === 'audioMessage') {
-            payload = { audio: buffer, mimetype: 'audio/mp4' };
-        }
-
-        await ctx.sock.sendMessage(ctx.jid, payload);
-        await ctx.react('✅');
-
-    } catch (error) {
-        console.error('[VV2 Error]:', error);
-        await ctx.react('❌');
-        
-        // Agar URL missing ka error aaye toh saaf message dein
-        if (error.message.includes('No valid media URL') || error.message.includes('directPath')) {
-            return ctx.reply('⚠️ *Download Fail:* WhatsApp ne is media ka link block kar diya hai ya media expire ho gayi hai.\n\n👉 Media aane ke *foran baad* `.vv2` reply karein, thodi der baad WhatsApp link block kar deta hai.');
-        }
-        
-        return ctx.reply(`⚠️ Media download fail: ${error.message}`);
+    if (!buffer || buffer.length === 0) {
+      await ctx.react('❌')
+      const msg = String(lastErr?.message || '')
+      if (/No valid media URL|directPath|404|410|expired/i.test(msg)) {
+        return ctx.reply('⚠️ *Download Fail:* WhatsApp ne is media ka link expire/block kar diya hai.\n\n👉 Media aane ke *foran baad* `.vv2` reply karein.')
+      }
+      return ctx.reply(`⚠️ Media download fail: ${msg || 'file download nahi hui'}`)
     }
+
+    const { type, m } = chosen
+    let payload
+    if (type === 'imageMessage') {
+      payload = { image: buffer, caption: '👁️ *View Once Photo Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
+    } else if (type === 'videoMessage') {
+      payload = { video: buffer, caption: '👁️ *View Once Video Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
+    } else {
+      payload = { audio: buffer, mimetype: m?.mimetype || 'audio/ogg; codecs=opus', ptt: !!m?.ptt }
+    }
+
+    await ctx.sock.sendMessage(ctx.jid, payload)
+    await ctx.react('✅')
   }
-};
+}
