@@ -49,11 +49,6 @@
       "number": "********4254",
       "state": "connected",
       "autostatus": "view+react"
-    },
-    {
-      "number": "********9425",
-      "state": "linking",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -78,26 +73,7 @@
     "11:57:02 ********9425: connection close 401 Connection Failure",
     "11:57:02 ********9425: logged out"
   ],
-  "guest_frames": {
-    "number": "********9425",
-    "state": "linking",
-    "frames": [
-      "11:53:28 iq:set <pair-device>",
-      "11:53:28 iq:result <link_code_companion_reg[companion_hello]>",
-      "11:53:49 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:53:50 iq:result",
-      "11:53:58 iq:result",
-      "11:53:58 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:53:59 iq:result",
-      "11:54:28 iq:result",
-      "11:54:58 iq:result",
-      "11:55:28 iq:result",
-      "11:55:58 iq:result",
-      "11:56:28 iq:get",
-      "11:56:28 iq:result",
-      "11:56:58 xmlstreamend:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 10,
     "free_mb": 14794,
@@ -116,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T11:57:02.292Z",
-  "uptime_s": 11277
+  "updated_at": "2026-12-07T11:57:06.292Z",
+  "uptime_s": 11281
 }
