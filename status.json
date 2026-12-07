@@ -9,6 +9,66 @@
   "panel_url": "https://stevens-welfare-decades-increasingly.trycloudflare.com",
   "panel_at": "2026-12-07T17:59:35.857Z",
   "commands": 593,
-  "updated_at": "2026-12-07T17:59:37.489Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "17:59:36 ********4254: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********6325: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********7170: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********1254: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********4254: CONNECTED ✅",
+    "17:59:36 ********7157: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********2634: LINKING (phone ne code accept kiya)",
+    "17:59:36 ********6325: CONNECTED ✅",
+    "17:59:37 *********1795: LINKING (phone ne code accept kiya)",
+    "17:59:37 ********7170: CONNECTED ✅",
+    "17:59:37 ********1254: CONNECTED ✅",
+    "17:59:37 ********2634: CONNECTED ✅",
+    "17:59:37 ********7157: CONNECTED ✅",
+    "17:59:37 *********1795: CONNECTED ✅",
+    "17:59:38 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-07T17:59:42.781Z",
+  "uptime_s": 15
 }
