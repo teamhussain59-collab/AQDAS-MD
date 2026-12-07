@@ -52,18 +52,6 @@
     }
   ],
   "guest_log": [
-    "09:28:31 ********2563: connection close 403 Connection Failure",
-    "09:29:03 ********2563: connection close 403 Connection Failure",
-    "09:29:35 ********2563: connection close 403 Connection Failure",
-    "09:30:07 ********2563: connection close 403 Connection Failure",
-    "09:30:41 ********2563: connection close 403 Connection Failure",
-    "09:31:16 ********2563: connection close 403 Connection Failure",
-    "09:31:50 ********2563: connection close 403 Connection Failure",
-    "09:32:24 ********2563: connection close 403 Connection Failure",
-    "09:32:55 ********2563: connection close 403 Connection Failure",
-    "09:33:29 ********2563: connection close 403 Connection Failure",
-    "09:34:02 ********2563: connection close 403 Connection Failure",
-    "09:34:34 ********2563: connection close 403 Connection Failure",
     "09:35:09 ********2563: connection close 403 Connection Failure",
     "09:35:44 ********2563: connection close 403 Connection Failure",
     "09:36:15 ********2563: connection close 403 Connection Failure",
@@ -71,7 +59,19 @@
     "09:37:20 ********2563: connection close 403 Connection Failure",
     "09:37:51 ********2563: connection close 403 Connection Failure",
     "09:38:26 ********2563: connection close 403 Connection Failure",
-    "09:39:01 ********2563: connection close 403 Connection Failure"
+    "09:39:01 ********2563: connection close 403 Connection Failure",
+    "09:39:14 ********4254: connection close 500 Stream Errored (ack)",
+    "09:39:14 ********1254: connection close 500 Stream Errored (ack)",
+    "09:39:15 ********7170: connection close 500 Stream Errored (ack)",
+    "09:39:15 ********6325: connection close 500 Stream Errored (ack)",
+    "09:39:16 ********7157: connection close 500 Stream Errored (ack)",
+    "09:39:17 ********1254: CONNECTED ✅",
+    "09:39:17 *********1795: connection close 500 Stream Errored (ack)",
+    "09:39:18 ********4254: CONNECTED ✅",
+    "09:39:18 ********7170: CONNECTED ✅",
+    "09:39:18 ********6325: CONNECTED ✅",
+    "09:39:19 ********7157: CONNECTED ✅",
+    "09:39:20 *********1795: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -92,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T09:39:13.741Z",
-  "uptime_s": 3008
+  "updated_at": "2026-12-07T09:39:24.553Z",
+  "uptime_s": 3019
 }
