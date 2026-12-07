@@ -47,16 +47,6 @@
     }
   ],
   "guest_log": [
-    "01:16:00 ********2563: connection close 403 Connection Failure",
-    "01:16:31 ********2563: connection close 403 Connection Failure",
-    "01:17:04 ********2563: connection close 403 Connection Failure",
-    "01:17:36 ********2563: connection close 403 Connection Failure",
-    "01:18:07 ********2563: connection close 403 Connection Failure",
-    "01:18:41 ********2563: connection close 403 Connection Failure",
-    "01:19:16 ********2563: connection close 403 Connection Failure",
-    "01:19:49 ********2563: connection close 403 Connection Failure",
-    "01:20:22 ********2563: connection close 403 Connection Failure",
-    "01:20:56 ********2563: connection close 403 Connection Failure",
     "01:21:29 ********2563: connection close 403 Connection Failure",
     "01:22:01 ********2563: connection close 403 Connection Failure",
     "01:22:32 ********2563: connection close 403 Connection Failure",
@@ -66,7 +56,17 @@
     "01:24:47 ********2563: connection close 403 Connection Failure",
     "01:25:22 ********2563: connection close 403 Connection Failure",
     "01:25:56 ********2563: connection close 403 Connection Failure",
-    "01:26:27 ********2563: connection close 403 Connection Failure"
+    "01:26:27 ********2563: connection close 403 Connection Failure",
+    "01:26:55 ********4254: connection close 500 Stream Errored (ack)",
+    "01:26:55 *********1795: connection close 500 Stream Errored (ack)",
+    "01:26:55 ********6325: connection close 500 Stream Errored (ack)",
+    "01:26:55 ********1254: connection close 500 Stream Errored (ack)",
+    "01:26:57 ********4254: connection close 428 Connection Terminated",
+    "01:26:58 *********1795: CONNECTED ✅",
+    "01:26:58 ********1254: CONNECTED ✅",
+    "01:26:58 ********6325: CONNECTED ✅",
+    "01:27:01 ********2563: connection close 403 Connection Failure",
+    "01:27:02 ********4254: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -87,6 +87,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T01:26:52.078Z",
-  "uptime_s": 6006
+  "updated_at": "2026-12-07T01:27:06.895Z",
+  "uptime_s": 6021
 }
