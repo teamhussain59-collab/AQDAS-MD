@@ -49,6 +49,11 @@
       "number": "********4254",
       "state": "connected",
       "autostatus": "view+react"
+    },
+    {
+      "number": "********0890",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -73,7 +78,14 @@
     "11:51:10 ********2563: connection close 403 Connection Failure",
     "11:51:44 ********2563: connection close 403 Connection Failure"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "********0890",
+    "state": "pairing",
+    "frames": [
+      "11:52:14 iq:set <pair-device>",
+      "11:52:14 iq:result <link_code_companion_reg[companion_hello]>"
+    ]
+  },
   "mem": {
     "sessions": 8,
     "free_mb": 14800,
@@ -92,6 +104,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T11:51:48.177Z",
-  "uptime_s": 10963
+  "updated_at": "2026-12-07T11:52:18.942Z",
+  "uptime_s": 10994
 }
