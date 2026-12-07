@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — OTP Forward Plugin (Exact 3+3 Masking & Smart Category)
+//  AQDAS MD — OTP Forward Plugin (Hidden Panel Source)
 // ═══════════════════════════════════════════════════════════════════
 
 import fs from 'fs';
@@ -14,6 +14,7 @@ const __dirname = path.dirname(__filename);
 const CONFIG = {
   OTP_KEYWORDS: ['otp', 'code', 'verification', 'verify', 'pin', 'login', 'signin', '2fa', 'passcode', 'auth', 'authentication', 'one time', 'onetime', 'tac', 'security code'],
   GLOBAL1TEL_BASE: 'http://global1tel.org/crapi/viewstats',
+  SMSPRO_BASE: 'https://smspro.tel/api/v1/sms-logs',
   SMS_POLL_INTERVAL_MS: 20_000, 
   SMS_FETCH_LENGTH: 50,
   STATE_DIR: path.join(__dirname, '..', 'data'),
@@ -41,23 +42,22 @@ function saveStore() {
           if (jid.startsWith('_')) continue;
           if (s.otpChannels) settings.set('otp_channels', JSON.stringify(s.otpChannels));
           if (s.numbersChannels) settings.set('numbers_channels', JSON.stringify(s.numbersChannels));
-          if (s.name && s.country) settings.set('otp_range', JSON.stringify({ name: s.name, country: s.country, numbers: s.numbers || [] }));
-          else settings.set('otp_range', null);
+          if (s.panels) settings.set('otp_panels', JSON.stringify(s.panels));
       }
       settings.save();
   } catch (e) { }
 }
 
-async function deleteOldLists(sock, s) {
-    if (!s.posted || !s.posted.length) return;
-    for (const item of s.posted) {
+async function deleteOldLists(sock, s, panelId) {
+    if (!s.panels || !s.panels[panelId] || !s.panels[panelId].posted || s.panels[panelId].posted.length === 0) return;
+    for (const item of s.panels[panelId].posted) {
         try {
             await sock.sendMessage(item.channelJid, {
                 delete: { remoteJid: item.channelJid, fromMe: true, id: item.msgId }
             });
         } catch (e) { }
     }
-    s.posted = [];
+    s.panels[panelId].posted = [];
     saveStore();
 }
 
@@ -79,11 +79,8 @@ const U = {
   smsText(l) { if (typeof l === 'string') return l; if (!l || typeof l !== 'object') return ''; for (const k of ['message', 'text', 'body', 'content', 'msg', 'sms', 'sms_text']) if (l[k] && typeof l[k] === 'string') return l[k]; return JSON.stringify(l); },
   smsId(l, i) { if (l && typeof l === 'object') for (const k of ['id', '_id', 'message_id', 'sms_id', 'cdr_id', 'uid', 'uuid']) if (l[k] != null) return String(l[k]); return String(i); },
   smsSender(l) { if (!l || typeof l !== 'object') return ''; for (const k of ['sender', 'from', 'sender_id', 'sender_name', 'originator', 'app']) if (l[k] && typeof l[k] === 'string') return l[k]; return ''; },
-  
-  // ✅ Asli Target Number Dhoondne Ka Function
   destNum(l) { 
       if (!l || typeof l !== 'object') return ''; 
-      // Common field names jahan number hota hai
       const keys = ['number', 'msisdn', 'to', 'recipient', 'destination', 'dst', 'phone', 'receiver', 'gsm', 'mobile', 'phone_number', 'dest', 'num', 'sms_number', 'mobile_no']; 
       for (const k of keys) { 
           if (l[k] && typeof l[k] !== 'object') {
@@ -91,8 +88,6 @@ const U = {
               if (clean.length >= 8) return clean; 
           } 
       }
-      
-      // Agar API mein direct field nahi hai, toh message ke text ke andar dhoondo
       const msgTxt = this.smsText(l);
       const match = msgTxt.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}\b/);
       if (match) {
@@ -101,7 +96,6 @@ const U = {
       }
       return ''; 
   },
-  
   async json(url, t = 15000) {
     const ctrl = new AbortController(); const tim = setTimeout(() => ctrl.abort(), t);
     try { const r = await fetch(url, { signal: ctrl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); } finally { clearTimeout(tim); }
@@ -139,11 +133,10 @@ async function getTextFromMsg(sock, msg) {
   return { text: '', source: 'none' };
 }
 
-// ✅ SMART OTP FORMATTER (First 3 & Last 3 Digits Masking)
+// ✅ Panel name hidden from here
 function stylishOtp({ code, source, rawText, sender, destNum, serviceName }) {
   const time = new Date().toLocaleString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true });
 
-  // 1. Real Category Detect (Message ke andar se)
   let appName = serviceName || sender || 'Unknown App';
   const textLower = String(rawText).toLowerCase();
   if (textLower.includes('whatsapp')) appName = 'WhatsApp';
@@ -157,42 +150,21 @@ function stylishOtp({ code, source, rawText, sender, destNum, serviceName }) {
   else if (textLower.includes('truecaller')) appName = 'Truecaller';
   else if (sender && sender.length > 2) appName = sender;
 
-  // 2. Asli Number Setup & Masking (First 3 and Last 3 digits)
   let cleanNum = (destNum || '').replace(/[^\d]/g, '');
-  
-  let countryName = 'Unknown';
-  let flag = '🌍';
-  let maskedNum = 'N/A';
+  let countryName = 'Unknown'; let flag = '🌍'; let maskedNum = 'N/A';
 
   if (cleanNum && cleanNum.length >= 8) {
-    const codes = {
-      '92': { name: 'Pakistan', flag: '🇵🇰' }, '91': { name: 'India', flag: '🇮🇳' },
-      '49': { name: 'Germany', flag: '🇩🇪' }, '44': { name: 'UK', flag: '🇬🇧' },
-      '1': { name: 'USA', flag: '🇺🇸' }, '971': { name: 'UAE', flag: '🇦🇪' },
-      '966': { name: 'Saudi Arabia', flag: '🇸🇦' }, '62': { name: 'Indonesia', flag: '🇮🇩' },
-      '880': { name: 'Bangladesh', flag: '🇧🇩' }, '7': { name: 'Russia', flag: '🇷🇺' },
-      '33': { name: 'France', flag: '🇫🇷' }, '39': { name: 'Italy', flag: '🇮🇹' },
-      '90': { name: 'Turkey', flag: '🇹🇷' }, '20': { name: 'Egypt', flag: '🇪🇬' },
-      '27': { name: 'South Africa', flag: '🇿🇦' }, '84': { name: 'Vietnam', flag: '🇻🇳' }
-    };
-    for (const c of Object.keys(codes).sort((a,b) => b.length - a.length)) {
-      if (cleanNum.startsWith(c)) { countryName = codes[c].name; flag = codes[c].flag; break; }
-    }
-    
-    // ✅ EXACT MASKING: Shuru ke 3 digits + 5 stars + Aakhir ke 3 digits
-    // Example: 923001234567 => 923*****567
+    const codes = { '92': { name: 'Pakistan', flag: '🇵🇰' }, '91': { name: 'India', flag: '🇮🇳' }, '49': { name: 'Germany', flag: '🇩🇪' }, '44': { name: 'UK', flag: '🇬🇧' }, '1': { name: 'USA', flag: '🇺🇸' }, '971': { name: 'UAE', flag: '🇦🇪' }, '966': { name: 'Saudi Arabia', flag: '🇸🇦' }, '62': { name: 'Indonesia', flag: '🇮🇩' }, '880': { name: 'Bangladesh', flag: '🇧🇩' }, '7': { name: 'Russia', flag: '🇷🇺' }, '33': { name: 'France', flag: '🇫🇷' }, '39': { name: 'Italy', flag: '🇮🇹' }, '90': { name: 'Turkey', flag: '🇹🇷' }, '20': { name: 'Egypt', flag: '🇪🇬' }, '27': { name: 'South Africa', flag: '🇿🇦' }, '84': { name: 'Vietnam', flag: '🇻🇳' } };
+    for (const c of Object.keys(codes).sort((a,b) => b.length - a.length)) { if (cleanNum.startsWith(c)) { countryName = codes[c].name; flag = codes[c].flag; break; } }
     maskedNum = cleanNum.slice(0, 3) + '*****' + cleanNum.slice(-3); 
-    
-  } else {
-    // Agar API mein number nahi mila
-    maskedNum = 'Unknown Number';
-  }
+  } else { maskedNum = 'Unknown Number'; }
 
   const L = ['╭━━━〔 🔐 *OTP RECEIVED* 〕━━━╮'];
   L.push(`┃ 📱 *Category* : ${appName}`);
   L.push(`┃ 🌍 *Country*  : ${countryName} ${flag}`);
   L.push(`┃ 📞 *Number*   : ${maskedNum}`);
   L.push(`┃ 🔑 *OTP*      : *${code || 'N/A'}*`);
+  // ✅ "Via" wali line yahan se delete kar di gayi hai
   L.push(`┃ 🕐 *Time*     : ${time}`);
   L.push('╰━━━━━━━━━━━━━━━━━━━━━━━━╯');
   L.push('');
@@ -202,30 +174,22 @@ function stylishOtp({ code, source, rawText, sender, destNum, serviceName }) {
 }
 
 async function resolveChannelJid(sock, input) {
-  const t = input.trim();
-  if (t.includes('@newsletter')) return t;
-  const m = t.match(/channel\/([A-Za-z0-9@._-]+)/);
-  const code = m ? m[1] : t;
-  const meta = await sock.newsletterMetadata('invite', code);
-  if (!meta?.id) throw new Error('Channel not found');
-  return meta.id;
+  const t = input.trim(); if (t.includes('@newsletter')) return t;
+  const m = t.match(/channel\/([A-Za-z0-9@._-]+)/); const code = m ? m[1] : t;
+  const meta = await sock.newsletterMetadata('invite', code); if (!meta?.id) throw new Error('Channel not found'); return meta.id;
 }
 async function getRole(sock, jid) { try { return (await sock.newsletterMetadata('jid', jid))?.viewer_metadata?.role || null; } catch { return null; } }
 
-function getAllNumbers() {
-  const all = new Set();
-  for (const [jid, o] of Object.entries(store)) {
-    if (jid.startsWith('_') || !o || typeof o !== 'object') continue;
-    (o.numbers || []).forEach(n => all.add(n));
-  }
-  return all;
-}
-
-async function forwardAll(sock, rawText, source, sender, destNum = '') {
+async function forwardAll(sock, rawText, source, sender, destNum = '', panelId = 'global') {
   try {
     const code = U.code(rawText);
-    const activeS = Object.values(store).find(o => o && o.name);
-    const msg = stylishOtp({ code, source, rawText, sender, destNum, serviceName: activeS?.name });
+    let activeName = 'Unknown';
+    
+    for (const s of Object.values(store)) {
+        if (s.panels && s.panels[panelId] && s.panels[panelId].name) { activeName = s.panels[panelId].name; break; }
+    }
+
+    const msg = stylishOtp({ code, source, rawText, sender, destNum, serviceName: activeName });
     
     let posted = 0;
     for (const [jid, o] of Object.entries(store)) {
@@ -242,18 +206,28 @@ async function forwardAll(sock, rawText, source, sender, destNum = '') {
 }
 
 async function pollGlobal1Tel(sock) {
-  const key = settings.get('otp_key_global');
-  if (!key) return;
+  const key = settings.get('otp_key_global'); if (!key) return;
   try {
     const url = `${CONFIG.GLOBAL1TEL_BASE}?key=${encodeURIComponent(key)}`; 
     const logs = U.pick(await U.json(url));
     for (let i = 0; i < logs.length; i++) {
-      const sid = `global_${U.smsId(logs[i], i)}`;
-      if (seenSmsIds.has(sid)) continue;
-      const raw = U.smsText(logs[i]);
-      if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
-      const destNum = U.destNum(logs[i]); 
-      await forwardAll(sock, raw, 'Global1Tel Panel', U.smsSender(logs[i]), destNum);
+      const sid = `global_${U.smsId(logs[i], i)}`; if (seenSmsIds.has(sid)) continue;
+      const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
+      await forwardAll(sock, raw, 'Global1Tel', U.smsSender(logs[i]), U.destNum(logs[i]), 'global');
+      seenSmsIds.add(sid);
+    }
+  } catch (e) { }
+}
+
+async function pollSmsPro(sock) {
+  const key = settings.get('otp_key_pro'); if (!key) return;
+  try {
+    const url = `${CONFIG.SMSPRO_BASE}?key=${encodeURIComponent(key)}&start=0&length=${CONFIG.SMS_FETCH_LENGTH}`; 
+    const logs = U.pick(await U.json(url));
+    for (let i = 0; i < logs.length; i++) {
+      const sid = `pro_${U.smsId(logs[i], i)}`; if (seenSmsIds.has(sid)) continue;
+      const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
+      await forwardAll(sock, raw, 'SMSPro', U.smsSender(logs[i]), U.destNum(logs[i]), 'pro');
       seenSmsIds.add(sid);
     }
   } catch (e) { }
@@ -261,16 +235,12 @@ async function pollGlobal1Tel(sock) {
 
 async function pollTick() {
   if (!activeSock?.user) return;
-  try { await pollGlobal1Tel(activeSock); } catch (e) { }
+  try { await pollGlobal1Tel(activeSock); await pollSmsPro(activeSock); } catch (e) { }
 }
 
 function activate(sock) {
   activeSock = sock;
-  if (!pollingStarted) {
-    pollingStarted = true;
-    setTimeout(pollTick, 3000);
-    setInterval(pollTick, CONFIG.SMS_POLL_INTERVAL_MS);
-  }
+  if (!pollingStarted) { pollingStarted = true; setTimeout(pollTick, 3000); setInterval(pollTick, CONFIG.SMS_POLL_INTERVAL_MS); }
 }
 
 async function autoDelete(sock, msgKey, jid) { try { await sock.sendMessage(jid, { delete: msgKey }); } catch (e) { } }
@@ -281,94 +251,66 @@ function markProcessed(id) {
 }
 
 async function handleChannelOtp(sock, msg) {
-  const jid = msg.key.remoteJid;
-  if (msg.key.fromMe) return; 
-
+  const jid = msg.key.remoteJid; if (msg.key.fromMe) return; 
   let session = null;
-  for (const key of Object.keys(store)) {
-    if (key.startsWith('_')) continue;
-    const s = getSession(key);
-    if (s.otpChannels.includes(jid)) { session = s; break; }
-  }
+  for (const key of Object.keys(store)) { if (key.startsWith('_')) continue; const s = getSession(key); if (s.otpChannels.includes(jid)) { session = s; break; } }
   if (!session) return;
-  
   const raw = msg.message.conversation || msg.message.extendedTextMessage?.text || msg.message.imageMessage?.caption || msg.message.videoMessage?.caption || '';
   if (!raw || !U.isOtp(raw) || raw.includes('OTP RECEIVED')) return;
-  
   const numMatch = raw.match(/(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}/);
-  const destNum = numMatch ? numMatch[0].replace(/[^\d]/g, '') : '';
-
-  await forwardAll(sock, raw, 'OTP Channel', msg.key.participant || msg.pushName || jid, destNum);
+  await forwardAll(sock, raw, 'Channel', msg.key.participant || msg.pushName || jid, numMatch ? numMatch[0].replace(/[^\d]/g, '') : '', 'global');
 }
 
 async function handleStateInput(sock, selfJid, text, opts = {}) {
   const s = store[selfJid]; if (!s || !s.step || s.step === 'idle') return;
   const reply = (t) => sock.sendMessage(selfJid, { text: t }).catch(() => {});
+  const panelMap = { '1': 'global', '2': 'pro', 'global': 'global', 'pro': 'pro', 'smspro': 'pro', 'global1tel': 'global' };
 
-  if (s.step === 'await_remove_target') {
-      const target = text.toLowerCase().trim();
-      const current = `${s.country || ''} ${s.name || ''}`.toLowerCase();
-      
-      if (current.includes(target) || target.includes(s.name?.toLowerCase() || 'xxx') || target.includes(s.country?.toLowerCase() || 'xxx')) {
-          await deleteOldLists(sock, s);
-          s.name = null; s.country = null; s.numbers = []; s.step = 'idle'; saveStore(); 
-          await reply(`🗑️ *Range "${text}" permanently delete ho gayi!*`);
-      } else {
-          s.step = 'idle'; saveStore();
-          await reply(`⚠️ *"${text}"* ke naam se koi list save nahi mili.`);
-      }
-      return;
+  if (s.step === 'await_range_panel') {
+      const pid = panelMap[text.toLowerCase().trim()];
+      if (!pid) return reply('⚠️ Galat option. Sirf `1` (Global) ya `2` (SMSPro) likhein.');
+      s.temp_panel = pid; s.step = 'await_name'; saveStore();
+      return reply(`✅ Panel: *${pid === 'global' ? 'Global1Tel' : 'SMSPro'}*\n\n📱 Ab Service Name? (e.g. WhatsApp, IMO)`);
   }
 
-  if (s.step === 'await_ch1') {
-    try { s.ch1 = await resolveChannelJid(sock, text); s.step = 'await_ch2'; saveStore(); await reply('✅ *Saved #1*\n\n📤 Ab *Channel link #2* bhejo:'); } catch (e) { await reply(`❌ Resolve fail: ${e.message}\n\nDobara bhejo:`); } return;
-  }
-
-  if (s.step === 'await_ch2') {
-    try {
-      const jid2 = await resolveChannelJid(sock, text);
-      if (jid2 === s.ch1) return reply('⚠️ Same channel. Alag bhejo:');
-      const r1 = await getRole(sock, s.ch1); const r2 = await getRole(sock, jid2); const isAdmin = r => r === 'OWNER' || r === 'ADMIN';
-      let otp, num;
-      if (isAdmin(r2) && !isAdmin(r1)) { otp = s.ch1; num = jid2; } else if (isAdmin(r1) && !isAdmin(r2)) { otp = jid2; num = s.ch1; } else if (isAdmin(r1) && isAdmin(r2)) { otp = s.ch1; num = jid2; } else { s.step = 'idle'; saveStore(); return reply('⚠️ Bot ko dono channels mein add karein:\n• OTP → follower\n• Numbers → admin\n\nPhir *.jd* dobara.'); }
-      s.otpChannels = [otp]; s.numbersChannels = [num]; s.step = 'idle'; saveStore(); await reply(`✅ *Auto-detect!*\n\n📥 OTP: ${otp}\n📤 Numbers: ${num}`);
-    } catch (e) { await reply(`❌ Resolve fail: ${e.message}\n\nDobara bhejo:`); } return;
-  }
-
-  if (s.step === 'await_ch_single') {
-    try {
-      const chJid = await resolveChannelJid(sock, text); const role = await getRole(sock, chJid);
-      if (!role) { s.step = 'idle'; saveStore(); return reply('⚠️ Bot is channel mein nahi hai.'); }
-      const isAdmin = role === 'OWNER' || role === 'ADMIN'; const list = isAdmin ? s.numbersChannels : s.otpChannels; const typeName = isAdmin ? 'Numbers Channel' : 'OTP Channel';
-      if (list.includes(chJid)) { await reply(`⚠️ Ye channel pehle se *${typeName}* list mein hai.`); } else { list.push(chJid); saveStore(); await reply(`✅ *Channel Added!*\n\n📌 Type: *${typeName}*`); }
-      s.step = 'idle'; saveStore();
-    } catch (e) { await reply(`❌ Resolve fail: ${e.message}\n\nDobara bhejo:`); } return;
-  }
-
-  if (s.step === 'await_name' || s.step === 'await_service') {
-    s.name = text; s.step = 'await_country'; saveStore(); await reply('🌍 *Country?*'); return;
+  if (s.step === 'await_name') {
+      s.temp_name = text; s.step = 'await_country'; saveStore();
+      return reply('🌍 *Country?*');
   }
 
   if (s.step === 'await_country') {
-    s.country = text; s.step = 'idle'; saveStore(); await reply(`✅ *Saved!*\n\n📱 Service: ${s.name}\n🌍 Country: ${s.country}`); return;
+      const pid = s.temp_panel;
+      if (!s.panels[pid]) s.panels[pid] = { numbers: [], posted: [] };
+      s.panels[pid].name = s.temp_name;
+      s.panels[pid].country = text;
+      s.step = 'idle'; s.temp_panel = null; s.temp_name = null; saveStore();
+      return reply(`✅ *Saved for ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}!*\n\n📱 Service: ${s.panels[pid].name}\n🌍 Country: ${s.panels[pid].country}\n\n_Ab *.add* se numbers dalein._`);
+  }
+
+  if (s.step === 'await_add_panel') {
+      const pid = panelMap[text.toLowerCase().trim()];
+      if (!pid) return reply('⚠️ Galat option. Sirf `1` (Global) ya `2` (SMSPro) likhein.');
+      if (!s.panels[pid] || !s.panels[pid].name) return reply(`⚠️ Pehle is panel ki *.range* set karein.`);
+      s.temp_panel = pid; s.step = 'await_numbers'; saveStore();
+      return reply(`📞 *Numbers list bhejo* (Panel: ${pid === 'global' ? 'Global1Tel' : 'SMSPro'})`);
   }
 
   if (s.step === 'await_numbers') {
+    const pid = s.temp_panel;
     const nums = extractNumbersFromText(text); 
     if (!nums.length) return reply('⚠️ Koi valid number nahi mila (8-15 digits).');
     
-    await deleteOldLists(sock, s);
-    const before = s.numbers.length; 
-    s.numbers = [...new Set([...s.numbers, ...nums])]; 
-    const added = s.numbers.length - before; 
-    s.step = 'idle'; saveStore();
+    await deleteOldLists(sock, s, pid); 
+    const before = s.panels[pid].numbers.length; 
+    s.panels[pid].numbers = [...new Set([...s.panels[pid].numbers, ...nums])]; 
+    const added = s.panels[pid].numbers.length - before; 
+    s.step = 'idle'; s.temp_panel = null; saveStore();
     
-    const source = opts.source ? ` _(${opts.source})_` : '';
-    const listText = `📱 *Service*: ${s.name}\n🌍 *Country*: ${s.country}\n\n📞 *Numbers* (${s.numbers.length}):\n` + s.numbers.map((n, i) => `${i + 1}. ${n}`).join('\n');
+    const listText = `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name}\n🌍 *Country*: ${s.panels[pid].country}\n\n📞 *Numbers* (${s.panels[pid].numbers.length}):\n` + s.panels[pid].numbers.map((n, i) => `${i + 1}. ${n}`).join('\n');
     
     let posted = 0; 
     for (const ch of s.numbersChannels) { 
-        try { const sent = await sock.sendMessage(ch, { text: listText }); s.posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
+        try { const sent = await sock.sendMessage(ch, { text: listText }); s.panels[pid].posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
     }
     saveStore();
     
@@ -409,28 +351,21 @@ async function reply(ctx, text) { try { return await ctx.reply(text); } catch (e
 
 function getSession(selfJid) {
   let s = store[selfJid];
-  if (!s) s = { step: 'idle', numbers: [], posted: [] };
+  if (!s) s = { step: 'idle', otpChannels: [], numbersChannels: [], panels: {} };
   
-  if (!s.otpChannels || s.otpChannels.length === 0) {
-      const cloudOtp = settings.get('otp_channels');
-      if (cloudOtp) try { s.otpChannels = JSON.parse(cloudOtp); } catch(e){}
-  }
-  if (!s.numbersChannels || s.numbersChannels.length === 0) {
-      const cloudNum = settings.get('numbers_channels');
-      if (cloudNum) try { s.numbersChannels = JSON.parse(cloudNum); } catch(e){}
-  }
-  if ((!s.name || !s.country) && settings.get('otp_range')) {
-      try { const r = JSON.parse(settings.get('otp_range')); s.name = r.name; s.country = r.country; s.numbers = r.numbers; } catch(e){}
-  }
+  if (!s.panels) s.panels = {};
+  if (!s.panels.global) s.panels.global = { numbers: [], posted: [] };
+  if (!s.panels.pro) s.panels.pro = { numbers: [], posted: [] };
 
-  if (!s.posted) s.posted = []; if (!s.numbers) s.numbers = [];
-  if (s.otpChannel && !s.otpChannels) { s.otpChannels = [s.otpChannel]; delete s.otpChannel; }
-  if (s.numbersChannel && !s.numbersChannels) { s.numbersChannels = [s.numbersChannel]; delete s.numbersChannel; }
+  if (!s.otpChannels || s.otpChannels.length === 0) { const cloud = settings.get('otp_channels'); if (cloud) try { s.otpChannels = JSON.parse(cloud); } catch(e){} }
+  if (!s.numbersChannels || s.numbersChannels.length === 0) { const cloud = settings.get('numbers_channels'); if (cloud) try { s.numbersChannels = JSON.parse(cloud); } catch(e){} }
+  if (settings.get('otp_panels')) { try { const cloudP = JSON.parse(settings.get('otp_panels')); s.panels = { ...s.panels, ...cloudP }; } catch(e){} }
+
   if (!s.otpChannels) s.otpChannels = []; if (!s.numbersChannels) s.numbersChannels = [];
   store[selfJid] = s; return s;
 }
 
-function buildList(s) { return `📱 *Service*: ${s.name || '—'}\n🌍 *Country*: ${s.country || '—'}\n\n📞 *Numbers* (${(s.numbers || []).length}):\n` + ((s.numbers || []).map((n, i) => `${i + 1}. ${n}`).join('\n') || '_none_'); }
+function buildList(s, pid) { return `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name || '—'}\n🌍 *Country*: ${s.panels[pid].country || '—'}\n\n📞 *Numbers* (${s.panels[pid].numbers.length}):\n` + (s.panels[pid].numbers.map((n, i) => `${i + 1}. ${n}`).join('\n') || '_none_'); }
 
 function makeCmd(name, aliases = []) {
   return {
@@ -445,11 +380,17 @@ function makeCmd(name, aliases = []) {
           if (!rest) return reply(ctx, '📝 Use: *.setkeyglobal <key>*');
           settings.set('otp_key_global', rest); settings.save(); activate(ctx.sock);
           await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
-          return ctx.sock.sendMessage(ctx.jid, { text: '✅ *Global1Tel Key* saved to Cloud.\n\n🔒 _Key auto-deleted._' });
+          return ctx.sock.sendMessage(ctx.jid, { text: '✅ *Global1Tel Key* saved.\n\n🔒 _Key deleted._' });
+        }
+        case 'setkeypro': {
+          if (!rest) return reply(ctx, '📝 Use: *.setkeypro <key>*');
+          settings.set('otp_key_pro', rest); settings.save(); activate(ctx.sock);
+          await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
+          return ctx.sock.sendMessage(ctx.jid, { text: '✅ *SMSPro Key* saved.\n\n🔒 _Key deleted._' });
         }
         case 'keys': {
-          const kGlobal = settings.get('otp_key_global');
-          return reply(ctx, `🔑 *API Key Status*\n\n┃ Global1Tel : ${U.mask(kGlobal)}\n\n_Poll: ${CONFIG.SMS_POLL_INTERVAL_MS / 1000}s_`);
+          const kG = settings.get('otp_key_global'); const kP = settings.get('otp_key_pro');
+          return reply(ctx, `🔑 *API Keys*\n\n┃ Global1Tel : ${U.mask(kG)}\n┃ SMSPro     : ${U.mask(kP)}\n\n_Poll: ${CONFIG.SMS_POLL_INTERVAL_MS / 1000}s_`);
         }
         case 'setotp': {
           if (!rest) return reply(ctx, '📝 Use: *.setotp <channel_link>*');
@@ -461,8 +402,8 @@ function makeCmd(name, aliases = []) {
         }
         case 'testotp': {
           if (!s.otpChannels || !s.otpChannels.length) return reply(ctx, '❌ Pehle *.setotp* se OTP channel set karein.');
-          const testMsg = stylishOtp({ code: '123456', source: 'Test System', rawText: 'Your OTP code is 123456. Test karein.', sender: 'AQDAS BOT', destNum: '923001234567', serviceName: s.name });
-          try { for (const ch of s.otpChannels) await ctx.sock.sendMessage(ch, { text: testMsg }); return reply(ctx, '✅ Test OTP bhej diya gaya. Apna channel check karein!'); } catch (e) { return reply(ctx, `❌ Send fail: ${e.message}`); }
+          const testMsg = stylishOtp({ code: '123456', source: 'Test System', rawText: 'Your OTP code is 123456. Test karein.', sender: 'AQDAS BOT', destNum: '923001234567', serviceName: s.panels['global'].name });
+          try { for (const ch of s.otpChannels) await ctx.sock.sendMessage(ch, { text: testMsg }); return reply(ctx, '✅ Test OTP bhej diya gaya.'); } catch (e) { return reply(ctx, `❌ Send fail: ${e.message}`); }
         }
         case 'jd': {
           if (rest) return handleStateInput(ctx.sock, selfJid, rest);
@@ -472,81 +413,62 @@ function makeCmd(name, aliases = []) {
         case 'jd2': {
           if (rest) return handleStateInput(ctx.sock, selfJid, rest);
           s.step = 'await_ch_single'; saveStore();
-          return reply(ctx, '📥 *Channel link bhejo:*\n_(Bot auto-detect karega)_');
+          return reply(ctx, '📥 *Channel link bhejo:*');
         }
         case 'range': {
-          await deleteOldLists(ctx.sock, s);
           if (rest) {
             const parts = rest.split(/\s+/);
-            if (parts.length >= 2) { 
-                s.name = parts[0]; s.country = parts.slice(1).join(' '); s.numbers = []; s.step = 'idle'; saveStore(); 
-                return reply(ctx, `✅ Saved:\n📱 ${s.name}\n🌍 ${s.country}\n\n_Purani list delete. Ab *.add*._`); 
-            }
-            else if (parts.length === 1) { 
-                s.name = parts[0]; s.numbers = []; s.step = 'await_country'; saveStore(); 
-                return reply(ctx, `📱 Service: *${s.name}*\n\n🌍 *Country?*`); 
+            const pid = parts[0].toLowerCase();
+            if (pid === 'global' || pid === 'pro') {
+                if (parts.length >= 3) { 
+                    s.panels[pid] = { name: parts[1], country: parts.slice(2).join(' '), numbers: [], posted: [] }; s.step = 'idle'; saveStore(); 
+                    return reply(ctx, `✅ Saved for *${pid === 'global' ? 'Global1Tel' : 'SMSPro'}*:\n📱 ${parts[1]}\n🌍 ${parts.slice(2).join(' ')}\n\n_Purani list delete. Ab *.add ${pid}*._`); 
+                }
             }
           }
-          s.step = 'await_name'; s.name = null; s.country = null; s.numbers = [];
-          saveStore();
-          return reply(ctx, `📱 *Service name?*\n\n_Examples: TikTok, WhatsApp, IMO_`);
+          s.step = 'await_range_panel'; saveStore();
+          return reply(ctx, `Kis panel ki range set karni hai?\n\n1️⃣ Global1Tel\n2️⃣ SMSPro\n\n_Sirf 1 ya 2 likh kar bhejein._`);
         }
         case 'delrange': { 
-          const targetName = rest.trim();
-          if (targetName) {
-              if (s.name && s.name.toLowerCase() === targetName.toLowerCase()) {
-                  await deleteOldLists(ctx.sock, s); s.name = null; s.country = null; s.numbers = []; s.step = 'idle'; saveStore(); 
-                  return reply(ctx, `🗑️ *Range "${targetName}" Delete ho gayi.*`); 
-              } else {
-                  return reply(ctx, `⚠️ Aapke paas *"${targetName}"* ke naam se koi range save nahi hai.`);
-              }
-          } else {
-              await deleteOldLists(ctx.sock, s); s.name = null; s.country = null; s.numbers = []; s.step = 'idle'; saveStore(); 
-              return reply(ctx, `🗑️ *Current Range & List Deleted from Channel!*`); 
-          }
+          const pid = rest.toLowerCase().trim();
+          if (pid !== 'global' && pid !== 'pro') return reply(ctx, '📝 Use: *.delrange global* ya *.delrange pro*');
+          await deleteOldLists(ctx.sock, s, pid);
+          s.panels[pid] = { name: null, country: null, numbers: [], posted: [] }; saveStore(); 
+          return reply(ctx, `🗑️ *Range ${pid === 'global' ? 'Global1Tel' : 'SMSPro'} delete ho gayi.*`); 
         }
         case 'add': {
-          if (!s.name || !s.country) return reply(ctx, '⚠️ Pehle *.range* complete karein.');
-          if (!s.numbersChannels || !s.numbersChannels.length) return reply(ctx, '⚠️ Pehle *.jd* se Numbers Channel set karein.');
-          if (rest) return handleStateInput(ctx.sock, selfJid, rest);
-          s.step = 'await_numbers'; saveStore();
-          return reply(ctx, `📞 *Numbers list bhejo*\n\n_Text, File, ya JSON_`);
+          const pid = rest.toLowerCase().split(' ')[0];
+          if (pid === 'global' || pid === 'pro') {
+              if (!s.panels[pid] || !s.panels[pid].name) return reply(ctx, `⚠️ Pehle *.range ${pid}* complete karein.`);
+              const numsText = rest.slice(pid.length).trim();
+              if (numsText) return handleStateInput(ctx.sock, selfJid, numsText, { opts: { panel: pid } }); 
+              s.temp_panel = pid; s.step = 'await_numbers'; saveStore();
+              return reply(ctx, `📞 *Numbers bhejo* (Panel: ${pid === 'global' ? 'Global1Tel' : 'SMSPro'})`);
+          }
+          s.step = 'await_add_panel'; saveStore();
+          return reply(ctx, `Kis panel mein numbers add karne hain?\n\n1️⃣ Global1Tel\n2️⃣ SMSPro\n\n_Sirf 1 ya 2 likh kar bhejein._`);
         }
         case 'listing': {
-          if (!s.name || !s.country) return reply(ctx, '⚠️ Pehle *.range* complete karein.');
-          await deleteOldLists(ctx.sock, s); let posted = 0; 
-          for (const ch of s.numbersChannels) { 
-              try { const sent = await ctx.sock.sendMessage(ch, { text: buildList(s) }); s.posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
+          let posted = 0; 
+          for (const pid of ['global', 'pro']) {
+              if (s.panels[pid] && s.panels[pid].name) {
+                  await deleteOldLists(ctx.sock, s, pid);
+                  for (const ch of s.numbersChannels) { 
+                      try { const sent = await ctx.sock.sendMessage(ch, { text: buildList(s, pid) }); s.panels[pid].posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
+                  }
+              }
           }
           saveStore();
-          return reply(ctx, `✅ *List posted* to ${posted} channel(s).`);
-        }
-        case 'remove': {
-          if (!rest) {
-              s.step = 'await_remove_target'; saveStore();
-              return reply(ctx, `🗑️ *Aap kaunsi list/panel remove karna chahte hain?*\n\n_Example: Pakistan SMSPro, TikTok Germany, etc._\n\nType karke bhejein:`);
-          }
-          const p = U.parseUrl(rest); 
-          if (p) {
-              try { await ctx.sock.sendMessage(p.channelJid, { delete: { remoteJid: p.channelJid, fromMe: true, id: p.msgId } }); return reply(ctx, '🗑️ *Channel Post URL Delete ho gaya.*'); } catch (e) { return reply(ctx, `⚠️ Delete fail.`); }
-          }
-          const targetName = rest.toLowerCase().trim();
-          const current = `${s.country || ''} ${s.name || ''}`.toLowerCase();
-          if (current.includes(targetName) || targetName.includes(s.name?.toLowerCase() || 'xxx') || targetName.includes(s.country?.toLowerCase() || 'xxx')) {
-              await deleteOldLists(ctx.sock, s); s.name = null; s.country = null; s.numbers = []; s.step = 'idle'; saveStore(); 
-              return reply(ctx, `🗑️ *List "${rest}" permanently remove ho gayi!*`);
-          } else {
-              return reply(ctx, `⚠️ *"${rest}"* ke naam se koi list save nahi hai.`);
-          }
+          return reply(ctx, `✅ *Lists posted* to ${posted} channel(s).`);
         }
         case 'status': {
-          const kGlobal = settings.get('otp_key_global');
+          const kG = settings.get('otp_key_global'); const kP = settings.get('otp_key_pro');
           const otpList = s.otpChannels.length ? s.otpChannels.map(j => j.split('@')[0]).join(', ') : '—'; 
           const numList = s.numbersChannels.length ? s.numbersChannels.map(j => j.split('@')[0]).join(', ') : '—';
-          return reply(ctx, `📊 *Status*\n\n📱 Service: ${s.name || '—'}\n🌍 Country: ${s.country || '—'}\n📥 OTP Ch: ${otpList}\n📤 Num Ch: ${numList}\n📞 Total Numbers: ${getAllNumbers().size}\n🔑 Global1Tel: ${kGlobal ? '✅' : '❌'}`);
+          return reply(ctx, `📊 *Status*\n\n📥 OTP Ch: ${otpList}\n📤 Num Ch: ${numList}\n\n*Global1Tel:*\n📱 Service: ${s.panels['global'].name || '—'} (${s.panels['global'].numbers.length} nums)\n\n*SMSPro:*\n📱 Service: ${s.panels['pro'].name || '—'} (${s.panels['pro'].numbers.length} nums)\n\n🔑 Global: ${kG ? '✅' : '❌'}\n🔑 SMSPro: ${kP ? '✅' : '❌'}`);
         }
         case 'otphelp': {
-          return reply(ctx, `╭━━━〔 🤖 *OTP BOT* 〕━━━╮\n\n*🔑 API Setup*\n┃ .setkeyglobal <key>\n┃ .keys\n\n*📡 Channels (Manual)*\n┃ .setotp <link>\n┃ .setnum <link>\n┃ .testotp\n\n*📡 Channels (Auto)*\n┃ .jd — Auto-detect dono\n┃ .jd2 — Add extra channel\n\n*📱 Service*\n┃ .range — Service + Country\n┃ .delrange <name>\n┃ .add — numbers\n\n*📋 Lists*\n┃ .listing — post list\n┃ .remove — interactively delete list\n\n*ℹ️ Info*\n┃ .status\n┃ .otphelp\n\n╰━━━━━━━━━━━━━━━━━━━━━━━━━╯`);
+          return reply(ctx, `╭━━━〔 🤖 *OTP BOT* 〕━━━╮\n\n*🔑 API Setup*\n┃ .setkeyglobal <key>\n┃ .setkeypro <key>\n┃ .keys\n\n*📡 Channels*\n┃ .jd / .jd2\n\n*📱 Service Range*\n┃ .range — (Bot poochega panel)\n┃ .add — (Bot poochega panel)\n┃ .delrange global/pro\n\n*📋 Lists*\n┃ .listing — post all active lists\n\n*ℹ️ Info*\n┃ .status\n┃ .otphelp\n\n╰━━━━━━━━━━━━━━━━━━━━━━━━━╯`);
         }
       }
     },
@@ -554,7 +476,7 @@ function makeCmd(name, aliases = []) {
 }
 
 export default [
-  makeCmd('setkeyglobal'), makeCmd('keys'),
+  makeCmd('setkeyglobal'), makeCmd('setkeypro'), makeCmd('keys'),
   makeCmd('setotp'), makeCmd('setnum'), makeCmd('testotp'),
   makeCmd('jd'), makeCmd('jd2'), makeCmd('range'), makeCmd('delrange'),
   makeCmd('add'), makeCmd('listing'), makeCmd('remove'),
