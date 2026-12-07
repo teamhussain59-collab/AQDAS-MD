@@ -1,11 +1,9 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — View Once (.vv2) — fixed unwrap, waLogger, cache fallback
+//  AQDAS MD — View Once (.vv2) — directPath + cache + reupload fix
 //  Command: .vv2 (Reply to any View Once Image/Video/Audio)
 // ═══════════════════════════════════════════════════════════════════
 
-import { downloadMediaMessage, getContentType } from '@whiskeysockets/baileys'
-import { waLogger } from '../lib/logger.js'
-import { recallViewOnce, unwrapMedia, hasViewOnce } from '../lib/handler.js'
+import { downloadViewOnce } from '../lib/handler.js'
 
 export default {
   name: 'vv2',
@@ -18,39 +16,8 @@ export default {
     if (!ctx.quoted) {
       return ctx.reply(`⚠️ *Kaise use karein?*\n\nKisi bhi *View Once* (One-time) photo, video ya audio ko reply karein aur *${ctx.prefix}vv2* likh kar bhejein.`)
     }
-
-    const cached = recallViewOnce(ctx.bot?.id || 'main', ctx.quoted.key?.id)
-    const candidates = [
-      { key: ctx.quoted.key, raw: ctx.quoted.message },
-      ...(cached?.message ? [{ key: cached.key || ctx.quoted.key, raw: cached.message }] : [])
-    ]
-
-    let chosen = null
-    let buffer = null
-    let lastErr = null
-    const isVO = candidates.some(c => hasViewOnce(c.raw))
-
     await ctx.react('⏳')
-
-    for (const c of candidates) {
-      const inner = unwrapMedia(c.raw)
-      const type = getContentType(inner)
-      if (!['imageMessage', 'videoMessage', 'audioMessage'].includes(type)) continue
-      const m = inner?.[type]
-      const cleanMsg = { [type]: { ...m, viewOnce: false } }
-      chosen = { type, m }
-      try {
-        buffer = await downloadMediaMessage(
-          { key: c.key, message: cleanMsg },
-          'buffer',
-          {},
-          { logger: waLogger, reuploadRequest: ctx.sock.updateMediaMessage }
-        )
-        if (buffer && buffer.length > 0) break
-      } catch (e) {
-        lastErr = e
-      }
-    }
+    const { isVO, chosen, buf, lastErr, hadMediaFields } = await downloadViewOnce(ctx)
 
     if (!chosen) {
       await ctx.react('❌')
@@ -59,26 +26,28 @@ export default {
         : '❌ Ye koi Photo, Video ya Audio nahi hai. Sahi message ko reply karein.')
     }
 
-    if (!buffer || buffer.length === 0) {
+    if (!buf || buf.length === 0) {
       await ctx.react('❌')
-      const msg = String(lastErr?.message || '')
-      if (/No valid media URL|directPath|404|410|expired/i.test(msg)) {
-        return ctx.reply('⚠️ *Download Fail:* WhatsApp ne is media ka link expire/block kar diya hai.\n\n👉 Media aane ke *foran baad* `.vv2` reply karein.')
+      if (!hadMediaFields) {
+        return ctx.reply('❌ WhatsApp ne is view-once media ki file/key linked device ko nahi bheji (WhatsApp privacy restriction).')
       }
-      return ctx.reply(`⚠️ Media download fail: ${msg || 'file download nahi hui'}`)
+      const msg = String(lastErr?.message || '')
+      return ctx.reply(`⚠️ Media download fail: ${msg || 'link expire/block ho gaya'}`)
     }
 
     const { type, m } = chosen
     let payload
     if (type === 'imageMessage') {
-      payload = { image: buffer, caption: '👁️ *View Once Photo Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
+      payload = { image: bufferOr(buf), caption: '👁️ *View Once Photo Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
     } else if (type === 'videoMessage') {
-      payload = { video: buffer, caption: '👁️ *View Once Video Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
+      payload = { video: bufferOr(buf), caption: '👁️ *View Once Video Saved!*' + (m?.caption ? '\n\n' + m.caption : '') + '\n\n_Powered by AQDAS MD_' }
     } else {
-      payload = { audio: buffer, mimetype: m?.mimetype || 'audio/ogg; codecs=opus', ptt: !!m?.ptt }
+      payload = { audio: bufferOr(buf), mimetype: m?.mimetype || 'audio/ogg; codecs=opus', ptt: !!m?.ptt }
     }
 
     await ctx.sock.sendMessage(ctx.jid, payload)
     await ctx.react('✅')
   }
 }
+
+function bufferOr (b) { return Buffer.isBuffer(b) ? b : Buffer.from(b) }

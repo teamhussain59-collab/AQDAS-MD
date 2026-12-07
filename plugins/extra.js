@@ -2,7 +2,7 @@
 import { downloadMediaMessage, normalizeMessageContent, getContentType, jidNormalizedUser } from '@whiskeysockets/baileys'
 import config from '../config.js'
 import { waLogger } from '../lib/logger.js'
-import { recallViewOnce, unwrapMedia, hasViewOnce } from '../lib/handler.js'
+import { downloadViewOnce } from '../lib/handler.js'
 import { aiKey } from '../lib/ai.js'
 import { GH_ON, gh } from '../lib/github.js'
 
@@ -40,27 +40,13 @@ export default [
     name: 'vv', alias: ['viewonce', 'readviewonce'], category: 'owner', owner: true, usage: '(view-once pe reply)', desc: 'View-once photo/video/voice apni "Message yourself" chat mein',
     async run (ctx) {
       if (!ctx.quoted) return ctx.reply(`View-once photo / video / voice pe reply karke ${ctx.prefix}vv likho`)
-      const cached = recallViewOnce(ctx.bot?.id || 'main', ctx.quoted.key?.id)
-      const candidates = [
-        { key: ctx.quoted.key, raw: ctx.quoted.message },
-        ...(cached?.message ? [{ key: cached.key || ctx.quoted.key, raw: cached.message }] : [])
-      ]
-      let chosen = null, buf = null
-      const isVO = candidates.some(c => hasViewOnce(c.raw))
-      for (const c of candidates) {
-        const inner = unwrapMedia(c.raw)
-        const type = getContentType(inner)
-        if (!['imageMessage', 'videoMessage', 'audioMessage'].includes(type)) continue
-        const m = inner?.[type]
-        const cleanMsg = { [type]: { ...m, viewOnce: false } }
-        chosen = { type, m }
-        try {
-          buf = await downloadMediaMessage({ key: c.key, message: cleanMsg }, 'buffer', {}, { logger: waLogger, reuploadRequest: ctx.sock.updateMediaMessage })
-          if (buf && buf.length > 0) break
-        } catch {}
-      }
+      const { isVO, chosen, buf, hadMediaFields } = await downloadViewOnce(ctx)
       if (!chosen) return ctx.reply(isVO ? '❌ View-once media is device pe nahi aaya (WhatsApp aksar linked devices ko view-once nahi bhejta).' : '❌ Ye view-once photo / video / voice nahi hai.')
-      if (!buf || buf.length === 0) return ctx.reply('❌ Media download nahi hua (shayad purana/expire ho gaya ya WhatsApp ne linked device ko nahi bheja).')
+      if (!buf || buf.length === 0) {
+        return ctx.reply(hadMediaFields
+          ? '❌ Media download nahi hua (link expire ho gaya ya download fail). Media aane ke foran baad `.vv` reply karein.'
+          : '❌ WhatsApp ne is view-once media ki file/key linked device ko nahi bheji (WhatsApp ki privacy restriction hai — dusre phone se aane wali view-once try karein).')
+      }
       const { type, m } = chosen
       const me = jidNormalizedUser(ctx.sock.user.id)
       const cap = '👁️ View-once' + (m?.caption ? ': ' + m.caption : '')
