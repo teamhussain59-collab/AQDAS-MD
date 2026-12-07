@@ -57,9 +57,6 @@
     }
   ],
   "guest_log": [
-    "11:50:03 ********2563: connection close 403 Connection Failure",
-    "11:50:37 ********2563: connection close 403 Connection Failure",
-    "11:51:10 ********2563: connection close 403 Connection Failure",
     "11:51:44 ********2563: connection close 403 Connection Failure",
     "11:52:19 ********2563: connection close 403 Connection Failure",
     "11:52:19 ********0890: code bana",
@@ -76,7 +73,10 @@
     "11:55:51 ********0890: connection close 401 Connection Failure",
     "11:55:51 ********0890: logged out",
     "11:56:03 ********2563: connection close 403 Connection Failure",
-    "11:56:36 ********2563: connection close 403 Connection Failure"
+    "11:56:36 ********2563: connection close 403 Connection Failure",
+    "11:56:58 ********9425: connection close 428 Connection Terminated by Server",
+    "11:57:02 ********9425: connection close 401 Connection Failure",
+    "11:57:02 ********9425: logged out"
   ],
   "guest_frames": {
     "number": "********9425",
@@ -94,7 +94,8 @@
       "11:55:28 iq:result",
       "11:55:58 iq:result",
       "11:56:28 iq:get",
-      "11:56:28 iq:result"
+      "11:56:28 iq:result",
+      "11:56:58 xmlstreamend:"
     ]
   },
   "mem": {
@@ -115,6 +116,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T11:56:40.214Z",
-  "uptime_s": 11255
+  "updated_at": "2026-12-07T11:57:02.292Z",
+  "uptime_s": 11277
 }
