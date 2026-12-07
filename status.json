@@ -62,8 +62,6 @@
     }
   ],
   "guest_log": [
-    "11:47:54 ********2563: connection close 403 Connection Failure",
-    "11:48:26 ********2563: connection close 403 Connection Failure",
     "11:48:59 ********2563: connection close 403 Connection Failure",
     "11:49:31 ********2563: connection close 403 Connection Failure",
     "11:50:03 ********2563: connection close 403 Connection Failure",
@@ -81,22 +79,31 @@
     "11:54:28 ********2563: connection close 403 Connection Failure",
     "11:54:59 ********2563: connection close 403 Connection Failure",
     "11:55:31 ********2563: connection close 403 Connection Failure",
-    "11:55:44 ********0890: connection close 428 Connection Terminated by Server"
+    "11:55:44 ********0890: connection close 428 Connection Terminated by Server",
+    "11:55:51 ********0890: connection close 401 Connection Failure",
+    "11:55:51 ********0890: logged out"
   ],
   "guest_frames": {
-    "number": "********9425",
+    "number": "********0890",
     "state": "linking",
     "frames": [
-      "11:53:28 iq:set <pair-device>",
-      "11:53:28 iq:result <link_code_companion_reg[companion_hello]>",
-      "11:53:49 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:53:50 iq:result",
-      "11:53:58 iq:result",
-      "11:53:58 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:53:59 iq:result",
-      "11:54:28 iq:result",
-      "11:54:58 iq:result",
-      "11:55:28 iq:result"
+      "11:52:14 iq:set <pair-device>",
+      "11:52:14 iq:result <link_code_companion_reg[companion_hello]>",
+      "11:52:39 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "11:52:39 iq:result",
+      "11:52:44 iq:result",
+      "11:52:47 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "11:52:48 iq:result",
+      "11:52:53 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "11:52:54 iq:result",
+      "11:53:14 iq:result",
+      "11:53:44 iq:get",
+      "11:53:44 iq:result",
+      "11:54:14 iq:result",
+      "11:54:44 iq:get",
+      "11:54:44 iq:result",
+      "11:55:14 iq:result",
+      "11:55:44 xmlstreamend:"
     ]
   },
   "mem": {
@@ -117,6 +124,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-07T11:55:48.661Z",
-  "uptime_s": 11203
+  "updated_at": "2026-12-07T11:55:51.652Z",
+  "uptime_s": 11206
 }
