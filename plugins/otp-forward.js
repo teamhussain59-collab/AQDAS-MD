@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — OTP Forward Plugin (Hidden Panel Source)
+//  AQDAS MD — OTP Forward Plugin (No Flood & No Duplicates)
 // ═══════════════════════════════════════════════════════════════════
 
 import fs from 'fs';
@@ -7,6 +7,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { downloadMediaMessage } from '@whiskeysockets/baileys';
 import * as settings from '../lib/settings.js';
+import crypto from 'crypto'; // ✅ Hash banane ke liye
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -34,6 +35,10 @@ const processedMsgIds = new Set();
 const hookedSocks = new WeakSet();
 let pollingStarted = false;
 let activeSock = null;
+
+// ✅ Flags to stop old message flood on start
+let firstPollGlobal = true;
+let firstPollPro = true;
 
 function saveStore() {
   try { 
@@ -77,8 +82,20 @@ const U = {
   },
   pick(d) { if (Array.isArray(d)) return d; for (const k of ['data', 'logs', 'cdr', 'results', 'items', 'sms', 'records']) if (Array.isArray(d?.[k])) return d[k]; return []; },
   smsText(l) { if (typeof l === 'string') return l; if (!l || typeof l !== 'object') return ''; for (const k of ['message', 'text', 'body', 'content', 'msg', 'sms', 'sms_text']) if (l[k] && typeof l[k] === 'string') return l[k]; return JSON.stringify(l); },
-  smsId(l, i) { if (l && typeof l === 'object') for (const k of ['id', '_id', 'message_id', 'sms_id', 'cdr_id', 'uid', 'uuid']) if (l[k] != null) return String(l[k]); return String(i); },
   smsSender(l) { if (!l || typeof l !== 'object') return ''; for (const k of ['sender', 'from', 'sender_id', 'sender_name', 'originator', 'app']) if (l[k] && typeof l[k] === 'string') return l[k]; return ''; },
+  
+  // ✅ NAYA HASH SYSTEM (Taake duplicates block hon)
+  smsId(l, i) { 
+      if (l && typeof l === 'object') {
+          for (const k of ['id', '_id', 'message_id', 'sms_id', 'cdr_id', 'uid', 'uuid']) 
+              if (l[k] != null) return String(l[k]);
+      }
+      // Agar API mein ID nahi hai, toh message aur time ka hash banao
+      const text = this.smsText(l);
+      const sender = this.smsSender(l);
+      const time = l?.time || l?.date || l?.created_at || l?.timestamp || i;
+      return crypto.createHash('md5').update(String(text) + String(sender) + String(time)).digest('hex');
+  },
   destNum(l) { 
       if (!l || typeof l !== 'object') return ''; 
       const keys = ['number', 'msisdn', 'to', 'recipient', 'destination', 'dst', 'phone', 'receiver', 'gsm', 'mobile', 'phone_number', 'dest', 'num', 'sms_number', 'mobile_no']; 
@@ -133,7 +150,6 @@ async function getTextFromMsg(sock, msg) {
   return { text: '', source: 'none' };
 }
 
-// ✅ Panel name hidden from here
 function stylishOtp({ code, source, rawText, sender, destNum, serviceName }) {
   const time = new Date().toLocaleString('en-GB', { day: '2-digit', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit', hour12: true });
 
@@ -164,7 +180,6 @@ function stylishOtp({ code, source, rawText, sender, destNum, serviceName }) {
   L.push(`┃ 🌍 *Country*  : ${countryName} ${flag}`);
   L.push(`┃ 📞 *Number*   : ${maskedNum}`);
   L.push(`┃ 🔑 *OTP*      : *${code || 'N/A'}*`);
-  // ✅ "Via" wali line yahan se delete kar di gayi hai
   L.push(`┃ 🕐 *Time*     : ${time}`);
   L.push('╰━━━━━━━━━━━━━━━━━━━━━━━━╯');
   L.push('');
@@ -211,11 +226,17 @@ async function pollGlobal1Tel(sock) {
     const url = `${CONFIG.GLOBAL1TEL_BASE}?key=${encodeURIComponent(key)}`; 
     const logs = U.pick(await U.json(url));
     for (let i = 0; i < logs.length; i++) {
-      const sid = `global_${U.smsId(logs[i], i)}`; if (seenSmsIds.has(sid)) continue;
+      const sid = `global_${U.smsId(logs[i], i)}`; 
+      if (seenSmsIds.has(sid)) continue;
+      
+      // ✅ Agar pehli baar poll ho raha hai, toh bas ID save karo aur aage badho
+      if (firstPollGlobal) { seenSmsIds.add(sid); continue; }
+      
       const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
       await forwardAll(sock, raw, 'Global1Tel', U.smsSender(logs[i]), U.destNum(logs[i]), 'global');
       seenSmsIds.add(sid);
     }
+    firstPollGlobal = false; // ✅ Pehla poll mukammal
   } catch (e) { }
 }
 
@@ -225,11 +246,17 @@ async function pollSmsPro(sock) {
     const url = `${CONFIG.SMSPRO_BASE}?key=${encodeURIComponent(key)}&start=0&length=${CONFIG.SMS_FETCH_LENGTH}`; 
     const logs = U.pick(await U.json(url));
     for (let i = 0; i < logs.length; i++) {
-      const sid = `pro_${U.smsId(logs[i], i)}`; if (seenSmsIds.has(sid)) continue;
+      const sid = `pro_${U.smsId(logs[i], i)}`; 
+      if (seenSmsIds.has(sid)) continue;
+      
+      // ✅ Agar pehli baar poll ho raha hai, toh bas ID save karo aur aage badho
+      if (firstPollPro) { seenSmsIds.add(sid); continue; }
+
       const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
       await forwardAll(sock, raw, 'SMSPro', U.smsSender(logs[i]), U.destNum(logs[i]), 'pro');
       seenSmsIds.add(sid);
     }
+    firstPollPro = false; // ✅ Pehla poll mukammal
   } catch (e) { }
 }
 
@@ -240,7 +267,12 @@ async function pollTick() {
 
 function activate(sock) {
   activeSock = sock;
-  if (!pollingStarted) { pollingStarted = true; setTimeout(pollTick, 3000); setInterval(pollTick, CONFIG.SMS_POLL_INTERVAL_MS); }
+  if (!pollingStarted) { 
+      pollingStarted = true; 
+      // Polling start hote hi pehle check karega (purane messages skip honge)
+      setTimeout(pollTick, 3000); 
+      setInterval(pollTick, CONFIG.SMS_POLL_INTERVAL_MS); 
+  }
 }
 
 async function autoDelete(sock, msgKey, jid) { try { await sock.sendMessage(jid, { delete: msgKey }); } catch (e) { } }
@@ -378,13 +410,23 @@ function makeCmd(name, aliases = []) {
       switch (name) {
         case 'setkeyglobal': {
           if (!rest) return reply(ctx, '📝 Use: *.setkeyglobal <key>*');
-          settings.set('otp_key_global', rest); settings.save(); activate(ctx.sock);
+          settings.set('otp_key_global', rest); settings.save();
+          
+          // ✅ Jab nayi key dalein, toh first poll reset karein taake purane messages flood na karein
+          firstPollGlobal = true; 
+          seenSmsIds.clear();
+          activate(ctx.sock);
           await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
           return ctx.sock.sendMessage(ctx.jid, { text: '✅ *Global1Tel Key* saved.\n\n🔒 _Key deleted._' });
         }
         case 'setkeypro': {
           if (!rest) return reply(ctx, '📝 Use: *.setkeypro <key>*');
-          settings.set('otp_key_pro', rest); settings.save(); activate(ctx.sock);
+          settings.set('otp_key_pro', rest); settings.save();
+          
+          // ✅ Jab nayi key dalein, toh first poll reset karein taake purane messages flood na karein
+          firstPollPro = true; 
+          seenSmsIds.clear();
+          activate(ctx.sock);
           await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
           return ctx.sock.sendMessage(ctx.jid, { text: '✅ *SMSPro Key* saved.\n\n🔒 _Key deleted._' });
         }
