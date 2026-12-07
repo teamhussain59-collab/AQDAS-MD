@@ -9,6 +9,67 @@
   "commands": 592,
   "panel_url": "https://economic-rail-burn-spouse.trycloudflare.com",
   "panel_at": "2026-12-07T06:07:51.836Z",
-  "updated_at": "2026-12-07T06:07:52.881Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "06:07:50 ********1254: LINKING (phone ne code accept kiya)",
+    "06:07:50 ********2634: LINKING (phone ne code accept kiya)",
+    "06:07:50 ********4254: LINKING (phone ne code accept kiya)",
+    "06:07:50 ********7170: LINKING (phone ne code accept kiya)",
+    "06:07:51 ********2634: CONNECTED ✅",
+    "06:07:51 ********4254: CONNECTED ✅",
+    "06:07:51 ********7157: LINKING (phone ne code accept kiya)",
+    "06:07:51 *********1795: LINKING (phone ne code accept kiya)",
+    "06:07:51 ********1254: CONNECTED ✅",
+    "06:07:51 ********7170: CONNECTED ✅",
+    "06:07:51 ********6325: LINKING (phone ne code accept kiya)",
+    "06:07:51 *********1795: CONNECTED ✅",
+    "06:07:51 ********7157: CONNECTED ✅",
+    "06:07:51 ********6325: CONNECTED ✅",
+    "06:07:55 ********2563: connection close 403 Connection Failure",
+    "06:07:59 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-07T06:08:03.061Z",
+  "uptime_s": 20
 }
