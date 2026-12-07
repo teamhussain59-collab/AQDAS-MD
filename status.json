@@ -9,6 +9,67 @@
   "commands": 592,
   "panel_url": "https://finish-affiliated-resources-accessed.trycloudflare.com",
   "panel_at": "2026-12-07T05:27:48.083Z",
-  "updated_at": "2026-12-07T05:27:48.485Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "05:27:47 ********6325: LINKING (phone ne code accept kiya)",
+    "05:27:47 ********7157: LINKING (phone ne code accept kiya)",
+    "05:27:47 ********2634: LINKING (phone ne code accept kiya)",
+    "05:27:47 ********1254: LINKING (phone ne code accept kiya)",
+    "05:27:47 ********4254: LINKING (phone ne code accept kiya)",
+    "05:27:47 ********2563: connection close 403 Connection Failure",
+    "05:27:47 *********1795: LINKING (phone ne code accept kiya)",
+    "05:27:48 ********7157: CONNECTED ✅",
+    "05:27:48 ********2634: CONNECTED ✅",
+    "05:27:48 ********6325: CONNECTED ✅",
+    "05:27:48 ********1254: CONNECTED ✅",
+    "05:27:48 ********7170: LINKING (phone ne code accept kiya)",
+    "05:27:48 ********4254: CONNECTED ✅",
+    "05:27:48 *********1795: CONNECTED ✅",
+    "05:27:48 ********7170: CONNECTED ✅",
+    "05:27:51 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-07T05:27:55.208Z",
+  "uptime_s": 16
 }
