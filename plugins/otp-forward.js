@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — OTP Forward Plugin (No Flood & No Duplicates)
+//  AQDAS MD — OTP Forward Plugin (Bulletproof Cloud & No Mix)
 // ═══════════════════════════════════════════════════════════════════
 
 import fs from 'fs';
@@ -7,7 +7,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { downloadMediaMessage } from '@whiskeysockets/baileys';
 import * as settings from '../lib/settings.js';
-import crypto from 'crypto'; // ✅ Hash banane ke liye
+import crypto from 'crypto'; 
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -20,34 +20,50 @@ const CONFIG = {
   SMS_FETCH_LENGTH: 50,
   STATE_DIR: path.join(__dirname, '..', 'data'),
   STATE_FILE: path.join(__dirname, '..', 'data', 'otp-state.json'),
+  SEEN_FILE: path.join(__dirname, '..', 'data', 'seen-ids.json'),
   MAX_OTP_TEXT_LENGTH: 400,
 };
 
 if (!fs.existsSync(CONFIG.STATE_DIR)) fs.mkdirSync(CONFIG.STATE_DIR, { recursive: true });
+
+// ✅ Seen IDs Save/Load (Taake restart pe flood na ho)
+const seenSmsIds = new Set();
+function loadSeenIds() {
+    try {
+        const arr = JSON.parse(fs.readFileSync(CONFIG.SEEN_FILE, 'utf8'));
+        arr.forEach(id => seenSmsIds.add(id));
+    } catch {}
+}
+function saveSeenIds() {
+    try {
+        const arr = Array.from(seenSmsIds);
+        if (arr.length > 3000) arr.splice(0, arr.length - 3000); 
+        fs.writeFileSync(CONFIG.SEEN_FILE, JSON.stringify(arr));
+    } catch {}
+}
+loadSeenIds();
 
 function loadStore() {
   try { return JSON.parse(fs.readFileSync(CONFIG.STATE_FILE, 'utf8')); }
   catch { return {}; }
 }
 const store = loadStore();
-const seenSmsIds = new Set();
 const processedMsgIds = new Set();
 const hookedSocks = new WeakSet();
 let pollingStarted = false;
 let activeSock = null;
-
-// ✅ Flags to stop old message flood on start
-let firstPollGlobal = true;
-let firstPollPro = true;
 
 function saveStore() {
   try { 
       fs.writeFileSync(CONFIG.STATE_FILE, JSON.stringify(store, null, 2)); 
       for (const [jid, s] of Object.entries(store)) {
           if (jid.startsWith('_')) continue;
-          if (s.otpChannels) settings.set('otp_channels', JSON.stringify(s.otpChannels));
-          if (s.numbersChannels) settings.set('numbers_channels', JSON.stringify(s.numbersChannels));
-          if (s.panels) settings.set('otp_panels', JSON.stringify(s.panels));
+          // ✅ Per-session cloud backup
+          settings.set('otp_cfg_' + jid, JSON.stringify({
+              otpChannels: s.otpChannels,
+              numbersChannels: s.numbersChannels,
+              panels: s.panels
+          }));
       }
       settings.save();
   } catch (e) { }
@@ -84,27 +100,45 @@ const U = {
   smsText(l) { if (typeof l === 'string') return l; if (!l || typeof l !== 'object') return ''; for (const k of ['message', 'text', 'body', 'content', 'msg', 'sms', 'sms_text']) if (l[k] && typeof l[k] === 'string') return l[k]; return JSON.stringify(l); },
   smsSender(l) { if (!l || typeof l !== 'object') return ''; for (const k of ['sender', 'from', 'sender_id', 'sender_name', 'originator', 'app']) if (l[k] && typeof l[k] === 'string') return l[k]; return ''; },
   
-  // ✅ NAYA HASH SYSTEM (Taake duplicates block hon)
   smsId(l, i) { 
       if (l && typeof l === 'object') {
           for (const k of ['id', '_id', 'message_id', 'sms_id', 'cdr_id', 'uid', 'uuid']) 
               if (l[k] != null) return String(l[k]);
       }
-      // Agar API mein ID nahi hai, toh message aur time ka hash banao
       const text = this.smsText(l);
       const sender = this.smsSender(l);
       const time = l?.time || l?.date || l?.created_at || l?.timestamp || i;
       return crypto.createHash('md5').update(String(text) + String(sender) + String(time)).digest('hex');
   },
+  
+  // ✅ BULLETPROOF NUMBER EXTRACTOR
   destNum(l) { 
       if (!l || typeof l !== 'object') return ''; 
+      
+      // 1. Common keys check (Case insensitive)
       const keys = ['number', 'msisdn', 'to', 'recipient', 'destination', 'dst', 'phone', 'receiver', 'gsm', 'mobile', 'phone_number', 'dest', 'num', 'sms_number', 'mobile_no']; 
-      for (const k of keys) { 
-          if (l[k] && typeof l[k] !== 'object') {
-              const clean = String(l[k]).replace(/[^\d]/g, '');
-              if (clean.length >= 8) return clean; 
-          } 
+      for (const objKey of Object.keys(l)) {
+          if (keys.includes(objKey.toLowerCase())) {
+              const val = l[objKey];
+              if (val && typeof val !== 'object') {
+                  const clean = String(val).replace(/[^\d]/g, '');
+                  if (clean.length >= 8 && clean.length <= 15) return clean;
+              }
+          }
       }
+      
+      // 2. Agar field ka naam alag hai, toh JSON ke andar poora number dhoondo
+      for (const val of Object.values(l)) {
+          if (typeof val === 'string') {
+              const match = val.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}\b/);
+              if (match) {
+                  const clean = match[0].replace(/[^\d]/g, '');
+                  if (clean.length >= 8 && clean.length <= 15) return clean;
+              }
+          }
+      }
+      
+      // 3. Fallback: Message text ke andar dhoondo
       const msgTxt = this.smsText(l);
       const match = msgTxt.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}\b/);
       if (match) {
@@ -113,6 +147,7 @@ const U = {
       }
       return ''; 
   },
+  
   async json(url, t = 15000) {
     const ctrl = new AbortController(); const tim = setTimeout(() => ctrl.abort(), t);
     try { const r = await fetch(url, { signal: ctrl.signal }); if (!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); } finally { clearTimeout(tim); }
@@ -225,18 +260,19 @@ async function pollGlobal1Tel(sock) {
   try {
     const url = `${CONFIG.GLOBAL1TEL_BASE}?key=${encodeURIComponent(key)}`; 
     const logs = U.pick(await U.json(url));
+    let hasNew = false;
     for (let i = 0; i < logs.length; i++) {
       const sid = `global_${U.smsId(logs[i], i)}`; 
       if (seenSmsIds.has(sid)) continue;
       
-      // ✅ Agar pehli baar poll ho raha hai, toh bas ID save karo aur aage badho
-      if (firstPollGlobal) { seenSmsIds.add(sid); continue; }
+      const raw = U.smsText(logs[i]); 
+      if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
       
-      const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
       await forwardAll(sock, raw, 'Global1Tel', U.smsSender(logs[i]), U.destNum(logs[i]), 'global');
       seenSmsIds.add(sid);
+      hasNew = true;
     }
-    firstPollGlobal = false; // ✅ Pehla poll mukammal
+    if (hasNew) saveSeenIds();
   } catch (e) { }
 }
 
@@ -245,18 +281,19 @@ async function pollSmsPro(sock) {
   try {
     const url = `${CONFIG.SMSPRO_BASE}?key=${encodeURIComponent(key)}&start=0&length=${CONFIG.SMS_FETCH_LENGTH}`; 
     const logs = U.pick(await U.json(url));
+    let hasNew = false;
     for (let i = 0; i < logs.length; i++) {
       const sid = `pro_${U.smsId(logs[i], i)}`; 
       if (seenSmsIds.has(sid)) continue;
       
-      // ✅ Agar pehli baar poll ho raha hai, toh bas ID save karo aur aage badho
-      if (firstPollPro) { seenSmsIds.add(sid); continue; }
-
-      const raw = U.smsText(logs[i]); if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
+      const raw = U.smsText(logs[i]); 
+      if (!raw || !U.isOtp(raw)) { seenSmsIds.add(sid); continue; }
+      
       await forwardAll(sock, raw, 'SMSPro', U.smsSender(logs[i]), U.destNum(logs[i]), 'pro');
       seenSmsIds.add(sid);
+      hasNew = true;
     }
-    firstPollPro = false; // ✅ Pehla poll mukammal
+    if (hasNew) saveSeenIds();
   } catch (e) { }
 }
 
@@ -269,7 +306,6 @@ function activate(sock) {
   activeSock = sock;
   if (!pollingStarted) { 
       pollingStarted = true; 
-      // Polling start hote hi pehle check karega (purane messages skip honge)
       setTimeout(pollTick, 3000); 
       setInterval(pollTick, CONFIG.SMS_POLL_INTERVAL_MS); 
   }
@@ -333,9 +369,11 @@ async function handleStateInput(sock, selfJid, text, opts = {}) {
     if (!nums.length) return reply('⚠️ Koi valid number nahi mila (8-15 digits).');
     
     await deleteOldLists(sock, s, pid); 
-    const before = s.panels[pid].numbers.length; 
-    s.panels[pid].numbers = [...new Set([...s.panels[pid].numbers, ...nums])]; 
-    const added = s.panels[pid].numbers.length - before; 
+    
+    // ✅ FIX: Purane numbers clear karke sirf naye numbers save karo
+    s.panels[pid].numbers = [...new Set(nums)]; 
+    const added = s.panels[pid].numbers.length; 
+    
     s.step = 'idle'; s.temp_panel = null; saveStore();
     
     const listText = `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name}\n🌍 *Country*: ${s.panels[pid].country}\n\n📞 *Numbers* (${s.panels[pid].numbers.length}):\n` + s.panels[pid].numbers.map((n, i) => `${i + 1}. ${n}`).join('\n');
@@ -389,12 +427,25 @@ function getSession(selfJid) {
   if (!s.panels.global) s.panels.global = { numbers: [], posted: [] };
   if (!s.panels.pro) s.panels.pro = { numbers: [], posted: [] };
 
-  if (!s.otpChannels || s.otpChannels.length === 0) { const cloud = settings.get('otp_channels'); if (cloud) try { s.otpChannels = JSON.parse(cloud); } catch(e){} }
-  if (!s.numbersChannels || s.numbersChannels.length === 0) { const cloud = settings.get('numbers_channels'); if (cloud) try { s.numbersChannels = JSON.parse(cloud); } catch(e){} }
-  if (settings.get('otp_panels')) { try { const cloudP = JSON.parse(settings.get('otp_panels')); s.panels = { ...s.panels, ...cloudP }; } catch(e){} }
+  // ✅ CLOUD RESTORE: Agar local empty hai, toh Cloud backup se laao
+  const cloudCfg = settings.get('otp_cfg_' + selfJid);
+  if (cloudCfg) {
+      try {
+          const cfg = JSON.parse(cloudCfg);
+          if ((!s.otpChannels || s.otpChannels.length === 0) && cfg.otpChannels) s.otpChannels = cfg.otpChannels;
+          if ((!s.numbersChannels || s.numbersChannels.length === 0) && cfg.numbersChannels) s.numbersChannels = cfg.numbersChannels;
+          if (cfg.panels) {
+              if (!s.panels.global.name && cfg.panels.global) s.panels.global = cfg.panels.global;
+              if (!s.panels.pro.name && cfg.panels.pro) s.panels.pro = cfg.panels.pro;
+          }
+      } catch(e){}
+  }
 
-  if (!s.otpChannels) s.otpChannels = []; if (!s.numbersChannels) s.numbersChannels = [];
-  store[selfJid] = s; return s;
+  if (!s.otpChannels) s.otpChannels = []; 
+  if (!s.numbersChannels) s.numbersChannels = [];
+  
+  store[selfJid] = s; 
+  return s;
 }
 
 function buildList(s, pid) { return `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name || '—'}\n🌍 *Country*: ${s.panels[pid].country || '—'}\n\n📞 *Numbers* (${s.panels[pid].numbers.length}):\n` + (s.panels[pid].numbers.map((n, i) => `${i + 1}. ${n}`).join('\n') || '_none_'); }
@@ -410,23 +461,13 @@ function makeCmd(name, aliases = []) {
       switch (name) {
         case 'setkeyglobal': {
           if (!rest) return reply(ctx, '📝 Use: *.setkeyglobal <key>*');
-          settings.set('otp_key_global', rest); settings.save();
-          
-          // ✅ Jab nayi key dalein, toh first poll reset karein taake purane messages flood na karein
-          firstPollGlobal = true; 
-          seenSmsIds.clear();
-          activate(ctx.sock);
+          settings.set('otp_key_global', rest); settings.save(); activate(ctx.sock);
           await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
           return ctx.sock.sendMessage(ctx.jid, { text: '✅ *Global1Tel Key* saved.\n\n🔒 _Key deleted._' });
         }
         case 'setkeypro': {
           if (!rest) return reply(ctx, '📝 Use: *.setkeypro <key>*');
-          settings.set('otp_key_pro', rest); settings.save();
-          
-          // ✅ Jab nayi key dalein, toh first poll reset karein taake purane messages flood na karein
-          firstPollPro = true; 
-          seenSmsIds.clear();
-          activate(ctx.sock);
+          settings.set('otp_key_pro', rest); settings.save(); activate(ctx.sock);
           await autoDelete(ctx.sock, ctx.msg.key, ctx.jid);
           return ctx.sock.sendMessage(ctx.jid, { text: '✅ *SMSPro Key* saved.\n\n🔒 _Key deleted._' });
         }
