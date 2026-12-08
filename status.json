@@ -47,15 +47,11 @@
     },
     {
       "number": "********0890",
-      "state": "pairing",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "20:59:56 ********2563: connection close 403 Connection Failure",
-    "21:00:29 ********2563: connection close 403 Connection Failure",
-    "21:01:01 ********2563: connection close 403 Connection Failure",
-    "21:01:32 ********2563: connection close 403 Connection Failure",
     "21:02:04 ********2563: connection close 403 Connection Failure",
     "21:02:37 ********2563: connection close 403 Connection Failure",
     "21:03:08 ********2563: connection close 403 Connection Failure",
@@ -71,14 +67,23 @@
     "21:07:09 ********2563: connection close 403 Connection Failure",
     "21:07:11 ********9425: CONNECTED ✅",
     "21:07:41 ********2563: connection close 403 Connection Failure",
-    "21:07:46 ********0890: code bana"
+    "21:07:46 ********0890: code bana",
+    "21:08:06 ********0890: LINKING (phone ne code accept kiya)",
+    "21:08:10 ********0890: connection close 515 Stream Errored (restart required)",
+    "21:08:13 ********2563: connection close 403 Connection Failure",
+    "21:08:14 ********0890: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "********0890",
-    "state": "pairing",
+    "state": "connected",
     "frames": [
       "21:07:41 iq:set <pair-device>",
-      "21:07:41 iq:result <link_code_companion_reg[companion_hello]>"
+      "21:07:41 iq:result <link_code_companion_reg[companion_hello]>",
+      "21:08:06 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "21:08:06 iq:result",
+      "21:08:09 iq:set <pair-success>",
+      "21:08:10 stream:error: code=515",
+      "21:08:10 xmlstreamend:"
     ]
   },
   "mem": {
@@ -99,6 +104,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-08T21:07:50.634Z",
-  "uptime_s": 11456
+  "updated_at": "2026-12-08T21:08:18.904Z",
+  "uptime_s": 11484
 }
