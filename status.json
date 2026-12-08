@@ -52,7 +52,6 @@
     }
   ],
   "guest_log": [
-    "20:59:21 ********2563: connection close 403 Connection Failure",
     "20:59:56 ********2563: connection close 403 Connection Failure",
     "21:00:29 ********2563: connection close 403 Connection Failure",
     "21:01:01 ********2563: connection close 403 Connection Failure",
@@ -71,7 +70,8 @@
     "21:07:07 ********9425: connection close 515 Stream Errored (restart required)",
     "21:07:09 ********2563: connection close 403 Connection Failure",
     "21:07:11 ********9425: CONNECTED ✅",
-    "21:07:41 ********2563: connection close 403 Connection Failure"
+    "21:07:41 ********2563: connection close 403 Connection Failure",
+    "21:07:46 ********0890: code bana"
   ],
   "guest_frames": {
     "number": "********0890",
@@ -99,6 +99,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-08T21:07:45.767Z",
-  "uptime_s": 11451
+  "updated_at": "2026-12-08T21:07:50.634Z",
+  "uptime_s": 11456
 }
