@@ -51,16 +51,6 @@
     }
   ],
   "guest_log": [
-    "14:42:04 ********2563: connection close 403 Connection Failure",
-    "14:42:36 ********2563: connection close 403 Connection Failure",
-    "14:43:07 ********2563: connection close 403 Connection Failure",
-    "14:43:41 ********2563: connection close 403 Connection Failure",
-    "14:44:15 ********2563: connection close 403 Connection Failure",
-    "14:44:46 ********2563: connection close 403 Connection Failure",
-    "14:45:19 ********2563: connection close 403 Connection Failure",
-    "14:45:54 ********2563: connection close 403 Connection Failure",
-    "14:46:24 ********2563: connection close 403 Connection Failure",
-    "14:46:59 ********2563: connection close 403 Connection Failure",
     "14:47:34 ********2563: connection close 403 Connection Failure",
     "14:48:05 ********2563: connection close 403 Connection Failure",
     "14:48:39 ********2563: connection close 403 Connection Failure",
@@ -70,7 +60,17 @@
     "14:50:53 ********2563: connection close 403 Connection Failure",
     "14:51:28 ********2563: connection close 403 Connection Failure",
     "14:51:59 ********2563: connection close 403 Connection Failure",
-    "14:52:30 ********2563: connection close 403 Connection Failure"
+    "14:52:30 ********2563: connection close 403 Connection Failure",
+    "14:52:52 ********4254: connection close 500 Stream Errored (ack)",
+    "14:52:52 ********1254: connection close 500 Stream Errored (ack)",
+    "14:52:54 ********6325: connection close 500 Stream Errored (ack)",
+    "14:52:55 ********4254: CONNECTED ✅",
+    "14:52:55 ********1254: CONNECTED ✅",
+    "14:52:56 ********7157: connection close 500 Stream Errored (ack)",
+    "14:52:56 ********6325: CONNECTED ✅",
+    "14:52:58 ********1254: status ***********3247: seen ✅, react 🅰️ ✅",
+    "14:53:00 ********7157: CONNECTED ✅",
+    "14:53:04 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-08T09:52:57.322Z",
@@ -92,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-08T14:52:39.580Z",
-  "uptime_s": 18008
+  "updated_at": "2026-12-08T14:53:08.304Z",
+  "uptime_s": 18037
 }
