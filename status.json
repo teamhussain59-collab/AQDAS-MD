@@ -42,17 +42,6 @@
     }
   ],
   "guest_log": [
-    "18:36:04 ********2563: connection close 403 Connection Failure",
-    "18:36:37 ********2563: connection close 403 Connection Failure",
-    "18:37:11 ********2563: connection close 403 Connection Failure",
-    "18:37:45 ********2563: connection close 403 Connection Failure",
-    "18:38:17 ********2563: connection close 403 Connection Failure",
-    "18:38:48 ********2563: connection close 403 Connection Failure",
-    "18:39:23 ********2563: connection close 403 Connection Failure",
-    "18:39:55 ********2563: connection close 403 Connection Failure",
-    "18:40:25 ********2563: connection close 403 Connection Failure",
-    "18:40:59 ********2563: connection close 403 Connection Failure",
-    "18:41:31 ********2563: connection close 403 Connection Failure",
     "18:42:04 ********2563: connection close 403 Connection Failure",
     "18:42:35 ********2563: connection close 403 Connection Failure",
     "18:43:10 ********2563: connection close 403 Connection Failure",
@@ -61,7 +50,18 @@
     "18:44:46 ********2563: connection close 403 Connection Failure",
     "18:45:21 ********2563: connection close 403 Connection Failure",
     "18:45:55 ********2563: connection close 403 Connection Failure",
-    "18:46:26 ********2563: connection close 403 Connection Failure"
+    "18:46:26 ********2563: connection close 403 Connection Failure",
+    "18:46:59 ********2563: connection close 403 Connection Failure",
+    "18:47:01 ********6325: connection close 500 Stream Errored (ack)",
+    "18:47:01 ********2634: connection close 500 Stream Errored (ack)",
+    "18:47:01 ********4254: connection close 500 Stream Errored (ack)",
+    "18:47:02 ********1254: connection close 500 Stream Errored (ack)",
+    "18:47:02 ********7157: connection close 500 Stream Errored (ack)",
+    "18:47:04 ********4254: CONNECTED ✅",
+    "18:47:04 ********2634: CONNECTED ✅",
+    "18:47:05 ********6325: CONNECTED ✅",
+    "18:47:05 ********1254: CONNECTED ✅",
+    "18:47:05 ********7157: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -82,6 +82,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-08T18:47:01.149Z",
-  "uptime_s": 3006
+  "updated_at": "2026-12-08T18:47:09.958Z",
+  "uptime_s": 3015
 }
