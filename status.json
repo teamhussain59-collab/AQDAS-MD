@@ -9,6 +9,52 @@
   "commands": 595,
   "panel_url": "https://murphy-leonard-herbs-somerset.trycloudflare.com",
   "panel_at": "2026-12-08T17:57:02.923Z",
-  "updated_at": "2026-12-08T17:57:03.900Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "17:57:01 ********6325: LINKING (phone ne code accept kiya)",
+    "17:57:01 ********6325: CONNECTED ✅",
+    "17:57:01 ********2634: LINKING (phone ne code accept kiya)",
+    "17:57:01 ********7157: LINKING (phone ne code accept kiya)",
+    "17:57:01 ********1254: LINKING (phone ne code accept kiya)",
+    "17:57:01 ********4254: LINKING (phone ne code accept kiya)",
+    "17:57:02 ********7157: CONNECTED ✅",
+    "17:57:02 ********2634: CONNECTED ✅",
+    "17:57:02 ********1254: CONNECTED ✅",
+    "17:57:02 ********4254: CONNECTED ✅",
+    "17:57:03 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-08T17:57:07.189Z",
+  "uptime_s": 12
 }
