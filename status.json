@@ -9,6 +9,66 @@
   "commands": 595,
   "panel_url": "https://quizzes-provisions-camcorders-voting.trycloudflare.com",
   "panel_at": "2026-12-08T15:43:08.883Z",
-  "updated_at": "2026-12-08T15:43:09.071Z",
-  "uptime_s": 10
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "15:43:08 ********4254: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********7170: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********4254: CONNECTED ✅",
+    "15:43:08 *********1795: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********7157: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********2634: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********1254: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********6325: LINKING (phone ne code accept kiya)",
+    "15:43:08 ********7170: CONNECTED ✅",
+    "15:43:09 *********1795: CONNECTED ✅",
+    "15:43:09 ********7157: CONNECTED ✅",
+    "15:43:09 ********2634: CONNECTED ✅",
+    "15:43:09 ********1254: CONNECTED ✅",
+    "15:43:09 ********6325: CONNECTED ✅",
+    "15:43:12 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-08T15:43:16.568Z",
+  "uptime_s": 17
 }
