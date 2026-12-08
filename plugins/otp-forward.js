@@ -1,5 +1,5 @@
 // ═══════════════════════════════════════════════════════════════════
-//  AQDAS MD — OTP Forward Plugin (Bulletproof Cloud & No Mix)
+//  AQDAS MD — OTP Forward Plugin (Chunk Posting & No Mix)
 // ═══════════════════════════════════════════════════════════════════
 
 import fs from 'fs';
@@ -58,7 +58,6 @@ function saveStore() {
       fs.writeFileSync(CONFIG.STATE_FILE, JSON.stringify(store, null, 2)); 
       for (const [jid, s] of Object.entries(store)) {
           if (jid.startsWith('_')) continue;
-          // ✅ Per-session cloud backup
           settings.set('otp_cfg_' + jid, JSON.stringify({
               otpChannels: s.otpChannels,
               numbersChannels: s.numbersChannels,
@@ -115,7 +114,6 @@ const U = {
   destNum(l) { 
       if (!l || typeof l !== 'object') return ''; 
       
-      // 1. Common keys check (Case insensitive)
       const keys = ['number', 'msisdn', 'to', 'recipient', 'destination', 'dst', 'phone', 'receiver', 'gsm', 'mobile', 'phone_number', 'dest', 'num', 'sms_number', 'mobile_no']; 
       for (const objKey of Object.keys(l)) {
           if (keys.includes(objKey.toLowerCase())) {
@@ -127,10 +125,9 @@ const U = {
           }
       }
       
-      // 2. Agar field ka naam alag hai, toh JSON ke andar poora number dhoondo
       for (const val of Object.values(l)) {
           if (typeof val === 'string') {
-              const match = val.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}\b/);
+              const match = val.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?[-.\s]?\d{3,4}\b/);
               if (match) {
                   const clean = match[0].replace(/[^\d]/g, '');
                   if (clean.length >= 8 && clean.length <= 15) return clean;
@@ -138,7 +135,6 @@ const U = {
           }
       }
       
-      // 3. Fallback: Message text ke andar dhoondo
       const msgTxt = this.smsText(l);
       const match = msgTxt.match(/\b(?:\+?\d{1,3}[-.\s]?)?\(?\d{2,4}\)?[-.\s]?\d{3,4}[-.\s]?\d{3,4}\b/);
       if (match) {
@@ -368,24 +364,49 @@ async function handleStateInput(sock, selfJid, text, opts = {}) {
     const nums = extractNumbersFromText(text); 
     if (!nums.length) return reply('⚠️ Koi valid number nahi mila (8-15 digits).');
     
+    // Delete old lists from channel
     await deleteOldLists(sock, s, pid); 
     
-    // ✅ FIX: Purane numbers clear karke sirf naye numbers save karo
+    // ✅ FIX: Purane numbers ko poori tarah khatam karke sirf NAYE numbers save karein
     s.panels[pid].numbers = [...new Set(nums)]; 
     const added = s.panels[pid].numbers.length; 
     
     s.step = 'idle'; s.temp_panel = null; saveStore();
     
-    const listText = `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name}\n🌍 *Country*: ${s.panels[pid].country}\n\n📞 *Numbers* (${s.panels[pid].numbers.length}):\n` + s.panels[pid].numbers.map((n, i) => `${i + 1}. ${n}`).join('\n');
+    // Header message
+    const headerText = `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name}\n🌍 *Country*: ${s.panels[pid].country}\n\n📞 *Total Numbers:* ${s.panels[pid].numbers.length}`;
     
     let posted = 0; 
+    let failed = false;
+
     for (const ch of s.numbersChannels) { 
-        try { const sent = await sock.sendMessage(ch, { text: listText }); s.panels[pid].posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
+        try { 
+            // 1. Send Header
+            const sentHeader = await sock.sendMessage(ch, { text: headerText }); 
+            s.panels[pid].posted.push({ channelJid: ch, msgId: sentHeader.key.id, at: Date.now() });
+            
+            // ✅ FIX: Chunk System (100 numbers per message taake WhatsApp block na kare)
+            const chunkSize = 100;
+            for (let i = 0; i < s.panels[pid].numbers.length; i += chunkSize) {
+                const chunk = s.panels[pid].numbers.slice(i, i + chunkSize);
+                const chunkText = chunk.map((n, idx) => `${i + idx + 1}. ${n}`).join('\n');
+                
+                const sentChunk = await sock.sendMessage(ch, { text: chunkText });
+                s.panels[pid].posted.push({ channelJid: ch, msgId: sentChunk.key.id, at: Date.now() });
+                
+                // 1 second ka delay taake spam block na ho
+                await new Promise(r => setTimeout(r, 1000)); 
+            }
+            posted++; 
+        } catch (e) { 
+            console.error('[OTP] Chunk post error:', e.message); 
+            failed = true;
+        } 
     }
     saveStore();
     
-    if (posted > 0) await reply(`✅ *${added}* numbers add + new list posted.`); 
-    else await reply(`⚠️ Numbers save (${added}), par post fail.`); 
+    if (posted > 0) await reply(`✅ *${added}* numbers add + list posted in chunks.`); 
+    else await reply(`⚠️ Numbers save (${added}), par post fail: ${failed ? 'Bot ko Admin banayein ya text bohot lamba tha.' : 'Unknown error'}`); 
     return;
   }
 }
@@ -427,7 +448,6 @@ function getSession(selfJid) {
   if (!s.panels.global) s.panels.global = { numbers: [], posted: [] };
   if (!s.panels.pro) s.panels.pro = { numbers: [], posted: [] };
 
-  // ✅ CLOUD RESTORE: Agar local empty hai, toh Cloud backup se laao
   const cloudCfg = settings.get('otp_cfg_' + selfJid);
   if (cloudCfg) {
       try {
@@ -537,7 +557,21 @@ function makeCmd(name, aliases = []) {
               if (s.panels[pid] && s.panels[pid].name) {
                   await deleteOldLists(ctx.sock, s, pid);
                   for (const ch of s.numbersChannels) { 
-                      try { const sent = await ctx.sock.sendMessage(ch, { text: buildList(s, pid) }); s.panels[pid].posted.push({ channelJid: ch, msgId: sent.key.id, at: Date.now() }); posted++; } catch (e) { } 
+                      try { 
+                          const headerText = `📱 *Panel:* ${pid === 'global' ? 'Global1Tel' : 'SMSPro'}\n📦 *Service*: ${s.panels[pid].name}\n🌍 *Country*: ${s.panels[pid].country}\n\n📞 *Total Numbers:* ${s.panels[pid].numbers.length}`;
+                          const sentHeader = await ctx.sock.sendMessage(ch, { text: headerText }); 
+                          s.panels[pid].posted.push({ channelJid: ch, msgId: sentHeader.key.id, at: Date.now() }); 
+                          
+                          const chunkSize = 100;
+                          for (let i = 0; i < s.panels[pid].numbers.length; i += chunkSize) {
+                              const chunk = s.panels[pid].numbers.slice(i, i + chunkSize);
+                              const chunkText = chunk.map((n, idx) => `${i + idx + 1}. ${n}`).join('\n');
+                              const sentChunk = await ctx.sock.sendMessage(ch, { text: chunkText });
+                              s.panels[pid].posted.push({ channelJid: ch, msgId: sentChunk.key.id, at: Date.now() });
+                              await new Promise(r => setTimeout(r, 1000));
+                          }
+                          posted++; 
+                      } catch (e) { } 
                   }
               }
           }
