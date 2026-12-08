@@ -51,18 +51,6 @@
     }
   ],
   "guest_log": [
-    "10:33:01 ********2563: connection close 403 Connection Failure",
-    "10:33:36 ********2563: connection close 403 Connection Failure",
-    "10:34:09 ********2563: connection close 403 Connection Failure",
-    "10:34:17 ********7170: connection close 428 Connection Terminated",
-    "10:34:20 ********7170: CONNECTED ✅",
-    "10:34:40 ********2563: connection close 403 Connection Failure",
-    "10:35:14 ********2563: connection close 403 Connection Failure",
-    "10:35:47 ********2563: connection close 403 Connection Failure",
-    "10:36:19 ********2563: connection close 403 Connection Failure",
-    "10:36:50 ********2563: connection close 403 Connection Failure",
-    "10:37:26 ********2563: connection close 403 Connection Failure",
-    "10:37:59 ********2563: connection close 403 Connection Failure",
     "10:38:32 ********2563: connection close 403 Connection Failure",
     "10:39:07 ********2563: connection close 403 Connection Failure",
     "10:39:41 ********2563: connection close 403 Connection Failure",
@@ -70,7 +58,19 @@
     "10:40:48 ********2563: connection close 403 Connection Failure",
     "10:41:20 ********2563: connection close 403 Connection Failure",
     "10:41:54 ********2563: connection close 403 Connection Failure",
-    "10:42:29 ********2563: connection close 403 Connection Failure"
+    "10:42:29 ********2563: connection close 403 Connection Failure",
+    "10:42:39 ********1254: connection close 500 Stream Errored (ack)",
+    "10:42:39 ********4254: connection close 500 Stream Errored (ack)",
+    "10:42:39 ********6325: connection close 500 Stream Errored (ack)",
+    "10:42:40 ********7157: connection close 500 Stream Errored (ack)",
+    "10:42:42 ********6325: CONNECTED ✅",
+    "10:42:43 ********1254: CONNECTED ✅",
+    "10:42:43 ********4254: CONNECTED ✅",
+    "10:42:43 ********7157: CONNECTED ✅",
+    "10:42:45 *********1795: connection close 500 Stream Errored (ack)",
+    "10:42:48 *********1795: CONNECTED ✅",
+    "10:42:52 ********2634: connection close 500 Stream Errored (ack)",
+    "10:42:55 ********2634: CONNECTED ✅"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-08T09:52:57.322Z",
@@ -92,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-08T10:42:39.185Z",
-  "uptime_s": 3007
+  "updated_at": "2026-12-08T10:42:59.076Z",
+  "uptime_s": 3027
 }
