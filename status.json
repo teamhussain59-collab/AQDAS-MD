@@ -9,6 +9,66 @@
   "commands": 593,
   "panel_url": "https://statutes-debate-fda-properly.trycloudflare.com",
   "panel_at": "2026-12-08T06:26:52.026Z",
-  "updated_at": "2026-12-08T06:26:52.872Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********1795",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7170",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "06:26:52 ********4254: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********4254: CONNECTED ✅",
+    "06:26:52 *********1795: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********2634: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********7157: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********2634: CONNECTED ✅",
+    "06:26:52 *********1795: CONNECTED ✅",
+    "06:26:52 ********7170: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********1254: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********7157: CONNECTED ✅",
+    "06:26:52 ********6325: LINKING (phone ne code accept kiya)",
+    "06:26:52 ********7170: CONNECTED ✅",
+    "06:26:53 ********1254: CONNECTED ✅",
+    "06:26:53 ********6325: CONNECTED ✅",
+    "06:26:53 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-08T06:26:57.951Z",
+  "uptime_s": 14
 }
