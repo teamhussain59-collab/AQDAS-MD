@@ -9,6 +9,59 @@
   "commands": 595,
   "panel_url": "https://sierra-statewide-neural-reuters.trycloudflare.com",
   "panel_at": "2026-12-09T14:51:40.088Z",
-  "updated_at": "2026-12-09T14:51:40.580Z",
-  "uptime_s": 10
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "14:51:38 ********0890: LINKING (phone ne code accept kiya)",
+    "14:51:38 ********6325: LINKING (phone ne code accept kiya)",
+    "14:51:38 ********1254: LINKING (phone ne code accept kiya)",
+    "14:51:38 ********0890: CONNECTED ✅",
+    "14:51:38 ********7157: LINKING (phone ne code accept kiya)",
+    "14:51:38 ********6325: CONNECTED ✅",
+    "14:51:38 ********9425: LINKING (phone ne code accept kiya)",
+    "14:51:38 ********1254: CONNECTED ✅",
+    "14:51:39 ********2634: LINKING (phone ne code accept kiya)",
+    "14:51:39 ********9425: CONNECTED ✅",
+    "14:51:39 ********7157: CONNECTED ✅",
+    "14:51:39 ********2634: CONNECTED ✅",
+    "14:51:42 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-09T14:51:46.339Z",
+  "uptime_s": 15
 }
