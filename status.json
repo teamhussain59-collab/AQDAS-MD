@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "48189966084",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://commonwealth-automated-calculate-subjective.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-08T23:47:28.551Z",
   "linked": [
     {
@@ -92,6 +95,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-09T03:09:35.880Z",
-  "uptime_s": 12134
+  "updated_at": "2026-12-09T03:09:53.137Z",
+  "uptime_s": 12152
 }
