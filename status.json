@@ -8,6 +8,67 @@
   "slots_max": "unlimited",
   "commands": 595,
   "panel_url": null,
-  "updated_at": "2026-12-09T03:10:33.803Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "03:10:32 ********2563: connection close 403 Connection Failure",
+    "03:10:32 ********0890: LINKING (phone ne code accept kiya)",
+    "03:10:32 ********4254: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********1254: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********4254: CONNECTED ✅",
+    "03:10:33 ********0890: CONNECTED ✅",
+    "03:10:33 ********9425: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********1254: CONNECTED ✅",
+    "03:10:33 ********6325: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********7157: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********2634: LINKING (phone ne code accept kiya)",
+    "03:10:33 ********9425: CONNECTED ✅",
+    "03:10:34 ********6325: CONNECTED ✅",
+    "03:10:34 ********2634: CONNECTED ✅",
+    "03:10:34 ********7157: CONNECTED ✅",
+    "03:10:37 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-09T03:10:41.124Z",
+  "uptime_s": 14
 }
