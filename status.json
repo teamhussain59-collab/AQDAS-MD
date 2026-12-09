@@ -1,100 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "48189966084",
+  "run_id": "48218748170",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-08T23:47:28.551Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********2634",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********6325",
-      "state": "connected",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********2563",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********1254",
-      "state": "connected",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********7157",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********4254",
-      "state": "connected",
-      "autostatus": "view+react"
-    }
-  ],
-  "guest_log": [
-    "03:03:27 ********2563: connection close 403 Connection Failure",
-    "03:04:02 ********2563: connection close 403 Connection Failure",
-    "03:04:37 ********2563: connection close 403 Connection Failure",
-    "03:05:09 ********2563: connection close 403 Connection Failure",
-    "03:05:44 ********2563: connection close 403 Connection Failure",
-    "03:06:19 ********2563: connection close 403 Connection Failure",
-    "03:06:51 ********2563: connection close 403 Connection Failure",
-    "03:07:22 ********2563: connection close 403 Connection Failure",
-    "03:07:36 ********4254: connection close 500 Stream Errored (ack)",
-    "03:07:39 ********1254: connection close 500 Stream Errored (ack)",
-    "03:07:39 ********4254: CONNECTED ✅",
-    "03:07:43 ********1254: CONNECTED ✅",
-    "03:07:56 ********2563: connection close 403 Connection Failure",
-    "03:08:28 ********2563: connection close 403 Connection Failure",
-    "03:08:30 ********6325: connection close 500 Stream Errored (ack)",
-    "03:08:30 ********2634: connection close 500 Stream Errored (ack)",
-    "03:08:34 ********6325: CONNECTED ✅",
-    "03:08:34 ********2634: CONNECTED ✅",
-    "03:09:00 ********2563: connection close 403 Connection Failure",
-    "03:09:31 ********2563: connection close 403 Connection Failure"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 8,
-    "free_mb": 14899,
-    "total_mb": 15983,
-    "rss_mb": 166,
-    "heap_mb": 48,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 347
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-09T03:09:53.137Z",
-  "uptime_s": 12152
+  "updated_at": "2026-12-09T03:10:32.000Z",
+  "uptime_s": 5
 }
