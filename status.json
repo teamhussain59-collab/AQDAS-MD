@@ -9,6 +9,66 @@
   "commands": 595,
   "panel_url": "https://game-worked-eden-argue.trycloudflare.com",
   "panel_at": "2026-12-09T09:01:08.221Z",
-  "updated_at": "2026-12-09T09:01:08.221Z",
-  "uptime_s": 10
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********4254",
+      "state": "connected",
+      "autostatus": "view+react"
+    }
+  ],
+  "guest_log": [
+    "09:01:05 ********2634: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********4254: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********2634: CONNECTED ✅",
+    "09:01:05 ********0890: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********7157: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********1254: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********6325: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********9425: LINKING (phone ne code accept kiya)",
+    "09:01:05 ********4254: CONNECTED ✅",
+    "09:01:05 ********2563: connection close 403 Connection Failure",
+    "09:01:05 ********1254: CONNECTED ✅",
+    "09:01:05 ********0890: CONNECTED ✅",
+    "09:01:05 ********7157: CONNECTED ✅",
+    "09:01:06 ********6325: CONNECTED ✅",
+    "09:01:06 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-09T09:01:10.142Z",
+  "uptime_s": 12
 }
