@@ -9,6 +9,60 @@
   "commands": 595,
   "panel_url": "https://board-knew-ringtones-oriented.trycloudflare.com",
   "panel_at": "2026-12-10T01:36:54.766Z",
-  "updated_at": "2026-12-10T01:36:54.885Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********1254",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "01:36:52 ********7157: LINKING (phone ne code accept kiya)",
+    "01:36:52 ********7157: CONNECTED ✅",
+    "01:36:52 ********6325: LINKING (phone ne code accept kiya)",
+    "01:36:52 ********9425: LINKING (phone ne code accept kiya)",
+    "01:36:53 ********0890: LINKING (phone ne code accept kiya)",
+    "01:36:53 ********1254: LINKING (phone ne code accept kiya)",
+    "01:36:53 ********6325: CONNECTED ✅",
+    "01:36:53 ********9425: CONNECTED ✅",
+    "01:36:53 ********2634: LINKING (phone ne code accept kiya)",
+    "01:36:53 ********0890: CONNECTED ✅",
+    "01:36:53 ********1254: CONNECTED ✅",
+    "01:36:53 ********2634: CONNECTED ✅",
+    "01:36:54 ********2563: connection close 403 Connection Failure",
+    "01:36:58 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-10T01:37:02.259Z",
+  "uptime_s": 15
 }
