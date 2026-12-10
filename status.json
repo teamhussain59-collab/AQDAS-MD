@@ -4,84 +4,8 @@
   "code_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "48612493246",
+  "run_id": "48677326379",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": "https://trailers-grass-grove-sms.trycloudflare.com",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********2634",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********6325",
-      "state": "connected",
-      "autostatus": "view+react"
-    },
-    {
-      "number": "********2563",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "********7157",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "23:49:37 ********2563: connection close 403 Connection Failure",
-    "23:50:09 ********2563: connection close 403 Connection Failure",
-    "23:50:40 ********2563: connection close 403 Connection Failure",
-    "23:51:16 ********2563: connection close 403 Connection Failure",
-    "23:51:50 ********2563: connection close 403 Connection Failure",
-    "23:52:21 ********2563: connection close 403 Connection Failure",
-    "23:52:53 ********2563: connection close 403 Connection Failure",
-    "23:53:26 ********2563: connection close 403 Connection Failure",
-    "23:53:36 ********6325: connection close 500 Stream Errored (ack)",
-    "23:53:39 ********6325: CONNECTED ✅",
-    "23:53:59 ********2563: connection close 403 Connection Failure",
-    "23:54:11 ********0890: connection close 428 Connection Terminated",
-    "23:54:14 ********0890: CONNECTED ✅",
-    "23:54:33 ********2563: connection close 403 Connection Failure",
-    "23:55:08 ********2563: connection close 403 Connection Failure",
-    "23:55:43 ********2563: connection close 403 Connection Failure",
-    "23:56:18 ********2563: connection close 403 Connection Failure",
-    "23:56:50 ********2563: connection close 403 Connection Failure",
-    "23:57:21 ********2563: connection close 403 Connection Failure",
-    "23:57:53 ********2563: connection close 403 Connection Failure"
-  ],
-  "guest_frames": null,
-  "panel_at": "2026-12-10T18:08:51.394Z",
-  "mem": {
-    "sessions": 6,
-    "free_mb": 14797,
-    "total_mb": 15983,
-    "rss_mb": 250,
-    "heap_mb": 88,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 17,
-    "room_for": 336
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-10T23:58:17.638Z",
-  "uptime_s": 21006
+  "updated_at": "2026-12-10T23:58:42.575Z",
+  "uptime_s": 4
 }
