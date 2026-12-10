@@ -41,7 +41,6 @@
     }
   ],
   "guest_log": [
-    "23:02:48 ********2634: connection close 503 Stream Errored (unknown)",
     "23:02:52 ********2634: CONNECTED ✅",
     "23:02:54 ********2563: connection close 403 Connection Failure",
     "23:03:21 ********6325: connection close 503 Stream Errored (unknown)",
@@ -60,7 +59,8 @@
     "23:08:21 ********2563: connection close 403 Connection Failure",
     "23:08:28 ********2634: connection close 503 Stream Errored (unknown)",
     "23:08:32 ********2634: CONNECTED ✅",
-    "23:08:55 ********2563: connection close 403 Connection Failure"
+    "23:08:55 ********2563: connection close 403 Connection Failure",
+    "23:09:29 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-10T18:08:51.394Z",
@@ -82,6 +82,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-10T23:08:59.967Z",
-  "uptime_s": 18048
+  "updated_at": "2026-12-10T23:09:33.209Z",
+  "uptime_s": 18082
 }
