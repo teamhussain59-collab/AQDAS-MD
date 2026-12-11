@@ -9,6 +9,67 @@
   "commands": 595,
   "panel_url": "https://manufacture-though-really-potato.trycloudflare.com",
   "panel_at": "2026-12-11T20:28:38.100Z",
-  "updated_at": "2026-12-11T20:28:38.998Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "20:28:37 ********0890: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********9425: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********6325: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********0890: CONNECTED ✅",
+    "20:28:37 *********5974: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********9425: CONNECTED ✅",
+    "20:28:37 *********4975: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********6325: CONNECTED ✅",
+    "20:28:37 ********7157: LINKING (phone ne code accept kiya)",
+    "20:28:37 ********2634: connection close 403 Connection Failure",
+    "20:28:38 *********5974: CONNECTED ✅",
+    "20:28:38 *********4975: CONNECTED ✅",
+    "20:28:38 ********7157: CONNECTED ✅",
+    "20:28:40 ********2563: connection close 403 Connection Failure",
+    "20:28:43 ********2634: connection close 403 Connection Failure",
+    "20:28:47 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-11T20:28:51.347Z",
+  "uptime_s": 21
 }
