@@ -72,7 +72,8 @@
     "state": "pairing",
     "frames": [
       "10:25:07 iq:set <pair-device>",
-      "10:25:07 iq:result <link_code_companion_reg[companion_hello]>"
+      "10:25:07 iq:result <link_code_companion_reg[companion_hello]>",
+      "10:25:37 iq:result"
     ]
   },
   "panel_at": "2026-12-11T08:47:50.096Z",
@@ -94,6 +95,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-11T10:25:29.822Z",
-  "uptime_s": 5884
+  "updated_at": "2026-12-11T10:25:41.403Z",
+  "uptime_s": 5895
 }
