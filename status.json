@@ -52,8 +52,6 @@
     }
   ],
   "guest_log": [
-    "20:28:37 ********7157: LINKING (phone ne code accept kiya)",
-    "20:28:37 ********2634: connection close 403 Connection Failure",
     "20:28:38 *********5974: CONNECTED ✅",
     "20:28:38 *********4975: CONNECTED ✅",
     "20:28:38 ********7157: CONNECTED ✅",
@@ -71,7 +69,9 @@
     "20:29:39 ********2563: connection close 403 Connection Failure",
     "20:29:44 ********2634: connection close 403 Connection Failure",
     "20:29:57 ********2563: connection close 403 Connection Failure",
-    "20:30:02 ********2634: connection close 403 Connection Failure"
+    "20:30:02 ********2634: connection close 403 Connection Failure",
+    "20:30:18 ********2563: connection close 403 Connection Failure",
+    "20:30:19 ********2634: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
@@ -92,6 +92,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-11T20:30:06.711Z",
-  "uptime_s": 96
+  "updated_at": "2026-12-11T20:30:23.973Z",
+  "uptime_s": 114
 }
