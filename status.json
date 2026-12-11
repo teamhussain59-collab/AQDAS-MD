@@ -8,6 +8,52 @@
   "slots_max": "unlimited",
   "commands": 595,
   "panel_url": null,
-  "updated_at": "2026-12-11T08:47:31.915Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********2563",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "08:47:31 ********0890: LINKING (phone ne code accept kiya)",
+    "08:47:31 ********6325: LINKING (phone ne code accept kiya)",
+    "08:47:31 ********2634: LINKING (phone ne code accept kiya)",
+    "08:47:31 ********9425: LINKING (phone ne code accept kiya)",
+    "08:47:31 ********0890: CONNECTED ✅",
+    "08:47:31 ********6325: CONNECTED ✅",
+    "08:47:31 ********7157: LINKING (phone ne code accept kiya)",
+    "08:47:31 ********9425: CONNECTED ✅",
+    "08:47:31 ********2634: CONNECTED ✅",
+    "08:47:31 ********7157: CONNECTED ✅",
+    "08:47:32 ********2563: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-11T08:47:36.859Z",
+  "uptime_s": 11
 }
