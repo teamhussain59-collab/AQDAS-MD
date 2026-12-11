@@ -46,7 +46,6 @@
     }
   ],
   "guest_log": [
-    "18:58:54 ********2563: connection close 403 Connection Failure",
     "18:58:57 ********2634: connection close 403 Connection Failure",
     "18:59:29 ********2563: connection close 403 Connection Failure",
     "18:59:31 ********2634: connection close 403 Connection Failure",
@@ -65,7 +64,8 @@
     "19:03:17 ********2563: connection close 403 Connection Failure",
     "19:03:19 ********2634: connection close 403 Connection Failure",
     "19:03:52 ********2563: connection close 403 Connection Failure",
-    "19:03:54 ********2634: connection close 403 Connection Failure"
+    "19:03:54 ********2634: connection close 403 Connection Failure",
+    "19:04:23 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-11T14:38:18.692Z",
@@ -87,6 +87,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-11T19:04:01.811Z",
-  "uptime_s": 15965
+  "updated_at": "2026-12-11T19:04:27.203Z",
+  "uptime_s": 15991
 }
