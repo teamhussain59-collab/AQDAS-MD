@@ -46,7 +46,6 @@
     }
   ],
   "guest_log": [
-    "16:35:14 ********2563: connection close 403 Connection Failure",
     "16:35:44 ********2563: connection close 408 WebSocket Error ()",
     "16:36:15 ********2563: connection close 403 Connection Failure",
     "16:36:47 ********2563: connection close 403 Connection Failure",
@@ -65,7 +64,8 @@
     "16:44:07 ********2563: connection close 403 Connection Failure",
     "16:44:38 ********2563: connection close 403 Connection Failure",
     "16:45:13 ********2563: connection close 403 Connection Failure",
-    "16:45:47 ********2563: connection close 403 Connection Failure"
+    "16:45:47 ********2563: connection close 403 Connection Failure",
+    "16:46:17 ********2563: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-11T14:38:18.692Z",
@@ -87,6 +87,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-11T16:46:01.777Z",
-  "uptime_s": 7685
+  "updated_at": "2026-12-11T16:46:21.819Z",
+  "uptime_s": 7706
 }
