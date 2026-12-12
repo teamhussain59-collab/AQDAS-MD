@@ -30,11 +30,6 @@
       "autostatus": "off"
     },
     {
-      "number": "*********5974",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
       "number": "********6325",
       "state": "connected",
       "autostatus": "view+react"
@@ -46,8 +41,6 @@
     }
   ],
   "guest_log": [
-    "07:44:30 ********2563: connection close 403 Connection Failure",
-    "07:45:01 ********2634: connection close 403 Connection Failure",
     "07:45:04 ********2563: connection close 401 Connection Failure",
     "07:45:04 ********2563: logged out",
     "07:45:36 ********2634: connection close 403 Connection Failure",
@@ -65,7 +58,9 @@
     "07:52:10 ********2634: connection close 403 Connection Failure",
     "07:52:45 ********2634: connection close 403 Connection Failure",
     "07:53:16 ********2634: connection close 403 Connection Failure",
-    "07:53:51 ********2634: connection close 403 Connection Failure"
+    "07:53:51 ********2634: connection close 403 Connection Failure",
+    "07:54:08 *********5974: connection close 401 Stream Errored (conflict)",
+    "07:54:08 *********5974: logged out"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-12T04:54:42.339Z",
@@ -87,6 +82,6 @@
     "opted_in": 1,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-12T07:54:08.745Z",
-  "uptime_s": 10806
+  "updated_at": "2026-12-12T07:54:12.740Z",
+  "uptime_s": 10810
 }
