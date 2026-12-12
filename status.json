@@ -9,6 +9,53 @@
   "commands": 595,
   "panel_url": "https://marie-computing-took-lightweight.trycloudflare.com",
   "panel_at": "2026-12-12T21:22:26.955Z",
-  "updated_at": "2026-12-12T21:22:27.541Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "21:22:25 ********6325: LINKING (phone ne code accept kiya)",
+    "21:22:25 *********4975: LINKING (phone ne code accept kiya)",
+    "21:22:25 ********9425: LINKING (phone ne code accept kiya)",
+    "21:22:25 ********6325: CONNECTED ✅",
+    "21:22:25 ********9425: CONNECTED ✅",
+    "21:22:25 ********7157: LINKING (phone ne code accept kiya)",
+    "21:22:26 ********0890: LINKING (phone ne code accept kiya)",
+    "21:22:26 *********4975: CONNECTED ✅",
+    "21:22:26 ********0890: CONNECTED ✅",
+    "21:22:26 ********7157: CONNECTED ✅",
+    "21:22:29 ********2634: connection close 403 Connection Failure",
+    "21:22:32 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-12T21:22:36.664Z",
+  "uptime_s": 16
 }
