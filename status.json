@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "48998382200",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://domestic-fonts-lang-mae.trycloudflare.com",
+  "panel_url": null,
   "linked": [
     {
       "number": "********0890",
@@ -82,6 +85,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-12T21:21:25.586Z",
-  "uptime_s": 17189
+  "updated_at": "2026-12-12T21:21:53.516Z",
+  "uptime_s": 17217
 }
