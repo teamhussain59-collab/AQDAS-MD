@@ -51,8 +51,6 @@
     }
   ],
   "guest_log": [
-    "02:19:19 ********6325: LINKING (phone ne code accept kiya)",
-    "02:19:19 *********5974: LINKING (phone ne code accept kiya)",
     "02:19:19 ********0890: CONNECTED ✅",
     "02:19:19 ********9425: CONNECTED ✅",
     "02:19:20 ********6325: CONNECTED ✅",
@@ -70,7 +68,9 @@
     "02:20:02 ********2563: connection close 403 Connection Failure",
     "02:20:06 ********2634: connection close 403 Connection Failure",
     "02:20:15 ********2563: connection close 403 Connection Failure",
-    "02:20:18 ********2634: connection close 403 Connection Failure"
+    "02:20:18 ********2634: connection close 403 Connection Failure",
+    "02:20:29 ********2563: connection close 403 Connection Failure",
+    "02:20:33 ********2634: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "panel_at": "2026-12-12T02:19:36.857Z",
@@ -84,6 +84,6 @@
     "per_session_mb": 15,
     "room_for": 173
   },
-  "updated_at": "2026-12-12T02:20:22.786Z",
-  "uptime_s": 70
+  "updated_at": "2026-12-12T02:20:37.044Z",
+  "uptime_s": 84
 }
