@@ -8,6 +8,53 @@
   "slots_max": "unlimited",
   "panel_url": null,
   "commands": 595,
-  "updated_at": "2026-12-13T10:59:15.421Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********6325",
+      "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "10:59:14 ********9425: LINKING (phone ne code accept kiya)",
+    "10:59:14 ********9425: CONNECTED ✅",
+    "10:59:14 ********7157: LINKING (phone ne code accept kiya)",
+    "10:59:14 ********0890: LINKING (phone ne code accept kiya)",
+    "10:59:14 *********4975: LINKING (phone ne code accept kiya)",
+    "10:59:14 ********0890: CONNECTED ✅",
+    "10:59:14 ********6325: LINKING (phone ne code accept kiya)",
+    "10:59:14 ********7157: CONNECTED ✅",
+    "10:59:14 ********2634: connection close 403 Connection Failure",
+    "10:59:15 *********4975: CONNECTED ✅",
+    "10:59:15 ********6325: CONNECTED ✅",
+    "10:59:19 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-13T10:59:23.229Z",
+  "uptime_s": 14
 }
