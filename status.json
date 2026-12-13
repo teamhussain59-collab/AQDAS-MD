@@ -9,6 +9,45 @@
   "commands": 595,
   "panel_url": "https://newport-arrested-consciousness-detect.trycloudflare.com",
   "panel_at": "2026-12-13T22:40:07.976Z",
-  "updated_at": "2026-12-13T22:40:07.976Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "22:40:04 *********4975: LINKING (phone ne code accept kiya)",
+    "22:40:04 ********7157: LINKING (phone ne code accept kiya)",
+    "22:40:04 *********4975: CONNECTED ✅",
+    "22:40:04 ********0890: LINKING (phone ne code accept kiya)",
+    "22:40:04 ********7157: CONNECTED ✅",
+    "22:40:04 ********0890: CONNECTED ✅",
+    "22:40:04 ********9425: LINKING (phone ne code accept kiya)",
+    "22:40:05 ********9425: CONNECTED ✅",
+    "22:40:05 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-13T22:40:09.943Z",
+  "uptime_s": 11
 }
