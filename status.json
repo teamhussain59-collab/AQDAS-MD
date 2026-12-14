@@ -41,7 +41,6 @@
     }
   ],
   "guest_log": [
-    "12:49:03 ********0890: connection close 500 Stream Errored (ack)",
     "12:49:05 ********0890: CONNECTED ✅",
     "12:49:29 ********2634: connection close 403 Connection Failure",
     "12:50:00 ********2634: connection close 403 Connection Failure",
@@ -60,7 +59,8 @@
     "12:57:04 ********2634: connection close 403 Connection Failure",
     "12:57:35 ********2634: connection close 403 Connection Failure",
     "12:58:06 ********2634: connection close 403 Connection Failure",
-    "12:58:37 ********2634: connection close 403 Connection Failure"
+    "12:58:37 ********2634: connection close 403 Connection Failure",
+    "12:59:08 ********2634: connection close 403 Connection Failure"
   ],
   "guest_frames": {
     "number": "*********5974",
@@ -95,6 +95,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-14T12:58:41.066Z",
-  "uptime_s": 14909
+  "updated_at": "2026-12-14T12:59:12.045Z",
+  "uptime_s": 14940
 }
