@@ -33,11 +33,14 @@
       "number": "********7157",
       "state": "connected",
       "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "11:09:15 ********2634: connection close 403 Connection Failure",
-    "11:09:46 ********2634: connection close 403 Connection Failure",
     "11:10:17 ********2634: connection close 403 Connection Failure",
     "11:10:50 ********2634: connection close 403 Connection Failure",
     "11:11:25 ********2634: connection close 403 Connection Failure",
@@ -55,9 +58,18 @@
     "11:17:58 ********2634: connection close 403 Connection Failure",
     "11:18:30 ********2634: connection close 403 Connection Failure",
     "11:19:02 ********2634: connection close 403 Connection Failure",
-    "11:19:34 ********2634: connection close 403 Connection Failure"
+    "11:19:34 ********2634: connection close 403 Connection Failure",
+    "11:20:05 ********2634: connection close 403 Connection Failure",
+    "11:20:07 *********5974: code bana"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "*********5974",
+    "state": "pairing",
+    "frames": [
+      "11:20:02 iq:set <pair-device>",
+      "11:20:02 iq:result <link_code_companion_reg[companion_hello]>"
+    ]
+  },
   "panel_at": "2026-12-14T08:50:35.916Z",
   "mem": {
     "sessions": 5,
@@ -77,6 +89,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-14T11:19:38.973Z",
-  "uptime_s": 8967
+  "updated_at": "2026-12-14T11:20:11.602Z",
+  "uptime_s": 8999
 }
