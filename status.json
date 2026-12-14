@@ -9,6 +9,53 @@
   "commands": 595,
   "panel_url": "https://researchers-recognized-presenting-abstracts.trycloudflare.com",
   "panel_at": "2026-12-14T20:31:51.673Z",
-  "updated_at": "2026-12-14T20:31:51.673Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "20:31:49 ********7157: LINKING (phone ne code accept kiya)",
+    "20:31:49 ********0890: LINKING (phone ne code accept kiya)",
+    "20:31:49 ********0890: CONNECTED ✅",
+    "20:31:49 *********5974: LINKING (phone ne code accept kiya)",
+    "20:31:49 ********7157: CONNECTED ✅",
+    "20:31:49 ********9425: LINKING (phone ne code accept kiya)",
+    "20:31:49 *********4975: LINKING (phone ne code accept kiya)",
+    "20:31:49 *********5974: CONNECTED ✅",
+    "20:31:50 *********4975: CONNECTED ✅",
+    "20:31:50 ********9425: CONNECTED ✅",
+    "20:31:51 ********2634: connection close 403 Connection Failure",
+    "20:31:54 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-14T20:31:58.182Z",
+  "uptime_s": 15
 }
