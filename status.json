@@ -42,16 +42,6 @@
     }
   ],
   "guest_log": [
-    "21:11:03 ********2634: connection close 403 Connection Failure",
-    "21:11:37 ********2634: connection close 403 Connection Failure",
-    "21:12:09 ********2634: connection close 403 Connection Failure",
-    "21:12:42 ********2634: connection close 403 Connection Failure",
-    "21:13:14 ********2634: connection close 403 Connection Failure",
-    "21:13:49 ********2634: connection close 403 Connection Failure",
-    "21:14:23 ********2634: connection close 403 Connection Failure",
-    "21:14:55 ********2634: connection close 403 Connection Failure",
-    "21:15:28 ********2634: connection close 403 Connection Failure",
-    "21:16:01 ********2634: connection close 403 Connection Failure",
     "21:16:36 ********2634: connection close 403 Connection Failure",
     "21:17:09 ********2634: connection close 403 Connection Failure",
     "21:17:39 ********2634: connection close 403 Connection Failure",
@@ -61,7 +51,17 @@
     "21:19:59 ********2634: connection close 403 Connection Failure",
     "21:20:29 ********2634: connection close 403 Connection Failure",
     "21:21:03 ********2634: connection close 403 Connection Failure",
-    "21:21:35 ********2634: connection close 403 Connection Failure"
+    "21:21:35 ********2634: connection close 403 Connection Failure",
+    "21:21:49 *********5974: connection close 500 Stream Errored (ack)",
+    "21:21:49 *********4975: connection close 500 Stream Errored (ack)",
+    "21:21:49 ********0890: connection close 500 Stream Errored (ack)",
+    "21:21:49 ********7157: connection close 500 Stream Errored (ack)",
+    "21:21:50 ********9425: connection close 500 Stream Errored (ack)",
+    "21:21:51 *********5974: CONNECTED ✅",
+    "21:21:52 *********4975: CONNECTED ✅",
+    "21:21:52 ********7157: CONNECTED ✅",
+    "21:21:52 ********0890: CONNECTED ✅",
+    "21:21:52 ********9425: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -82,6 +82,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-14T21:21:49.384Z",
-  "uptime_s": 3006
+  "updated_at": "2026-12-14T21:21:56.886Z",
+  "uptime_s": 3013
 }
