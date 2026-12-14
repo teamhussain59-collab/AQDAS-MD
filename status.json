@@ -9,6 +9,45 @@
   "commands": 595,
   "panel_url": "https://organizer-sodium-establishment-mazda.trycloudflare.com",
   "panel_at": "2026-12-14T02:59:52.194Z",
-  "updated_at": "2026-12-14T02:59:52.194Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "02:59:49 ********9425: LINKING (phone ne code accept kiya)",
+    "02:59:49 *********4975: LINKING (phone ne code accept kiya)",
+    "02:59:49 ********7157: LINKING (phone ne code accept kiya)",
+    "02:59:49 *********4975: CONNECTED ✅",
+    "02:59:49 ********9425: CONNECTED ✅",
+    "02:59:50 ********7157: CONNECTED ✅",
+    "02:59:50 ********0890: LINKING (phone ne code accept kiya)",
+    "02:59:50 ********0890: CONNECTED ✅",
+    "02:59:51 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-14T02:59:55.184Z",
+  "uptime_s": 10
 }
