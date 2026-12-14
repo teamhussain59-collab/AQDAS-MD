@@ -36,19 +36,11 @@
     },
     {
       "number": "*********5974",
-      "state": "pairing",
+      "state": "connected",
       "autostatus": "off"
     }
   ],
   "guest_log": [
-    "11:10:17 ********2634: connection close 403 Connection Failure",
-    "11:10:50 ********2634: connection close 403 Connection Failure",
-    "11:11:25 ********2634: connection close 403 Connection Failure",
-    "11:11:59 ********2634: connection close 403 Connection Failure",
-    "11:12:34 ********2634: connection close 403 Connection Failure",
-    "11:13:05 ********2634: connection close 403 Connection Failure",
-    "11:13:38 ********2634: connection close 403 Connection Failure",
-    "11:14:12 ********2634: connection close 403 Connection Failure",
     "11:14:43 ********2634: connection close 403 Connection Failure",
     "11:15:14 ********2634: connection close 403 Connection Failure",
     "11:15:47 ********2634: connection close 403 Connection Failure",
@@ -60,14 +52,28 @@
     "11:19:02 ********2634: connection close 403 Connection Failure",
     "11:19:34 ********2634: connection close 403 Connection Failure",
     "11:20:05 ********2634: connection close 403 Connection Failure",
-    "11:20:07 *********5974: code bana"
+    "11:20:07 *********5974: code bana",
+    "11:20:22 *********4975: connection close 500 Stream Errored (ack)",
+    "11:20:24 *********4975: CONNECTED ✅",
+    "11:20:25 ********7157: connection close 500 Stream Errored (ack)",
+    "11:20:29 ********7157: CONNECTED ✅",
+    "11:20:32 *********5974: LINKING (phone ne code accept kiya)",
+    "11:20:38 *********5974: connection close 515 Stream Errored (restart required)",
+    "11:20:40 ********2634: connection close 403 Connection Failure",
+    "11:20:41 *********5974: CONNECTED ✅"
   ],
   "guest_frames": {
     "number": "*********5974",
-    "state": "pairing",
+    "state": "connected",
     "frames": [
       "11:20:02 iq:set <pair-device>",
-      "11:20:02 iq:result <link_code_companion_reg[companion_hello]>"
+      "11:20:02 iq:result <link_code_companion_reg[companion_hello]>",
+      "11:20:32 iq:result",
+      "11:20:32 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "11:20:32 iq:result",
+      "11:20:36 iq:set <pair-success>",
+      "11:20:37 stream:error: code=515",
+      "11:20:37 xmlstreamend:"
     ]
   },
   "panel_at": "2026-12-14T08:50:35.916Z",
@@ -89,6 +95,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-14T11:20:17.381Z",
-  "uptime_s": 9005
+  "updated_at": "2026-12-14T11:20:45.669Z",
+  "uptime_s": 9034
 }
