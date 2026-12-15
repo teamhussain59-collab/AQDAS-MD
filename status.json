@@ -9,6 +9,52 @@
   "commands": 595,
   "panel_url": "https://princeton-influence-likewise-isle.trycloudflare.com",
   "panel_at": "2026-12-15T00:00:41.076Z",
-  "updated_at": "2026-12-15T00:00:41.076Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "00:00:38 ********9425: LINKING (phone ne code accept kiya)",
+    "00:00:38 ********7157: LINKING (phone ne code accept kiya)",
+    "00:00:38 ********0890: LINKING (phone ne code accept kiya)",
+    "00:00:38 ********9425: CONNECTED ✅",
+    "00:00:38 *********4975: LINKING (phone ne code accept kiya)",
+    "00:00:38 ********0890: CONNECTED ✅",
+    "00:00:38 *********5974: LINKING (phone ne code accept kiya)",
+    "00:00:38 ********7157: CONNECTED ✅",
+    "00:00:39 *********4975: CONNECTED ✅",
+    "00:00:39 ********2634: connection close 403 Connection Failure",
+    "00:00:39 *********5974: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-15T00:00:43.267Z",
+  "uptime_s": 10
 }
