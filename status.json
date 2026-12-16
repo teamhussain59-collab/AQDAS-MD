@@ -8,6 +8,45 @@
   "slots_max": "unlimited",
   "commands": 595,
   "panel_url": null,
-  "updated_at": "2026-12-16T00:56:52.907Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "00:56:52 ********0890: LINKING (phone ne code accept kiya)",
+    "00:56:52 ********0890: CONNECTED ✅",
+    "00:56:52 ********9425: LINKING (phone ne code accept kiya)",
+    "00:56:52 *********4975: LINKING (phone ne code accept kiya)",
+    "00:56:52 ********7157: LINKING (phone ne code accept kiya)",
+    "00:56:52 ********2634: connection close 403 Connection Failure",
+    "00:56:53 ********9425: CONNECTED ✅",
+    "00:56:53 *********4975: CONNECTED ✅",
+    "00:56:53 ********7157: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-16T00:56:57.809Z",
+  "uptime_s": 11
 }
