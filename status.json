@@ -9,6 +9,45 @@
   "commands": 595,
   "panel_url": "https://assumption-darwin-wiring-valves.trycloudflare.com",
   "panel_at": "2026-12-16T23:40:01.780Z",
-  "updated_at": "2026-12-16T23:40:02.061Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "23:40:00 *********4975: LINKING (phone ne code accept kiya)",
+    "23:40:00 *********4975: CONNECTED ✅",
+    "23:40:00 ********9425: LINKING (phone ne code accept kiya)",
+    "23:40:00 ********7157: LINKING (phone ne code accept kiya)",
+    "23:40:00 ********0890: LINKING (phone ne code accept kiya)",
+    "23:40:00 ********2634: connection close 403 Connection Failure",
+    "23:40:00 ********9425: CONNECTED ✅",
+    "23:40:01 ********0890: CONNECTED ✅",
+    "23:40:01 ********7157: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-16T23:40:05.450Z",
+  "uptime_s": 10
 }
