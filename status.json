@@ -9,6 +9,45 @@
   "commands": 595,
   "panel_url": "https://forming-racks-personal-hours.trycloudflare.com",
   "panel_at": "2026-12-16T01:47:06.556Z",
-  "updated_at": "2026-12-16T01:47:06.557Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********7157",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "01:47:03 ********9425: LINKING (phone ne code accept kiya)",
+    "01:47:03 ********7157: LINKING (phone ne code accept kiya)",
+    "01:47:03 ********9425: CONNECTED ✅",
+    "01:47:03 ********0890: LINKING (phone ne code accept kiya)",
+    "01:47:03 ********7157: CONNECTED ✅",
+    "01:47:03 *********4975: LINKING (phone ne code accept kiya)",
+    "01:47:04 ********0890: CONNECTED ✅",
+    "01:47:04 *********4975: CONNECTED ✅",
+    "01:47:06 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-16T01:47:10.313Z",
+  "uptime_s": 12
 }
