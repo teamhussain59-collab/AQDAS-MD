@@ -4,74 +4,8 @@
   "code_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "50049424561",
+  "run_id": "50120504227",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": "https://portal-wagon-nature-noticed.trycloudflare.com",
-  "panel_at": "2026-12-17T12:09:56.526Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********2634",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "17:50:11 ********2634: connection close 403 Connection Failure",
-    "17:50:46 ********2634: connection close 403 Connection Failure",
-    "17:51:19 ********2634: connection close 403 Connection Failure",
-    "17:51:52 ********2634: connection close 403 Connection Failure",
-    "17:52:22 ********2634: connection close 403 Connection Failure",
-    "17:52:57 ********2634: connection close 403 Connection Failure",
-    "17:53:32 ********2634: connection close 403 Connection Failure",
-    "17:54:06 ********2634: connection close 403 Connection Failure",
-    "17:54:38 ********2634: connection close 403 Connection Failure",
-    "17:55:12 ********2634: connection close 403 Connection Failure",
-    "17:55:44 ********2634: connection close 403 Connection Failure",
-    "17:56:16 ********2634: connection close 403 Connection Failure",
-    "17:56:47 ********2634: connection close 403 Connection Failure",
-    "17:57:20 ********2634: connection close 403 Connection Failure",
-    "17:57:55 ********2634: connection close 403 Connection Failure",
-    "17:58:09 ********0890: connection close 428 Connection Terminated",
-    "17:58:12 ********0890: CONNECTED ✅",
-    "17:58:27 ********2634: connection close 403 Connection Failure",
-    "17:59:02 ********2634: connection close 403 Connection Failure",
-    "17:59:37 ********2634: connection close 403 Connection Failure"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 4,
-    "free_mb": 14875,
-    "total_mb": 15983,
-    "rss_mb": 182,
-    "heap_mb": 57,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 346
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err undefined | messages err Connection Closed"
-  },
-  "updated_at": "2026-12-17T17:59:52.535Z",
-  "uptime_s": 21004
+  "updated_at": "2026-12-17T18:00:15.651Z",
+  "uptime_s": 4
 }
