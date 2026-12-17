@@ -1,80 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "50120504227",
+  "run_id": "50163894656",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-17T18:00:21.021Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********2634",
-      "state": "restoring",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "21:28:35 ********2634: connection close 403 Connection Failure",
-    "21:29:07 ********2634: connection close 403 Connection Failure",
-    "21:29:39 ********2634: connection close 403 Connection Failure",
-    "21:30:11 ********2634: connection close 403 Connection Failure",
-    "21:30:45 ********2634: connection close 403 Connection Failure",
-    "21:31:19 ********2634: connection close 403 Connection Failure",
-    "21:31:51 ********2634: connection close 403 Connection Failure",
-    "21:32:22 ********2634: connection close 403 Connection Failure",
-    "21:32:56 ********2634: connection close 403 Connection Failure",
-    "21:33:27 ********2634: connection close 403 Connection Failure",
-    "21:34:00 ********2634: connection close 403 Connection Failure",
-    "21:34:34 ********2634: connection close 403 Connection Failure",
-    "21:35:09 ********2634: connection close 403 Connection Failure",
-    "21:35:41 ********2634: connection close 403 Connection Failure",
-    "21:36:11 ********2634: connection close 403 Connection Failure",
-    "21:36:43 ********2634: connection close 403 Connection Failure",
-    "21:37:15 ********2634: connection close 403 Connection Failure",
-    "21:37:48 ********2634: connection close 403 Connection Failure",
-    "21:38:22 ********2634: connection close 403 Connection Failure",
-    "21:38:53 ********2634: connection close 403 Connection Failure"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 4,
-    "free_mb": 14925,
-    "total_mb": 15983,
-    "rss_mb": 150,
-    "heap_mb": 45,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 347
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-17T21:39:01.034Z",
-  "uptime_s": 13129
+  "updated_at": "2026-12-17T21:39:22.178Z",
+  "uptime_s": 4
 }
