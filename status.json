@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50120504227",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://mlb-cases-subcommittee-reproductive.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-17T18:00:21.021Z",
   "linked": [
     {
@@ -72,6 +75,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-17T21:38:57.548Z",
-  "uptime_s": 13126
+  "updated_at": "2026-12-17T21:39:01.034Z",
+  "uptime_s": 13129
 }
