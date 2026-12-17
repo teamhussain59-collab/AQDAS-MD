@@ -53,6 +53,16 @@
     "04:03:25 ********2634: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
-  "updated_at": "2026-12-17T04:03:29.453Z",
-  "uptime_s": 55
+  "mem": {
+    "sessions": 5,
+    "free_mb": 14259,
+    "total_mb": 15701,
+    "rss_mb": 139,
+    "heap_mb": 40,
+    "heap_limit_mb": 2096,
+    "per_session_mb": 15,
+    "room_for": 174
+  },
+  "updated_at": "2026-12-17T04:03:39.006Z",
+  "uptime_s": 64
 }
