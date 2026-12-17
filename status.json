@@ -9,6 +9,38 @@
   "commands": 595,
   "panel_url": "https://mlb-cases-subcommittee-reproductive.trycloudflare.com",
   "panel_at": "2026-12-17T18:00:21.021Z",
-  "updated_at": "2026-12-17T18:00:21.021Z",
-  "uptime_s": 9
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "18:00:16 ********9425: LINKING (phone ne code accept kiya)",
+    "18:00:17 *********4975: LINKING (phone ne code accept kiya)",
+    "18:00:17 ********0890: LINKING (phone ne code accept kiya)",
+    "18:00:17 ********9425: CONNECTED ✅",
+    "18:00:17 *********4975: CONNECTED ✅",
+    "18:00:17 ********0890: CONNECTED ✅",
+    "18:00:19 ********2634: connection close 403 Connection Failure"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-17T18:00:23.536Z",
+  "uptime_s": 12
 }
