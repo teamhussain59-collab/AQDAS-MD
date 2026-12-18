@@ -29,10 +29,14 @@
       "number": "*********4975",
       "state": "connected",
       "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "pairing",
+      "autostatus": "off"
     }
   ],
   "guest_log": [
-    "20:38:13 ********2634: connection close 403 Connection Failure",
     "20:38:48 ********2634: connection close 403 Connection Failure",
     "20:39:22 ********2634: connection close 403 Connection Failure",
     "20:39:57 ********2634: connection close 403 Connection Failure",
@@ -51,9 +55,17 @@
     "20:47:15 ********2634: connection close 403 Connection Failure",
     "20:47:47 ********2634: connection close 403 Connection Failure",
     "20:48:21 ********2634: connection close 403 Connection Failure",
-    "20:48:55 ********2634: connection close 403 Connection Failure"
+    "20:48:55 ********2634: connection close 403 Connection Failure",
+    "20:49:28 ********2634: connection close 403 Connection Failure"
   ],
-  "guest_frames": null,
+  "guest_frames": {
+    "number": "*********5974",
+    "state": "pairing",
+    "frames": [
+      "20:49:28 iq:set <pair-device>",
+      "20:49:29 iq:result <link_code_companion_reg[companion_hello]>"
+    ]
+  },
   "mem": {
     "sessions": 4,
     "free_mb": 14862,
@@ -72,6 +84,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-18T20:49:00.999Z",
-  "uptime_s": 13085
+  "updated_at": "2026-12-18T20:49:33.167Z",
+  "uptime_s": 13117
 }
