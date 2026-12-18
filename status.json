@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50346284048",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://gibraltar-fit-compute-liability.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-18T17:11:05.211Z",
   "linked": [
     {
@@ -90,6 +93,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-18T21:27:23.430Z",
-  "uptime_s": 15387
+  "updated_at": "2026-12-18T21:27:42.120Z",
+  "uptime_s": 15406
 }
