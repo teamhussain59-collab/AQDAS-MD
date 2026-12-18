@@ -32,16 +32,6 @@
     }
   ],
   "guest_log": [
-    "05:02:52 ********2634: connection close 403 Connection Failure",
-    "05:03:23 ********2634: connection close 403 Connection Failure",
-    "05:03:58 ********2634: connection close 403 Connection Failure",
-    "05:04:33 ********2634: connection close 403 Connection Failure",
-    "05:05:00 *********4975: connection close 500 Stream Errored (ack)",
-    "05:05:02 ********9425: connection close 500 Stream Errored (ack)",
-    "05:05:03 *********4975: CONNECTED ✅",
-    "05:05:05 ********9425: CONNECTED ✅",
-    "05:05:05 ********2634: connection close 403 Connection Failure",
-    "05:05:37 ********2634: connection close 403 Connection Failure",
     "05:06:10 ********2634: connection close 403 Connection Failure",
     "05:06:42 ********2634: connection close 403 Connection Failure",
     "05:07:15 ********2634: connection close 403 Connection Failure",
@@ -51,18 +41,28 @@
     "05:09:34 ********2634: connection close 403 Connection Failure",
     "05:10:06 ********2634: connection close 403 Connection Failure",
     "05:10:38 ********2634: connection close 403 Connection Failure",
-    "05:11:13 ********2634: connection close 403 Connection Failure"
+    "05:11:13 ********2634: connection close 403 Connection Failure",
+    "05:11:47 ********2634: connection close 403 Connection Failure",
+    "05:12:21 ********2634: connection close 403 Connection Failure",
+    "05:12:53 ********2634: connection close 403 Connection Failure",
+    "05:13:25 ********2634: connection close 403 Connection Failure",
+    "05:14:00 ********2634: connection close 403 Connection Failure",
+    "05:14:35 ********2634: connection close 403 Connection Failure",
+    "05:15:08 ********2634: connection close 403 Connection Failure",
+    "05:15:41 ********2634: connection close 403 Connection Failure",
+    "05:16:15 ********2634: connection close 403 Connection Failure",
+    "05:16:47 ********2634: connection close 403 Connection Failure"
   ],
   "guest_frames": null,
   "mem": {
     "sessions": 4,
-    "free_mb": 14616,
+    "free_mb": 14619,
     "total_mb": 15701,
-    "rss_mb": 146,
-    "heap_mb": 43,
+    "rss_mb": 149,
+    "heap_mb": 39,
     "heap_limit_mb": 2096,
     "per_session_mb": 15,
-    "room_for": 173
+    "room_for": 174
   },
   "channel": {
     "ok": true,
@@ -72,6 +72,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-18T05:11:17.289Z",
-  "uptime_s": 6384
+  "updated_at": "2026-12-18T05:17:01.975Z",
+  "uptime_s": 6729
 }
