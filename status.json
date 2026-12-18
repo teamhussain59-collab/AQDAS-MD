@@ -9,6 +9,38 @@
   "commands": 595,
   "panel_url": "https://happening-shaft-bears-contacts.trycloudflare.com",
   "panel_at": "2026-12-18T11:49:51.927Z",
-  "updated_at": "2026-12-18T11:49:52.823Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********2634",
+      "state": "restoring",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "11:49:51 ********9425: LINKING (phone ne code accept kiya)",
+    "11:49:51 ********0890: LINKING (phone ne code accept kiya)",
+    "11:49:51 ********9425: CONNECTED ✅",
+    "11:49:51 *********4975: LINKING (phone ne code accept kiya)",
+    "11:49:51 ********0890: CONNECTED ✅",
+    "11:49:52 ********2634: connection close 403 Connection Failure",
+    "11:49:52 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-18T11:49:56.028Z",
+  "uptime_s": 11
 }
