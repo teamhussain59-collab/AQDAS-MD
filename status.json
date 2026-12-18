@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50264314018",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://september-stability-ebooks-barn.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-18T09:15:30.849Z",
   "linked": [
     {
@@ -72,6 +75,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-18T11:49:05.438Z",
-  "uptime_s": 9221
+  "updated_at": "2026-12-18T11:49:19.455Z",
+  "uptime_s": 9235
 }
