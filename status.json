@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50480713949",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://negotiation-zum-bizarre-method.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-19T11:17:06.148Z",
   "linked": [
     {
@@ -72,6 +75,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-19T16:17:23.463Z",
-  "uptime_s": 18025
+  "updated_at": "2026-12-19T16:19:00.106Z",
+  "uptime_s": 18122
 }
