@@ -9,6 +9,39 @@
   "commands": 595,
   "panel_url": "https://earthquake-speeches-skirts-canberra.trycloudflare.com",
   "panel_at": "2026-12-19T09:09:14.667Z",
-  "updated_at": "2026-12-19T09:09:14.764Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "09:09:13 ********9425: LINKING (phone ne code accept kiya)",
+    "09:09:13 *********4975: LINKING (phone ne code accept kiya)",
+    "09:09:13 ********9425: CONNECTED ✅",
+    "09:09:13 *********4975: CONNECTED ✅",
+    "09:09:13 ********0890: LINKING (phone ne code accept kiya)",
+    "09:09:13 *********5974: LINKING (phone ne code accept kiya)",
+    "09:09:13 ********0890: CONNECTED ✅",
+    "09:09:13 *********5974: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-19T09:09:17.934Z",
+  "uptime_s": 9
 }
