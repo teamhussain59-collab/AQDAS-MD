@@ -1,80 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "50480713949",
+  "run_id": "50510171265",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-19T11:17:06.148Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********5974",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "12:57:05 *********4975: connection close 500 Stream Errored (ack)",
-    "12:57:05 *********5974: connection close 500 Stream Errored (ack)",
-    "12:57:09 *********5974: CONNECTED ✅",
-    "12:57:09 *********4975: CONNECTED ✅",
-    "13:47:08 *********5974: connection close 500 Stream Errored (ack)",
-    "13:47:08 *********4975: connection close 500 Stream Errored (ack)",
-    "13:47:11 *********5974: CONNECTED ✅",
-    "13:47:12 *********4975: CONNECTED ✅",
-    "14:37:11 *********5974: connection close 500 Stream Errored (ack)",
-    "14:37:11 *********4975: connection close 500 Stream Errored (ack)",
-    "14:37:14 *********4975: CONNECTED ✅",
-    "14:37:14 *********5974: CONNECTED ✅",
-    "15:27:14 *********4975: connection close 500 Stream Errored (ack)",
-    "15:27:14 *********5974: connection close 500 Stream Errored (ack)",
-    "15:27:17 *********4975: CONNECTED ✅",
-    "15:27:17 *********5974: CONNECTED ✅",
-    "16:17:16 *********4975: connection close 500 Stream Errored (ack)",
-    "16:17:16 *********5974: connection close 500 Stream Errored (ack)",
-    "16:17:19 *********4975: CONNECTED ✅",
-    "16:17:19 *********5974: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 4,
-    "free_mb": 14910,
-    "total_mb": 15983,
-    "rss_mb": 143,
-    "heap_mb": 39,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-19T16:19:00.106Z",
-  "uptime_s": 18122
+  "updated_at": "2026-12-19T16:19:25.043Z",
+  "uptime_s": 3
 }
