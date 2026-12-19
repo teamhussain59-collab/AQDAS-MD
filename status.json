@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50469003252",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://earthquake-speeches-skirts-canberra.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-19T09:09:14.667Z",
   "linked": [
     {
@@ -70,6 +73,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-19T11:15:11.993Z",
-  "uptime_s": 7563
+  "updated_at": "2026-12-19T11:16:34.200Z",
+  "uptime_s": 7645
 }
