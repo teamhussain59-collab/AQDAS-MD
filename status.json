@@ -9,6 +9,39 @@
   "commands": 595,
   "panel_url": "https://investigator-syntax-matrix-thesis.trycloudflare.com",
   "panel_at": "2026-12-19T20:45:11.973Z",
-  "updated_at": "2026-12-19T20:45:11.973Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "20:45:09 *********5974: LINKING (phone ne code accept kiya)",
+    "20:45:10 *********5974: CONNECTED ✅",
+    "20:45:10 ********9425: LINKING (phone ne code accept kiya)",
+    "20:45:10 ********0890: LINKING (phone ne code accept kiya)",
+    "20:45:10 *********4975: LINKING (phone ne code accept kiya)",
+    "20:45:10 ********9425: CONNECTED ✅",
+    "20:45:10 ********0890: CONNECTED ✅",
+    "20:45:11 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-19T20:45:15.188Z",
+  "uptime_s": 9
 }
