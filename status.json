@@ -9,6 +9,39 @@
   "commands": 595,
   "panel_url": "https://speeches-exhibition-rides-addition.trycloudflare.com",
   "panel_at": "2026-12-20T08:51:08.391Z",
-  "updated_at": "2026-12-20T08:51:08.391Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "08:51:05 ********0890: LINKING (phone ne code accept kiya)",
+    "08:51:05 *********4975: LINKING (phone ne code accept kiya)",
+    "08:51:06 ********0890: CONNECTED ✅",
+    "08:51:06 *********4975: CONNECTED ✅",
+    "08:51:06 *********5974: LINKING (phone ne code accept kiya)",
+    "08:51:06 ********9425: LINKING (phone ne code accept kiya)",
+    "08:51:06 *********5974: CONNECTED ✅",
+    "08:51:07 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-20T08:51:11.073Z",
+  "uptime_s": 9
 }
