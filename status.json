@@ -24,11 +24,6 @@
       "number": "*********4975",
       "state": "connected",
       "autostatus": "off"
-    },
-    {
-      "number": "*********5974",
-      "state": "connected",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -47,7 +42,9 @@
     "10:31:08 *********4975: connection close 500 Stream Errored (ack)",
     "10:31:11 *********4975: CONNECTED ✅",
     "10:31:20 *********5974: connection close 500 Stream Errored (ack)",
-    "10:31:23 *********5974: CONNECTED ✅"
+    "10:31:23 *********5974: CONNECTED ✅",
+    "10:43:21 *********5974: connection close 401 Stream Errored (conflict)",
+    "10:43:22 *********5974: logged out"
   ],
   "guest_frames": null,
   "mem": {
@@ -68,6 +65,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-20T10:43:05.241Z",
-  "uptime_s": 6724
+  "updated_at": "2026-12-20T10:43:26.019Z",
+  "uptime_s": 6744
 }
