@@ -9,6 +9,39 @@
   "commands": 595,
   "panel_url": "https://drums-improve-gen-nationally.trycloudflare.com",
   "panel_at": "2026-12-20T03:00:10.987Z",
-  "updated_at": "2026-12-20T03:00:10.987Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********5974",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "03:00:07 ********9425: LINKING (phone ne code accept kiya)",
+    "03:00:07 ********9425: CONNECTED ✅",
+    "03:00:07 *********5974: LINKING (phone ne code accept kiya)",
+    "03:00:07 ********0890: LINKING (phone ne code accept kiya)",
+    "03:00:07 *********4975: LINKING (phone ne code accept kiya)",
+    "03:00:08 *********5974: CONNECTED ✅",
+    "03:00:08 ********0890: CONNECTED ✅",
+    "03:00:08 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-20T03:00:12.477Z",
+  "uptime_s": 10
 }
