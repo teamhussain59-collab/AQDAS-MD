@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://assessing-refinance-touring-recordings.trycloudflare.com",
   "panel_at": "2026-12-20T16:35:26.942Z",
-  "updated_at": "2026-12-20T16:35:26.942Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "16:35:23 ********0890: LINKING (phone ne code accept kiya)",
+    "16:35:23 *********4975: LINKING (phone ne code accept kiya)",
+    "16:35:24 ********0890: CONNECTED ✅",
+    "16:35:24 *********4975: CONNECTED ✅",
+    "16:35:24 ********9425: LINKING (phone ne code accept kiya)",
+    "16:35:24 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-20T16:35:28.795Z",
+  "uptime_s": 9
 }
