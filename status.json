@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50618962715",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://kinds-formats-partial-machinery.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-20T11:26:33.124Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-20T16:34:30.123Z",
-  "uptime_s": 18483
+  "updated_at": "2026-12-20T16:34:58.258Z",
+  "uptime_s": 18511
 }
