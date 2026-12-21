@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50883650758",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://cir-zshops-recipient-granted.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-21T19:44:46.064Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-21T23:54:43.442Z",
-  "uptime_s": 15005
+  "updated_at": "2026-12-21T23:56:15.583Z",
+  "uptime_s": 15097
 }
