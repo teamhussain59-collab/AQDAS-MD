@@ -38,7 +38,9 @@
     "21:06:40 ********0890: connection close 428 Connection Terminated",
     "21:06:44 ********0890: CONNECTED ✅",
     "21:07:46 ********9425: connection close 428 Connection Terminated",
-    "21:07:49 ********9425: CONNECTED ✅"
+    "21:07:49 ********9425: CONNECTED ✅",
+    "21:24:46 *********4975: connection close 500 Stream Errored (ack)",
+    "21:24:49 *********4975: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -59,6 +61,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-21T21:24:43.319Z",
-  "uptime_s": 6005
+  "updated_at": "2026-12-21T21:24:53.369Z",
+  "uptime_s": 6015
 }
