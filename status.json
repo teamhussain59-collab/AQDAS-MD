@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "50716706835",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://cordless-scenarios-wishes-sue.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-21T03:25:36.462Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-21T09:15:34.846Z",
-  "uptime_s": 21004
+  "updated_at": "2026-12-21T09:15:36.354Z",
+  "uptime_s": 21006
 }
