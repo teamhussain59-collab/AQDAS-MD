@@ -27,8 +27,6 @@
     }
   ],
   "guest_log": [
-    "14:44:09 *********4975: connection close 500 Stream Errored (ack)",
-    "14:44:09 ********9425: connection close 500 Stream Errored (ack)",
     "14:44:12 *********4975: CONNECTED ✅",
     "14:44:13 ********9425: CONNECTED ✅",
     "15:34:12 *********4975: connection close 500 Stream Errored (ack)",
@@ -46,7 +44,9 @@
     "18:45:35 *********4975: connection close 428 Connection Terminated",
     "18:45:37 *********4975: CONNECTED ✅",
     "18:52:05 ********9425: connection close 428 Connection Terminated",
-    "18:52:08 ********9425: CONNECTED ✅"
+    "18:52:08 ********9425: CONNECTED ✅",
+    "19:35:37 *********4975: connection close 500 Stream Errored (ack)",
+    "19:35:40 *********4975: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -67,6 +67,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-21T19:34:09.570Z",
-  "uptime_s": 20404
+  "updated_at": "2026-12-21T19:35:44.154Z",
+  "uptime_s": 20499
 }
