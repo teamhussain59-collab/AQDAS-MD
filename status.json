@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://inclusion-composite-economics-identified.trycloudflare.com",
   "panel_at": "2026-12-21T09:16:08.761Z",
-  "updated_at": "2026-12-21T09:16:08.761Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "09:16:06 ********0890: LINKING (phone ne code accept kiya)",
+    "09:16:06 ********9425: LINKING (phone ne code accept kiya)",
+    "09:16:06 ********0890: CONNECTED ✅",
+    "09:16:06 *********4975: LINKING (phone ne code accept kiya)",
+    "09:16:06 ********9425: CONNECTED ✅",
+    "09:16:07 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-21T09:16:11.315Z",
+  "uptime_s": 9
 }
