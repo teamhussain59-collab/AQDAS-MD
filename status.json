@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://web-installation-pack-ecology.trycloudflare.com",
   "panel_at": "2026-12-22T05:16:41.389Z",
-  "updated_at": "2026-12-22T05:16:41.389Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "05:16:39 ********0890: LINKING (phone ne code accept kiya)",
+    "05:16:39 ********9425: LINKING (phone ne code accept kiya)",
+    "05:16:39 *********4975: LINKING (phone ne code accept kiya)",
+    "05:16:39 ********0890: CONNECTED ✅",
+    "05:16:39 ********9425: CONNECTED ✅",
+    "05:16:39 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-22T05:16:43.434Z",
+  "uptime_s": 8
 }
