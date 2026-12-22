@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://consoles-trial-chem-innocent.trycloudflare.com",
   "panel_at": "2026-12-22T19:05:58.921Z",
-  "updated_at": "2026-12-22T19:05:58.921Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "19:05:56 ********0890: LINKING (phone ne code accept kiya)",
+    "19:05:56 *********4975: LINKING (phone ne code accept kiya)",
+    "19:05:56 ********0890: CONNECTED ✅",
+    "19:05:56 ********9425: LINKING (phone ne code accept kiya)",
+    "19:05:56 *********4975: CONNECTED ✅",
+    "19:05:56 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-22T19:06:00.855Z",
+  "uptime_s": 9
 }
