@@ -1,69 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "51041667880",
+  "run_id": "51066700709",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-22T11:07:12.729Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "11:07:10 *********4975: LINKING (phone ne code accept kiya)",
-    "11:07:10 *********4975: CONNECTED ✅",
-    "11:07:10 ********9425: LINKING (phone ne code accept kiya)",
-    "11:07:10 ********0890: LINKING (phone ne code accept kiya)",
-    "11:07:10 ********9425: CONNECTED ✅",
-    "11:07:11 ********0890: CONNECTED ✅",
-    "11:57:10 *********4975: connection close 500 Stream Errored (ack)",
-    "11:57:11 ********9425: connection close 500 Stream Errored (ack)",
-    "11:57:12 *********4975: CONNECTED ✅",
-    "11:57:14 ********9425: CONNECTED ✅",
-    "12:47:12 *********4975: connection close 500 Stream Errored (ack)",
-    "12:47:14 ********9425: connection close 500 Stream Errored (ack)",
-    "12:47:15 *********4975: CONNECTED ✅",
-    "12:47:18 ********9425: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 3,
-    "free_mb": 14912,
-    "total_mb": 15983,
-    "rss_mb": 158,
-    "heap_mb": 47,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 347
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-22T13:14:48.738Z",
-  "uptime_s": 7662
+  "updated_at": "2026-12-22T13:15:23.511Z",
+  "uptime_s": 4
 }
