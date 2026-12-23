@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "51337373751",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://replied-cheers-poker-victor.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-23T12:55:46.565Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-23T18:45:45.128Z",
-  "uptime_s": 21004
+  "updated_at": "2026-12-23T18:45:46.748Z",
+  "uptime_s": 21006
 }
