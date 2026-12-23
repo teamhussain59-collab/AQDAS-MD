@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://demonstrated-fare-merry-debug.trycloudflare.com",
   "panel_at": "2026-12-23T18:46:45.510Z",
-  "updated_at": "2026-12-23T18:46:45.510Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "18:46:42 ********0890: LINKING (phone ne code accept kiya)",
+    "18:46:42 ********0890: CONNECTED ✅",
+    "18:46:42 ********9425: LINKING (phone ne code accept kiya)",
+    "18:46:42 *********4975: LINKING (phone ne code accept kiya)",
+    "18:46:42 ********9425: CONNECTED ✅",
+    "18:46:43 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-23T18:46:47.151Z",
+  "uptime_s": 8
 }
