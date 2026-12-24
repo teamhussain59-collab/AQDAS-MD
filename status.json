@@ -7,6 +7,32 @@
   "run_id": "51562559207",
   "slots_max": "unlimited",
   "commands": 595,
-  "updated_at": "2026-12-24T10:10:03.852Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "10:10:02 *********4975: LINKING (phone ne code accept kiya)",
+    "10:10:03 *********4975: CONNECTED ✅",
+    "10:10:03 ********0890: LINKING (phone ne code accept kiya)",
+    "10:10:03 ********9425: LINKING (phone ne code accept kiya)",
+    "10:10:03 ********0890: CONNECTED ✅",
+    "10:10:04 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-24T10:10:08.025Z",
+  "uptime_s": 10
 }
