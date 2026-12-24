@@ -27,8 +27,6 @@
     }
   ],
   "guest_log": [
-    "13:00:09 *********4975: LINKING (phone ne code accept kiya)",
-    "13:00:09 ********0890: LINKING (phone ne code accept kiya)",
     "13:00:09 *********4975: CONNECTED ✅",
     "13:00:09 ********0890: CONNECTED ✅",
     "13:50:08 *********4975: connection close 500 Stream Errored (ack)",
@@ -46,7 +44,9 @@
     "17:10:19 *********4975: connection close 500 Stream Errored (ack)",
     "17:10:22 *********4975: CONNECTED ✅",
     "18:00:22 *********4975: connection close 500 Stream Errored (ack)",
-    "18:00:25 *********4975: CONNECTED ✅"
+    "18:00:25 *********4975: CONNECTED ✅",
+    "18:34:01 ********9425: connection close 500 Stream Errored (ack)",
+    "18:34:04 ********9425: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -67,6 +67,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-24T18:34:07.933Z",
-  "uptime_s": 20044
+  "updated_at": "2026-12-24T18:34:08.931Z",
+  "uptime_s": 20045
 }
