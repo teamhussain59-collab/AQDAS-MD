@@ -37,7 +37,11 @@
     "04:24:26 ********3523: LINKING (phone ne code accept kiya)",
     "04:27:17 ********3523: connection close 428 Connection Terminated by Server",
     "04:27:22 ********3523: connection close 401 Connection Failure",
-    "04:27:22 ********3523: logged out"
+    "04:27:22 ********3523: logged out",
+    "05:09:29 *********4975: connection close 500 Stream Errored (ack)",
+    "05:09:31 ********9425: connection close 500 Stream Errored (ack)",
+    "05:09:31 *********4975: CONNECTED ✅",
+    "05:09:33 ********9425: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -58,6 +62,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-24T05:09:29.749Z",
-  "uptime_s": 3004
+  "updated_at": "2026-12-24T05:09:37.985Z",
+  "uptime_s": 3012
 }
