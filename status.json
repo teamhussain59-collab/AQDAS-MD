@@ -39,7 +39,8 @@
     "04:19:29 ********0890: CONNECTED ✅",
     "04:19:29 ********9425: CONNECTED ✅",
     "04:23:52 ********3523: code bana",
-    "04:24:26 ********3523: LINKING (phone ne code accept kiya)"
+    "04:24:26 ********3523: LINKING (phone ne code accept kiya)",
+    "04:27:17 ********3523: connection close 428 Connection Terminated by Server"
   ],
   "guest_frames": {
     "number": "********3523",
@@ -57,7 +58,8 @@
       "04:25:47 iq:result",
       "04:26:17 iq:result",
       "04:26:47 iq:get",
-      "04:26:47 iq:result"
+      "04:26:47 iq:result",
+      "04:27:17 xmlstreamend:"
     ]
   },
   "mem": {
@@ -78,6 +80,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-24T04:26:51.559Z",
-  "uptime_s": 446
+  "updated_at": "2026-12-24T04:27:21.710Z",
+  "uptime_s": 476
 }
