@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://opposition-section-loops-were.trycloudflare.com",
   "panel_at": "2026-12-24T22:23:12.493Z",
-  "updated_at": "2026-12-24T22:23:12.493Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "22:23:09 ********9425: LINKING (phone ne code accept kiya)",
+    "22:23:09 ********0890: LINKING (phone ne code accept kiya)",
+    "22:23:09 *********4975: LINKING (phone ne code accept kiya)",
+    "22:23:10 ********9425: CONNECTED ✅",
+    "22:23:10 ********0890: CONNECTED ✅",
+    "22:23:10 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-24T22:23:14.363Z",
+  "uptime_s": 8
 }
