@@ -1,53 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "51507747147",
+  "run_id": "51507950666",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-24T04:18:04.344Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "04:18:01 ********9425: LINKING (phone ne code accept kiya)",
-    "04:18:01 *********4975: LINKING (phone ne code accept kiya)",
-    "04:18:01 *********4975: CONNECTED ✅",
-    "04:18:01 ********9425: CONNECTED ✅",
-    "04:18:02 ********0890: LINKING (phone ne code accept kiya)",
-    "04:18:02 ********0890: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 3,
-    "free_mb": 14515,
-    "total_mb": 15983,
-    "rss_mb": 170,
-    "heap_mb": 54,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 346
-  },
-  "updated_at": "2026-12-24T04:19:00.957Z",
-  "uptime_s": 64
+  "updated_at": "2026-12-24T04:19:28.655Z",
+  "uptime_s": 3
 }
