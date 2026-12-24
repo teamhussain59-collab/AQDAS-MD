@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://considerations-scope-wagner-dean.trycloudflare.com",
   "panel_at": "2026-12-24T13:00:12.243Z",
-  "updated_at": "2026-12-24T13:00:12.243Z",
-  "uptime_s": 8
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "13:00:08 ********9425: LINKING (phone ne code accept kiya)",
+    "13:00:09 ********9425: CONNECTED ✅",
+    "13:00:09 *********4975: LINKING (phone ne code accept kiya)",
+    "13:00:09 ********0890: LINKING (phone ne code accept kiya)",
+    "13:00:09 *********4975: CONNECTED ✅",
+    "13:00:09 ********0890: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-24T13:00:13.883Z",
+  "uptime_s": 10
 }
