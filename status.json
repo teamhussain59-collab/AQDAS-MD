@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://white-observe-thinkpad-voters.trycloudflare.com",
   "panel_at": "2026-12-24T04:19:32.726Z",
-  "updated_at": "2026-12-24T04:19:32.726Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "04:19:29 *********4975: LINKING (phone ne code accept kiya)",
+    "04:19:29 ********0890: LINKING (phone ne code accept kiya)",
+    "04:19:29 *********4975: CONNECTED ✅",
+    "04:19:29 ********9425: LINKING (phone ne code accept kiya)",
+    "04:19:29 ********0890: CONNECTED ✅",
+    "04:19:29 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-24T04:19:33.928Z",
+  "uptime_s": 8
 }
