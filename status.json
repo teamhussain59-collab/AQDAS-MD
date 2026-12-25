@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://audio-requiring-patient-heather.trycloudflare.com",
   "panel_at": "2026-12-25T09:50:09.898Z",
-  "updated_at": "2026-12-25T09:50:09.898Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "09:50:07 ********0890: LINKING (phone ne code accept kiya)",
+    "09:50:07 ********9425: LINKING (phone ne code accept kiya)",
+    "09:50:07 *********4975: LINKING (phone ne code accept kiya)",
+    "09:50:07 ********0890: CONNECTED ✅",
+    "09:50:07 *********4975: CONNECTED ✅",
+    "09:50:07 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-25T09:50:11.817Z",
+  "uptime_s": 9
 }
