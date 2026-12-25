@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "51677626040",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://opposition-section-loops-were.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-24T22:23:12.493Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-25T03:58:09.131Z",
-  "uptime_s": 20103
+  "updated_at": "2026-12-25T03:59:03.307Z",
+  "uptime_s": 20157
 }
