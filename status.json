@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "51831082319",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://opera-based-issues-valentine.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-25T18:43:44.623Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-25T22:19:42.510Z",
-  "uptime_s": 12963
+  "updated_at": "2026-12-25T22:20:29.305Z",
+  "uptime_s": 13010
 }
