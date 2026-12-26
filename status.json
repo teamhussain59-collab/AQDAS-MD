@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "51986645873",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://instruments-earth-belong-typical.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-26T18:02:17.246Z",
   "linked": [
     {
@@ -65,6 +68,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-26T21:14:12.510Z",
-  "uptime_s": 11523
+  "updated_at": "2026-12-26T21:14:52.605Z",
+  "uptime_s": 11563
 }
