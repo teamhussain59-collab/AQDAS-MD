@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "51856604131",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://thinks-investors-refers-rats.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-25T22:20:59.266Z",
   "linked": [
     {
@@ -67,6 +70,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-26T03:56:55.485Z",
-  "uptime_s": 20163
+  "updated_at": "2026-12-26T03:57:44.419Z",
+  "uptime_s": 20212
 }
