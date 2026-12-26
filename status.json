@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://shepherd-donations-fathers-federation.trycloudflare.com",
   "panel_at": "2026-12-26T09:48:44.851Z",
-  "updated_at": "2026-12-26T09:48:44.852Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "09:48:42 ********0890: LINKING (phone ne code accept kiya)",
+    "09:48:42 *********4975: LINKING (phone ne code accept kiya)",
+    "09:48:42 ********9425: LINKING (phone ne code accept kiya)",
+    "09:48:43 ********0890: CONNECTED ✅",
+    "09:48:43 ********9425: CONNECTED ✅",
+    "09:48:43 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-26T09:48:47.449Z",
+  "uptime_s": 9
 }
