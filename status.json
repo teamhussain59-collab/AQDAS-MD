@@ -1,73 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "51986645873",
+  "run_id": "52009651544",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-26T18:02:17.246Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "*********4975",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "18:02:13 *********4975: LINKING (phone ne code accept kiya)",
-    "18:02:13 ********0890: LINKING (phone ne code accept kiya)",
-    "18:02:13 *********4975: CONNECTED ✅",
-    "18:02:13 ********0890: CONNECTED ✅",
-    "18:02:13 ********9425: LINKING (phone ne code accept kiya)",
-    "18:02:14 ********9425: CONNECTED ✅",
-    "18:52:13 *********4975: connection close 500 Stream Errored (ack)",
-    "18:52:14 ********9425: connection close 500 Stream Errored (ack)",
-    "18:52:15 *********4975: CONNECTED ✅",
-    "18:52:17 ********9425: CONNECTED ✅",
-    "19:42:15 *********4975: connection close 500 Stream Errored (ack)",
-    "19:42:17 ********9425: connection close 500 Stream Errored (ack)",
-    "19:42:18 *********4975: CONNECTED ✅",
-    "19:42:20 ********9425: CONNECTED ✅",
-    "20:32:17 *********4975: connection close 500 Stream Errored (ack)",
-    "20:32:21 *********4975: CONNECTED ✅",
-    "20:32:21 ********9425: connection close 500 Stream Errored (ack)",
-    "20:32:23 ********9425: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 3,
-    "free_mb": 14904,
-    "total_mb": 15983,
-    "rss_mb": 150,
-    "heap_mb": 36,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-26T21:14:52.605Z",
-  "uptime_s": 11563
+  "updated_at": "2026-12-26T21:15:23.190Z",
+  "uptime_s": 4
 }
