@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "52048285881",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://soup-completion-engineer-fitting.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-27T03:05:55.280Z",
   "linked": [
     {
@@ -53,6 +56,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-27T03:37:51.001Z",
-  "uptime_s": 1923
+  "updated_at": "2026-12-27T03:39:45.459Z",
+  "uptime_s": 2037
 }
