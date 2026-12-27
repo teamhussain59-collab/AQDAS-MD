@@ -9,6 +9,25 @@
   "commands": 595,
   "panel_url": "https://accounting-ministries-lucia-brush.trycloudflare.com",
   "panel_at": "2026-12-27T12:28:03.519Z",
-  "updated_at": "2026-12-27T12:28:03.519Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "12:28:01 ********0890: LINKING (phone ne code accept kiya)",
+    "12:28:01 ********9425: LINKING (phone ne code accept kiya)",
+    "12:28:02 ********0890: CONNECTED ✅",
+    "12:28:02 ********9425: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-27T12:28:06.505Z",
+  "uptime_s": 9
 }
