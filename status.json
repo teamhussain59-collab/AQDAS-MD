@@ -9,6 +9,32 @@
   "commands": 595,
   "panel_url": "https://soup-completion-engineer-fitting.trycloudflare.com",
   "panel_at": "2026-12-27T03:05:55.280Z",
-  "updated_at": "2026-12-27T03:05:55.280Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "*********4975",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "03:05:51 ********0890: LINKING (phone ne code accept kiya)",
+    "03:05:52 ********9425: LINKING (phone ne code accept kiya)",
+    "03:05:52 ********0890: CONNECTED ✅",
+    "03:05:52 *********4975: LINKING (phone ne code accept kiya)",
+    "03:05:52 ********9425: CONNECTED ✅",
+    "03:05:52 *********4975: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-27T03:05:56.555Z",
+  "uptime_s": 8
 }
