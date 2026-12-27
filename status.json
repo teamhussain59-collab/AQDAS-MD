@@ -1,70 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "52108185642",
+  "run_id": "52151223907",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-27T12:28:03.519Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "12:28:01 ********0890: LINKING (phone ne code accept kiya)",
-    "12:28:01 ********9425: LINKING (phone ne code accept kiya)",
-    "12:28:02 ********0890: CONNECTED ✅",
-    "12:28:02 ********9425: CONNECTED ✅",
-    "13:18:02 ********9425: connection close 500 Stream Errored (ack)",
-    "13:18:06 ********9425: CONNECTED ✅",
-    "14:08:06 ********9425: connection close 500 Stream Errored (ack)",
-    "14:08:09 ********9425: CONNECTED ✅",
-    "14:58:09 ********9425: connection close 500 Stream Errored (ack)",
-    "14:58:12 ********9425: CONNECTED ✅",
-    "15:48:12 ********9425: connection close 500 Stream Errored (ack)",
-    "15:48:15 ********9425: CONNECTED ✅",
-    "16:38:15 ********9425: connection close 500 Stream Errored (ack)",
-    "16:38:18 ********9425: CONNECTED ✅",
-    "17:19:26 ********0890: connection close 500 Stream Errored (ack)",
-    "17:19:30 ********0890: CONNECTED ✅",
-    "17:28:18 ********9425: connection close 500 Stream Errored (ack)",
-    "17:28:21 ********9425: CONNECTED ✅",
-    "18:09:30 ********0890: connection close 500 Stream Errored (ack)",
-    "18:09:34 ********0890: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 2,
-    "free_mb": 14856,
-    "total_mb": 15982,
-    "rss_mb": 134,
-    "heap_mb": 42,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-27T18:18:01.568Z",
-  "uptime_s": 21004
+  "updated_at": "2026-12-27T18:18:32.948Z",
+  "uptime_s": 3
 }
