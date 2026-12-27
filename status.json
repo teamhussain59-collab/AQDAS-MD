@@ -1,66 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "52151223907",
+  "run_id": "52175985344",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-27T18:18:36.223Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "18:18:34 ********9425: LINKING (phone ne code accept kiya)",
-    "18:18:34 ********0890: LINKING (phone ne code accept kiya)",
-    "18:18:34 ********9425: CONNECTED ✅",
-    "18:18:34 ********0890: CONNECTED ✅",
-    "19:08:34 ********9425: connection close 500 Stream Errored (ack)",
-    "19:08:35 ********0890: connection close 500 Stream Errored (ack)",
-    "19:08:38 ********9425: CONNECTED ✅",
-    "19:08:38 ********0890: CONNECTED ✅",
-    "19:58:38 ********9425: connection close 500 Stream Errored (ack)",
-    "19:58:38 ********0890: connection close 500 Stream Errored (ack)",
-    "19:58:42 ********9425: CONNECTED ✅",
-    "19:58:42 ********0890: CONNECTED ✅",
-    "20:48:42 ********0890: connection close 500 Stream Errored (ack)",
-    "20:48:45 ********0890: CONNECTED ✅",
-    "21:38:45 ********0890: connection close 500 Stream Errored (ack)",
-    "21:38:48 ********0890: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 2,
-    "free_mb": 14934,
-    "total_mb": 15983,
-    "rss_mb": 137,
-    "heap_mb": 42,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-27T21:44:00.920Z",
-  "uptime_s": 12331
+  "updated_at": "2026-12-27T21:44:29.946Z",
+  "uptime_s": 4
 }
