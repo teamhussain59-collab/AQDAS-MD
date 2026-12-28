@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "52217851109",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://dispatched-city-intellectual-pediatric.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-28T03:35:02.083Z",
   "linked": [
     {
@@ -46,6 +49,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-28T04:00:58.688Z",
-  "uptime_s": 1563
+  "updated_at": "2026-12-28T04:01:33.691Z",
+  "uptime_s": 1598
 }
