@@ -1,64 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "52175985344",
+  "run_id": "52217851109",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-27T21:44:32.070Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    },
-    {
-      "number": "********9425",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "21:44:30 ********9425: LINKING (phone ne code accept kiya)",
-    "21:44:30 ********0890: LINKING (phone ne code accept kiya)",
-    "21:44:30 ********9425: CONNECTED ✅",
-    "21:44:31 ********0890: CONNECTED ✅",
-    "22:34:31 ********0890: connection close 500 Stream Errored (ack)",
-    "22:34:34 ********0890: CONNECTED ✅",
-    "23:24:34 ********0890: connection close 500 Stream Errored (ack)",
-    "23:24:37 ********0890: CONNECTED ✅",
-    "00:14:37 ********0890: connection close 500 Stream Errored (ack)",
-    "00:14:40 ********0890: CONNECTED ✅",
-    "01:04:40 ********0890: connection close 500 Stream Errored (ack)",
-    "01:04:43 ********0890: CONNECTED ✅",
-    "01:54:43 ********0890: connection close 500 Stream Errored (ack)",
-    "01:54:47 ********0890: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 2,
-    "free_mb": 14938,
-    "total_mb": 15983,
-    "rss_mb": 130,
-    "heap_mb": 37,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-28T03:34:30.797Z",
-  "uptime_s": 21005
+  "updated_at": "2026-12-28T03:34:58.684Z",
+  "uptime_s": 3
 }
