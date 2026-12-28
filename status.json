@@ -9,6 +9,25 @@
   "commands": 595,
   "panel_url": "https://expenses-respondents-alias-sessions.trycloudflare.com",
   "panel_at": "2026-12-28T04:02:01.985Z",
-  "updated_at": "2026-12-28T04:02:01.986Z",
-  "uptime_s": 7
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    },
+    {
+      "number": "********9425",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "04:01:58 ********9425: LINKING (phone ne code accept kiya)",
+    "04:01:58 ********0890: LINKING (phone ne code accept kiya)",
+    "04:01:58 ********9425: CONNECTED ✅",
+    "04:01:59 ********0890: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2026-12-28T04:02:03.321Z",
+  "uptime_s": 8
 }
