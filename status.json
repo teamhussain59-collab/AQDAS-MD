@@ -1,53 +1,11 @@
 {
-  "status": "offline",
+  "status": "idle",
   "code": null,
-  "qr": null,
-  "qr_at": null,
   "code_at": null,
-  "next_at": null,
   "last_event": null,
   "number_masked": null,
-  "run_id": "52470934467",
+  "run_id": "52526603299",
   "slots_max": "unlimited",
-  "commands": 595,
-  "panel_url": null,
-  "panel_at": "2026-12-29T07:14:15.536Z",
-  "linked": [
-    {
-      "number": "********0890",
-      "state": "connected",
-      "autostatus": "off"
-    }
-  ],
-  "guest_log": [
-    "07:14:12 ********0890: LINKING (phone ne code accept kiya)",
-    "07:14:12 ********0890: CONNECTED ✅",
-    "11:22:37 ********0890: connection close 500 Stream Errored (ack)",
-    "11:22:40 ********0890: CONNECTED ✅",
-    "12:12:40 ********0890: connection close 500 Stream Errored (ack)",
-    "12:12:43 ********0890: CONNECTED ✅",
-    "13:02:44 ********0890: connection close 500 Stream Errored (ack)",
-    "13:02:46 ********0890: CONNECTED ✅"
-  ],
-  "guest_frames": null,
-  "mem": {
-    "sessions": 1,
-    "free_mb": 14919,
-    "total_mb": 15983,
-    "rss_mb": 139,
-    "heap_mb": 36,
-    "heap_limit_mb": 4144,
-    "per_session_mb": 15,
-    "room_for": 348
-  },
-  "channel": {
-    "ok": true,
-    "name": "AQDAS TECH",
-    "latest_post": null,
-    "auto": true,
-    "opted_in": 0,
-    "fetch": "updates err channel posts timeout | messages:messages:0"
-  },
-  "updated_at": "2026-12-29T13:04:10.631Z",
-  "uptime_s": 21001
+  "updated_at": "2026-12-29T13:04:38.021Z",
+  "uptime_s": 2
 }
