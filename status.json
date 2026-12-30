@@ -14,11 +14,6 @@
       "number": "********0890",
       "state": "connected",
       "autostatus": "off"
-    },
-    {
-      "number": "********1609",
-      "state": "connected",
-      "autostatus": "view+react"
     }
   ],
   "guest_log": [
@@ -34,20 +29,7 @@
     "11:42:05 ********1609: connection close 401 Stream Errored (conflict)",
     "11:42:06 ********1609: logged out"
   ],
-  "guest_frames": {
-    "number": "********1609",
-    "state": "connected",
-    "frames": [
-      "11:13:17 iq:set <pair-device>",
-      "11:13:18 iq:result <link_code_companion_reg[companion_hello]>",
-      "11:13:44 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:13:45 iq:result",
-      "11:13:47 iq:result",
-      "11:13:48 iq:set <pair-success>",
-      "11:13:50 stream:error: code=515",
-      "11:13:50 xmlstreamend:"
-    ]
-  },
+  "guest_frames": null,
   "mem": {
     "sessions": 2,
     "free_mb": 14883,
@@ -66,6 +48,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-30T11:42:06.776Z",
-  "uptime_s": 5427
+  "updated_at": "2026-12-30T11:42:10.777Z",
+  "uptime_s": 5431
 }
