@@ -33,11 +33,13 @@
     "11:13:45 ********1609: LINKING (phone ne code accept kiya)",
     "11:13:50 ********1609: connection close 515 Stream Errored (restart required)",
     "11:13:53 ********1609: CONNECTED ✅",
-    "11:23:05 ********9425: code bana"
+    "11:23:05 ********9425: code bana",
+    "11:26:30 ********9425: connection close 428 Connection Terminated by Server",
+    "11:26:30 ********9425: expired / closed (code 428)"
   ],
   "guest_frames": {
     "number": "********9425",
-    "state": "pairing",
+    "state": "expired",
     "frames": [
       "11:23:00 iq:set <pair-device>",
       "11:23:00 iq:result <link_code_companion_reg[companion_hello]>",
@@ -50,7 +52,8 @@
       "11:25:00 iq:result",
       "11:25:30 iq:get",
       "11:25:30 iq:result",
-      "11:26:00 iq:result"
+      "11:26:00 iq:result",
+      "11:26:30 xmlstreamend:"
     ]
   },
   "mem": {
@@ -71,6 +74,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-30T11:26:04.361Z",
-  "uptime_s": 4464
+  "updated_at": "2026-12-30T11:26:30.510Z",
+  "uptime_s": 4490
 }
