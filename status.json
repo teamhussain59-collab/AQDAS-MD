@@ -30,7 +30,9 @@
     "11:13:53 ********1609: CONNECTED ✅",
     "11:23:05 ********9425: code bana",
     "11:26:30 ********9425: connection close 428 Connection Terminated by Server",
-    "11:26:30 ********9425: expired / closed (code 428)"
+    "11:26:30 ********9425: expired / closed (code 428)",
+    "11:42:05 ********1609: connection close 401 Stream Errored (conflict)",
+    "11:42:06 ********1609: logged out"
   ],
   "guest_frames": {
     "number": "********1609",
@@ -64,6 +66,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-30T11:41:43.836Z",
-  "uptime_s": 5404
+  "updated_at": "2026-12-30T11:42:06.776Z",
+  "uptime_s": 5427
 }
