@@ -18,6 +18,11 @@
     {
       "number": "********1609",
       "state": "connected",
+      "autostatus": "view+react"
+    },
+    {
+      "number": "********9425",
+      "state": "pairing",
       "autostatus": "off"
     }
   ],
@@ -30,17 +35,11 @@
     "11:13:53 ********1609: CONNECTED ✅"
   ],
   "guest_frames": {
-    "number": "********1609",
-    "state": "connected",
+    "number": "********9425",
+    "state": "pairing",
     "frames": [
-      "11:13:17 iq:set <pair-device>",
-      "11:13:18 iq:result <link_code_companion_reg[companion_hello]>",
-      "11:13:44 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
-      "11:13:45 iq:result",
-      "11:13:47 iq:result",
-      "11:13:48 iq:set <pair-success>",
-      "11:13:50 stream:error: code=515",
-      "11:13:50 xmlstreamend:"
+      "11:23:00 iq:set <pair-device>",
+      "11:23:00 iq:result <link_code_companion_reg[companion_hello]>"
     ]
   },
   "mem": {
@@ -61,6 +60,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-30T11:21:44.048Z",
-  "uptime_s": 4204
+  "updated_at": "2026-12-30T11:23:04.589Z",
+  "uptime_s": 4285
 }
