@@ -19,11 +19,6 @@
       "number": "********1609",
       "state": "connected",
       "autostatus": "view+react"
-    },
-    {
-      "number": "********9425",
-      "state": "pairing",
-      "autostatus": "off"
     }
   ],
   "guest_log": [
@@ -38,22 +33,17 @@
     "11:26:30 ********9425: expired / closed (code 428)"
   ],
   "guest_frames": {
-    "number": "********9425",
-    "state": "expired",
+    "number": "********1609",
+    "state": "connected",
     "frames": [
-      "11:23:00 iq:set <pair-device>",
-      "11:23:00 iq:result <link_code_companion_reg[companion_hello]>",
-      "11:23:30 iq:result",
-      "11:24:00 iq:get",
-      "11:24:00 iq:result",
-      "11:24:30 iq:get",
-      "11:24:30 iq:result",
-      "11:25:00 iq:get",
-      "11:25:00 iq:result",
-      "11:25:30 iq:get",
-      "11:25:30 iq:result",
-      "11:26:00 iq:result",
-      "11:26:30 xmlstreamend:"
+      "11:13:17 iq:set <pair-device>",
+      "11:13:18 iq:result <link_code_companion_reg[companion_hello]>",
+      "11:13:44 notification:link_code_companion_reg <link_code_companion_reg[primary_hello]>",
+      "11:13:45 iq:result",
+      "11:13:47 iq:result",
+      "11:13:48 iq:set <pair-success>",
+      "11:13:50 stream:error: code=515",
+      "11:13:50 xmlstreamend:"
     ]
   },
   "mem": {
@@ -74,6 +64,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-30T11:26:30.510Z",
-  "uptime_s": 4490
+  "updated_at": "2026-12-30T11:26:34.510Z",
+  "uptime_s": 4494
 }
