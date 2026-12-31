@@ -1,7 +1,10 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "52975231289",
@@ -19,7 +22,7 @@
     "13:43:31 ********0890: CONNECTED ✅"
   ],
   "guest_frames": null,
-  "panel_url": "https://performances-brake-makeup-valves.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2026-12-31T13:43:35.920Z",
   "mem": {
     "sessions": 1,
@@ -39,6 +42,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2026-12-31T19:31:31.101Z",
-  "uptime_s": 20883
+  "updated_at": "2026-12-31T19:33:29.610Z",
+  "uptime_s": 21002
 }
