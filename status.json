@@ -18,7 +18,9 @@
   ],
   "guest_log": [
     "04:47:43 ********0890: LINKING (phone ne code accept kiya)",
-    "04:47:44 ********0890: CONNECTED ✅"
+    "04:47:44 ********0890: CONNECTED ✅",
+    "06:49:29 ********0890: connection close 500 Stream Errored (ack)",
+    "06:49:32 ********0890: CONNECTED ✅"
   ],
   "guest_frames": null,
   "mem": {
@@ -39,6 +41,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2027-01-01T06:47:43.928Z",
-  "uptime_s": 7204
+  "updated_at": "2027-01-01T06:49:36.117Z",
+  "uptime_s": 7316
 }
