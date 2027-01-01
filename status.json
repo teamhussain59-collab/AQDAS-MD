@@ -9,6 +9,18 @@
   "commands": 595,
   "panel_url": "https://building-gateway-totals-alarm.trycloudflare.com",
   "panel_at": "2027-01-01T23:03:31.030Z",
-  "updated_at": "2027-01-01T23:03:31.030Z",
-  "uptime_s": 6
+  "linked": [
+    {
+      "number": "********0890",
+      "state": "connected",
+      "autostatus": "off"
+    }
+  ],
+  "guest_log": [
+    "23:03:28 ********0890: LINKING (phone ne code accept kiya)",
+    "23:03:29 ********0890: CONNECTED ✅"
+  ],
+  "guest_frames": null,
+  "updated_at": "2027-01-01T23:03:33.458Z",
+  "uptime_s": 9
 }
