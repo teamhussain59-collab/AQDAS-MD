@@ -1,7 +1,10 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "53150344587",
@@ -25,7 +28,7 @@
     "16:45:55 ********0890: CONNECTED ✅"
   ],
   "guest_frames": null,
-  "panel_url": "https://cheque-looks-locale-lamps.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2027-01-01T14:15:50.859Z",
   "mem": {
     "sessions": 1,
@@ -45,6 +48,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2027-01-01T20:03:44.222Z",
-  "uptime_s": 20884
+  "updated_at": "2027-01-01T20:05:42.310Z",
+  "uptime_s": 21002
 }
