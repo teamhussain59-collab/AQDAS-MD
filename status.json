@@ -1,13 +1,16 @@
 {
-  "status": "idle",
+  "status": "offline",
   "code": null,
+  "qr": null,
+  "qr_at": null,
   "code_at": null,
+  "next_at": null,
   "last_event": null,
   "number_masked": null,
   "run_id": "53246907692",
   "slots_max": "unlimited",
   "commands": 595,
-  "panel_url": "https://lightweight-drives-controls-ten.trycloudflare.com",
+  "panel_url": null,
   "panel_at": "2027-01-02T04:15:55.841Z",
   "linked": [
     {
@@ -39,6 +42,6 @@
     "opted_in": 0,
     "fetch": "updates err channel posts timeout | messages:messages:0"
   },
-  "updated_at": "2027-01-02T10:03:52.417Z",
-  "uptime_s": 20883
+  "updated_at": "2027-01-02T10:05:50.937Z",
+  "uptime_s": 21001
 }
